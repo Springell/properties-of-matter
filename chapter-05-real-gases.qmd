@@ -1,0 +1,310 @@
+# Real Gases {#sec-real-gases}
+
+::: {.callout-important title="Assessment scope"}
+**Examinable:** All material in the main chapter, Sections 5.1–5.9, including interpretation of the van der Waals equation, compressibility factors, isotherms, critical points and phase diagrams, and the worked numerical methods.
+
+**Beyond the examinable material:** Appendix 5A (Maxwell equal-area construction, metastability and spinodals) and Appendix 5B (Helmholtz free energy and chemical potentials). These appendices deepen the physical explanation but are **not required for the examination**.
+:::
+
+## Learning outcomes
+
+After studying the **examinable** material, you should be able to:
+
+- identify the assumptions of the ideal-gas model and explain why real gases deviate from it;
+- define the compressibility factor and interpret its variation with pressure;
+- explain the physical origins and signs of the two van der Waals corrections;
+- use the van der Waals equation to calculate pressure for a specified amount of gas;
+- compare ideal-gas and real-gas isotherms, recognising the onset of liquid–vapour behaviour;
+- identify the critical point and explain its physical significance;
+- interpret pressure–temperature phase diagrams, including triple points, boiling and phase coexistence.
+
+The ideal-gas equation of state, $PV=nRT$, was introduced in Chapter 3. The kinetic picture developed in Chapter 4 explains why the ideal approximation is successful for dilute gases. We now examine what happens when molecular size and intermolecular interactions can no longer be neglected.
+
+## 5.1 Why are real gases different? {#sec-real-gas-assumptions}
+
+The ideal-gas model assumes that molecules occupy negligible volume and exert no forces on one another except during brief elastic collisions. Under sufficiently dilute conditions these are good approximations. As the density increases, however, two effects become important:
+
+1. **Finite molecular size:** Molecules cannot overlap, so not all of the container volume is available to their centres.
+2. **Intermolecular attraction:** Molecules exert attractive forces on one another over a finite range, changing the measured pressure and favouring condensation.
+
+Real gases tend towards ideal behaviour at **low density**, when molecules are far apart. High temperature often makes attractive interactions less important relative to thermal energy, although low density remains the key condition for the ideal-gas limit.
+
+## 5.2 The compressibility factor
+
+A useful way to quantify deviations from the ideal-gas law is to define the dimensionless **compressibility factor**
+
+$$
+\boxed{Z=\frac{PV}{nRT}.} \tag{5.1}
+$$
+
+For an ideal gas, $Z=1$ at every pressure and temperature. For real gases, $Z$ generally varies with pressure, and the variation depends on temperature and molecular properties.
+
+![Compressibility factor of several real gases plotted against pressure. For an ideal gas the curve would be a horizontal line at $Z=1$.](figures/ch05/Real_gases_P_vs_Z.svg){#fig-ch5-z width="92%"}
+
+When $Z<1$, the measured pressure is lower than that predicted by the ideal-gas equation for the same $n$, $V$ and $T$: **attractive interactions are dominant**. When $Z>1$, excluded-volume and short-range repulsive effects dominate. A gas may initially dip below $Z=1$ and then rise above it as pressure increases. Hydrogen at ordinary room temperature often has $Z>1$ across a broad pressure range because its attractive interactions are comparatively weak at that temperature. The shape of every curve is temperature dependent.
+
+::: {.callout-note title="Think about it"}
+Why can the same gas show $Z<1$ at moderate pressures but $Z>1$ at high pressures? Explain your answer in terms of the separation between neighbouring molecules.
+:::
+
+## 5.3 The van der Waals equation
+
+A simple improvement to the ideal-gas equation is the **van der Waals equation**:
+
+$$
+\boxed{\left(P+\frac{an^2}{V^2}\right)(V-nb)=nRT.} \tag{5.2}
+$$
+
+Here $n$ is the amount of substance in moles; $a$ measures the importance of intermolecular attraction and $b$ describes the excluded volume associated with molecular size. The constants are characteristic of the gas and must be expressed in units consistent with $P$ and $V$:
+
+$$
+[a]=\mathrm{Pa\,m^6\,mol^{-2}},\qquad
+[b]=\mathrm{m^3\,mol^{-1}}.
+$$
+
+Rearranging to make the pressure explicit gives
+
+$$
+\boxed{P=\frac{nRT}{V-nb}-\frac{an^2}{V^2}.} \tag{5.3}
+$$
+
+The two terms compete: the excluded-volume correction increases pressure, while the attractive correction decreases it.
+
+### 5.3.1 Finite molecular size: the $b$ correction
+
+![Schematic illustrating the excluded-volume effect of finite-size molecules.](figures/ch05/Finite_size_factor.svg){#fig-ch5-b width="80%"}
+
+Molecules cannot be treated as points when their separation becomes comparable with their diameter. The volume available to molecular centres is smaller than the container volume. Van der Waals approximates it as
+
+$$
+V_{\mathrm{available}}=V-nb.
+$$
+
+For hard spherical molecules of radius $r$, the centre of a second molecule cannot approach closer than $2r$ to the centre of the first. The excluded sphere surrounding a molecule therefore has volume
+
+$$
+\frac43\pi(2r)^3=8\left(\frac43\pi r^3\right).
+$$
+
+To count excluded regions without counting each pair twice, the low-density estimate for the molar excluded-volume parameter is
+
+$$
+\boxed{b\simeq4N_A\left(\frac43\pi r^3\right).} \tag{5.4}
+$$
+
+Thus $b$ is approximately **four times the actual volume occupied by one mole of hard spheres**, not simply the molecules' own volume. This is a geometrical approximation, not a statement that the gas contains four times as much material.
+
+### 5.3.2 Attractive interactions: the $a$ correction
+
+![Schematic illustrating how attractive intermolecular forces modify the pressure of a gas.](figures/ch05/Intermolecular_force_factor.svg){#fig-ch5-a width="80%"}
+
+Intermolecular attractions lower the pressure relative to a gas without attractive forces at the same density and temperature. One intuitive picture considers a molecule approaching a container wall: nearby molecules attract it back towards the bulk, reducing the momentum delivered to the wall. This is a **heuristic** picture; pressure is a bulk thermodynamic property and the effect is not confined to walls.
+
+The correction scales approximately with the **square of number density**. The number of interacting pairs grows approximately as density squared, giving
+
+$$
+\Delta P_{\mathrm{attraction}}=-a\left(\frac{n}{V}\right)^2.
+$$
+
+Notice the sign: attractions *reduce* the measured pressure. The van der Waals equation therefore adds $an^2/V^2$ to the measured $P$ to recover the pressure that would be present without attractions.
+
+### 5.3.3 The ideal-gas limit
+
+If $V\gg nb$ and $an^2/V^2$ is small compared with $P$, equation (5.2) reduces to $PV\simeq nRT$. This is why the ideal-gas model works well for dilute gases.
+
+## 5.4 Worked example: argon
+
+The lecture comparison uses **0.5 mol of argon**. For an illustrative calculation take
+
+$$
+n=0.500\ \mathrm{mol},\quad T=298\ \mathrm{K},\quad V=1.00\times10^{-3}\ \mathrm{m^3},
+$$
+
+with representative van der Waals constants
+
+$$
+a=0.1355\ \mathrm{Pa\,m^6\,mol^{-2}},\qquad
+b=3.201\times10^{-5}\ \mathrm{m^3\,mol^{-1}}.
+$$
+
+**Ideal-gas prediction**
+
+$$
+P_{\mathrm{ideal}}=\frac{nRT}{V}
+=\frac{(0.500)(8.314)(298)}{1.00\times10^{-3}}
+\simeq1.239\times10^6\ \mathrm{Pa}.
+$$
+
+**Van der Waals prediction**
+
+$$
+\begin{aligned}
+P_{\mathrm{vdW}}
+&=\frac{nRT}{V-nb}-\frac{an^2}{V^2}\\
+&=\frac{(0.500)(8.314)(298)}{1.00\times10^{-3}-(0.500)(3.201\times10^{-5})}
+-\frac{(0.1355)(0.500)^2}{(1.00\times10^{-3})^2}\\
+&\simeq1.259\times10^6-3.388\times10^4\\
+&\simeq1.225\times10^6\ \mathrm{Pa}.
+\end{aligned}
+$$
+
+The attraction term more than offsets the finite-size increase in this particular example, so the van der Waals pressure is slightly **lower** than the ideal prediction. At other densities and temperatures the balance can reverse.
+
+::: {.callout-tip title="Check your units"}
+Use $V$ in $\mathrm{m^3}$ and $P$ in pascals when $R=8.314\ \mathrm{J\,mol^{-1}\,K^{-1}}$ and $a$, $b$ are given in SI units. Remember that $1\ \mathrm{L}=10^{-3}\ \mathrm{m^3}$.
+:::
+
+## 5.5 Pressure–volume isotherms
+
+An **isotherm** is a curve showing how pressure changes with volume at a fixed temperature.
+
+![Ideal-gas pressure–volume isotherms.](figures/ch05/Isotherms_ideal.svg){#fig-ch5-ideal-isotherms width="88%"}
+
+For an ideal gas, $P=nRT/V$: pressure decreases smoothly as volume increases. For a real gas, the shape can be different, especially at lower temperatures.
+
+![Real-gas isotherms illustrating departures from ideal behaviour and the development of non-monotonic behaviour below the critical temperature.](figures/ch05/Isotherms_real_argon.svg){#fig-ch5-real-isotherms width="90%"}
+
+At large volume, the real-gas and ideal-gas curves approach one another. At sufficiently low temperature, the van der Waals model predicts an S-shaped region. The complete S-shaped mathematical curve is **not** the physical equilibrium path through a liquid–vapour transition: a real system undergoes phase separation, and the equilibrium isotherm contains a constant-pressure coexistence segment instead. The optional Appendix 5A explains the construction in more detail.
+
+## 5.6 Liquid–vapour coexistence
+
+At a temperature below the critical temperature, a substance can exist as a liquid, a vapour, or a mixture of both. During equilibrium condensation or vaporisation at a given temperature, the pressure remains at the **saturation pressure**, $P_{\mathrm{sat}}(T)$, while the relative amounts of liquid and vapour change.
+
+This is why a pressure–volume isotherm can contain a horizontal coexistence section: adding volume can convert liquid into vapour without changing the pressure, provided both phases remain present and the temperature is held constant.
+
+**Evaporation** occurs at a liquid surface and does not require the liquid to be at its boiling point. **Boiling** requires vapour bubbles to form and grow within the bulk; at ordinary atmospheric pressure, pure water boils near $100^\circ\mathrm{C}$.
+
+::: {.callout-note title="Everyday water: why liquid and vapour can coexist"}
+In a sealed vessel containing only water, with sufficient liquid and headspace, liquid and vapour can reach equilibrium at the saturation pressure. At $20^\circ\mathrm{C}$ this is approximately $2.34\ \mathrm{kPa}$. In a vessel that also contains air, the **water-vapour partial pressure** approaches its saturation value; the total pressure includes the air pressure as well. In an open glass, evaporation usually continues because the surrounding air is not saturated. A pure-substance phase diagram describes equilibrium states, not every transient or mixed-gas situation.
+:::
+
+## 5.7 The critical point
+
+As temperature rises, the differences between liquid and vapour become less pronounced. At the **critical point**, the liquid–vapour coexistence curve ends: above the critical temperature there is no distinct liquid–vapour phase boundary, and increasing pressure alone cannot produce a conventional liquid phase.
+
+![Critical isotherm and critical-point behaviour in the real-gas model.](figures/ch05/Critical_isotherm.svg){#fig-ch5-critical width="88%"}
+
+In the van der Waals model the critical isotherm has a horizontal inflection point, characterised by
+
+$$
+\left(\frac{\partial P}{\partial V}\right)_{T_c}=0,
+\qquad
+\left(\frac{\partial^2P}{\partial V^2}\right)_{T_c}=0.
+$$
+
+These conditions describe the *shape* of the critical isotherm; you are not required to solve them algebraically in this chapter.
+
+For argon, $T_c\simeq150.7\ \mathrm{K}$; for carbon dioxide, $T_c\simeq304.1\ \mathrm{K}$ (about $31.0^\circ\mathrm{C}$). The difference reflects their different intermolecular interactions.
+
+A useful molecular comparison is between the thermal energy scale $k_{\mathrm B}T$ and the characteristic attractive interaction energy $\varepsilon$. When these are comparable, attractions can compete strongly with thermal motion. This is an **order-of-magnitude argument**, not an exact formula for critical temperature. In particular, the mean translational kinetic energy $\tfrac32k_{\mathrm B}T$ should not be confused with the general thermal scale $k_{\mathrm B}T$.
+
+## 5.8 Pressure–temperature phase diagrams
+
+A phase diagram shows the stable equilibrium phases of a substance as functions of pressure and temperature. The **phase boundaries** are conditions at which two phases can coexist; the **triple point** is where three phases can coexist; and the **critical point** terminates the liquid–vapour boundary.
+
+![Pressure–temperature phase diagram for carbon dioxide.](figures/ch05/CO2_phase_diagram.svg){#fig-ch5-co2 width="88%"}
+
+Carbon dioxide has a triple point near $-56.6^\circ\mathrm{C}$ and $5.18\ \mathrm{bar}$. Since atmospheric pressure is below its triple-point pressure, solid CO$_2$ at atmospheric pressure **sublimes** rather than melting. This is why dry ice can pass directly from solid to gas.
+
+![Pressure–temperature phase diagram for water.](figures/ch05/Water_phase_diagram.svg){#fig-ch5-water width="88%"}
+
+Water is unusual because its solid–liquid coexistence line slopes towards lower temperatures as pressure increases over the ordinary range. Ice is less dense than liquid water, so increasing pressure can favour the liquid phase. Contrast this with the more common case in which the solid is denser than the liquid.
+
+### Reading a phase diagram correctly
+
+A point **within** a single-phase region indicates the thermodynamically stable phase of a pure substance. A point **on** a coexistence line permits two equilibrium phases. A sealed vessel containing both liquid water and vapour is not in conflict with the diagram: when both phases are present at equilibrium, their pressure and temperature lie on the coexistence line for pure water. If air is present, the relevant water-vapour pressure is its partial pressure, not the total pressure of the mixture.
+
+## 5.9 Summary and practice questions
+
+The key physical competition in a real gas is between molecular thermal motion, attractive interactions and short-range excluded-volume effects. The van der Waals equation captures both corrections, explains why $Z$ can lie above or below unity, and provides a qualitative model for liquid–vapour behaviour and the critical point.
+
+### Check your understanding
+
+1. State the two principal ideal-gas assumptions that fail for dense real gases. Which van der Waals parameter addresses each failure?
+2. A gas has $Z=0.92$ at a specified temperature and pressure. What does this tell you about the measured pressure relative to the ideal-gas prediction at the same $n$, $V$ and $T$?
+3. Explain why the van der Waals attraction correction scales with $(n/V)^2$, rather than simply with $n/V$.
+4. Calculate the pressure of $0.500\ \mathrm{mol}$ of argon at $298\ \mathrm{K}$ in a volume of $2.00\ \mathrm{L}$ using (a) the ideal-gas equation and (b) the van der Waals equation. Use the constants from Section 5.4.
+5. Explain why real-gas and ideal-gas isotherms approach one another at large molar volume.
+6. What is physically special about the critical point? Why is it incorrect to say that increasing pressure will always condense a gas?
+7. Explain why dry ice sublimates at atmospheric pressure, using the CO$_2$ phase diagram.
+8. A sealed container holds liquid water, water vapour and dry air at $20^\circ\mathrm{C}$. Why can the total pressure exceed $2.34\ \mathrm{kPa}$ even though the water vapour is saturated?
+
+::: {.callout-note title="Further reading — beyond the examinable material"}
+The following appendices provide additional insight into why the van der Waals S-shaped isotherm is replaced by a coexistence plateau. **Neither appendix is examinable.**
+:::
+
+## Appendix 5A. Maxwell construction and metastability {.unnumbered}
+
+::: {.callout-warning title="Beyond the examinable material"}
+This entire appendix is **optional enrichment** and is **not examinable**.
+:::
+
+![Maxwell equal-area construction for a subcritical van der Waals isotherm.](figures/ch05/Maxwell_construction.svg){#fig-ch5-maxwell width="90%"}
+
+Below the critical temperature, the van der Waals equation predicts an S-shaped isotherm. Some of its mathematical states cannot represent stable homogeneous equilibrium. Mechanical stability requires
+
+$$
+\left(\frac{\partial P}{\partial V}\right)_T<0.
+$$
+
+The central region with positive slope is mechanically unstable. Between the equilibrium coexistence endpoints and the two turning points are **metastable** states: superheated liquid on the low-volume side and supersaturated (or supercooled) vapour on the high-volume side. The turning points, where $(\partial P/\partial V)_T=0$, are called **spinodals**.
+
+The Maxwell construction replaces the S-shaped section with a horizontal coexistence pressure $P_{\mathrm{sat}}$ chosen so that
+
+$$
+\boxed{\int_{V_l}^{V_g}\big[P_{\mathrm{vdW}}(V)-P_{\mathrm{sat}}\big]dV=0.}
+$$
+
+The signed areas above and below the horizontal line cancel. This is the equilibrium requirement, not an arbitrary graphical correction. In the integral $V_l$ and $V_g$ denote the volumes of the liquid and vapour endpoints for the same fixed amount of substance.
+
+Metastable states can persist because forming a new phase requires nucleation. Superheated liquid and supersaturated vapour are examples. Supercooled water that remains liquid below its freezing point illustrates a related **liquid–solid** metastability phenomenon, but it is not the liquid–vapour spinodal of the van der Waals equation.
+
+## Appendix 5B. Helmholtz free energy and phase equilibrium {.unnumbered}
+
+::: {.callout-warning title="Beyond the examinable material"}
+This entire appendix is **optional enrichment** and is **not examinable**.
+:::
+
+The **Helmholtz free energy** is defined as
+
+$$
+F=U-TS.
+$$
+
+For a closed, simple compressible system of fixed composition, its differential is
+
+$$
+dF=-S\,dT-P\,dV.
+$$
+
+At constant temperature, therefore,
+
+$$
+\boxed{P=-\left(\frac{\partial F}{\partial V}\right)_T.}
+$$
+
+Integrating between the two coexistence volumes gives
+
+$$
+F(V_g)-F(V_l)=-\int_{V_l}^{V_g}P(V)\,dV.
+$$
+
+At equilibrium, the liquid and vapour have equal **chemical potential** $\mu$. For a pure substance, $\mu$ is the molar Gibbs free energy, where $G=F+PV$. For the same fixed number of moles in the two hypothetical homogeneous endpoint states, equality of chemical potentials implies
+
+$$
+F(V_g)-F(V_l)=-P_{\mathrm{sat}}(V_g-V_l).
+$$
+
+Combining the two expressions yields
+
+$$
+\int_{V_l}^{V_g}[P(V)-P_{\mathrm{sat}}]\,dV=0,
+$$
+
+which is the Maxwell equal-area condition. Thus the graphical construction follows from equality of the appropriate thermodynamic potentials of coexisting phases.
+
+This discussion also explains why **enthalpy** $H=U+PV$ and **Helmholtz free energy** $F=U-TS$ serve different purposes. Enthalpy is useful for heat transfer at constant pressure; Helmholtz free energy governs equilibrium at fixed temperature and volume. Gibbs free energy $G=H-TS$ is especially useful for phase equilibrium at fixed temperature and pressure.
+
+## Further reading
+
+For complementary discussions, see the relevant sections on real gases, phase transitions and thermodynamic potentials in *Physics for Scientists and Engineers* (Tipler and Mosca), *Concepts in Thermal Physics* (Blundell and Blundell), and *Thermal Physics* (Kittel). These references are suggested for background; the explanations and exercises in this chapter are written independently.

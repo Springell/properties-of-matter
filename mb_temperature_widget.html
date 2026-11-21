@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maxwell–Boltzmann distribution and temperature</title>
+<style>
+body{font:15px system-ui,Arial,sans-serif;margin:0;color:#263443;background:white}
+main{border:1px solid #d8e0e8;border-radius:10px;padding:14px}
+label{display:block;margin:8px 0}input{width:min(420px,90%);vertical-align:middle}
+svg{width:100%;max-width:750px;height:auto}
+small{color:#526273}.legend{display:flex;gap:20px;flex-wrap:wrap}.sw{display:inline-block;width:18px;height:3px;vertical-align:middle;margin-right:6px}
+</style></head><body><main>
+<strong>Maxwell–Boltzmann speed distribution: nitrogen (N₂)</strong>
+<label>Temperature: <output id="temp">300</output> K
+<input aria-label="Temperature in kelvin" id="slider" type="range" min="100" max="1200" step="25" value="300"></label>
+<svg viewBox="0 0 750 390" role="img" aria-label="Maxwell–Boltzmann probability density against speed for selected temperature and 300 kelvin reference">
+<g id="ticks"></g><path d="M85 22V329H725" stroke="#3b4754" fill="none" stroke-width="1.5"/>
+<path id="reference" stroke="#8c97a5" stroke-dasharray="7 5" stroke-width="2.5" fill="none"/>
+<path id="selected" stroke="#176da5" stroke-width="3" fill="none"/>
+<text x="405" y="377" text-anchor="middle">Molecular speed c (m/s)</text>
+<text x="19" y="175" text-anchor="middle" transform="rotate(-90 19 175)">Probability density (s/m)</text></svg>
+<div class="legend"><span><i class="sw" style="background:#176da5"></i>Selected temperature</span><span><i class="sw" style="background:#8c97a5"></i>300 K reference (dashed)</span></div>
+<p>Most probable speed: <strong id="mp"></strong> m/s. Mean speed: <strong id="mean"></strong> m/s. RMS speed: <strong id="rms"></strong> m/s.</p>
+<small>Increasing temperature shifts the peak towards higher speeds and broadens the distribution. The area under each curve remains 1. Nitrogen mass = 28.0134 u.</small>
+</main><script>
+(()=>{const k=1.380649e-23,m=28.0134*1.66053906660e-27,slider=document.getElementById('slider');
+const f=(v,T)=>4*Math.PI*(m/(2*Math.PI*k*T))**1.5*v*v*Math.exp(-m*v*v/(2*k*T));
+const left=85,right=725,top=22,bottom=329,maxv=2600,maxf=0.0023;
+const X=v=>left+(right-left)*v/maxv,Y=p=>bottom-(bottom-top)*p/maxf;
+let ticks='';
+for(let v=0;v<=2500;v+=500){let x=X(v);ticks+=`<line x1="${x}" x2="${x}" y1="${top}" y2="${bottom}" stroke="#dbe3e9"/><text x="${x}" y="351" font-size="13" text-anchor="middle">${v}</text>`}
+for(let y=0;y<=.00201;y+=.0005){let py=Y(y);ticks+=`<line x1="${left}" x2="${right}" y1="${py}" y2="${py}" stroke="#e5eaf0"/><text x="${left-8}" y="${py+4}" text-anchor="end" font-size="12">${y.toFixed(4)}</text>`}
+document.getElementById('ticks').innerHTML=ticks;
+function path(T){let s='';for(let i=0;i<=520;i++){let v=i*5;s+=(i?'L':'M')+X(v).toFixed(2)+' '+Y(f(v,T)).toFixed(2)+' '}return s}
+document.getElementById('reference').setAttribute('d',path(300));
+function draw(){let T=Number(slider.value);document.getElementById('temp').textContent=T;document.getElementById('selected').setAttribute('d',path(T));const fmt=x=>Math.round(x).toLocaleString('en-GB');document.getElementById('mp').textContent=fmt(Math.sqrt(2*k*T/m));document.getElementById('mean').textContent=fmt(Math.sqrt(8*k*T/(Math.PI*m)));document.getElementById('rms').textContent=fmt(Math.sqrt(3*k*T/m))}
+slider.addEventListener('input',draw);draw();
+})();
+</script></body></html>
