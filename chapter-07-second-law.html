@@ -1,0 +1,1727 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>7&nbsp; The Second Law of Thermodynamics – Properties of Matter</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./chapter-08-liquids.html" rel="next">
+<link href="./chapter-06-first-law.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./chapter-07-second-law.html"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">The Second Law of Thermodynamics</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Properties of Matter</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Welcome</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-01-atoms.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Atoms and the Structure of Matter</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-02-bonding.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Atomic and Molecular Bonding</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-03-ideal-gases.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Ideal Gases</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-04-kinetic-theory.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Kinetic Theory of Gases</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-05-real-gases.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Real Gases</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-06-first-law.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">The First Law of Thermodynamics</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-07-second-law.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">The Second Law of Thermodynamics</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-08-liquids.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Liquids</span></span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#learning-outcomes" id="toc-learning-outcomes" class="nav-link active" data-scroll-target="#learning-outcomes"><span class="header-section-number">7.1</span> Learning outcomes</a></li>
+  <li><a href="#reversibility-work-and-adiabatic-expansion" id="toc-reversibility-work-and-adiabatic-expansion" class="nav-link" data-scroll-target="#reversibility-work-and-adiabatic-expansion"><span class="header-section-number">7.2</span> Reversibility, work and adiabatic expansion</a>
+  <ul class="collapse">
+  <li><a href="#what-does-reversible-mean" id="toc-what-does-reversible-mean" class="nav-link" data-scroll-target="#what-does-reversible-mean"><span class="header-section-number">7.2.1</span> What does reversible mean?</a></li>
+  <li><a href="#the-same-endpoints-but-different-work" id="toc-the-same-endpoints-but-different-work" class="nav-link" data-scroll-target="#the-same-endpoints-but-different-work"><span class="header-section-number">7.2.2</span> The same endpoints, but different work</a></li>
+  <li><a href="#reversible-adiabatic-expansion" id="toc-reversible-adiabatic-expansion" class="nav-link" data-scroll-target="#reversible-adiabatic-expansion"><span class="header-section-number">7.2.3</span> Reversible adiabatic expansion</a></li>
+  </ul></li>
+  <li><a href="#heat-engines-why-a-cycle-matters" id="toc-heat-engines-why-a-cycle-matters" class="nav-link" data-scroll-target="#heat-engines-why-a-cycle-matters"><span class="header-section-number">7.3</span> Heat engines: why a cycle matters</a></li>
+  <li><a href="#the-stirling-engine-demonstration" id="toc-the-stirling-engine-demonstration" class="nav-link" data-scroll-target="#the-stirling-engine-demonstration"><span class="header-section-number">7.4</span> The Stirling engine demonstration</a>
+  <ul class="collapse">
+  <li><a href="#the-ideal-stirling-cycle" id="toc-the-ideal-stirling-cycle" class="nav-link" data-scroll-target="#the-ideal-stirling-cycle"><span class="header-section-number">7.4.1</span> The ideal Stirling cycle</a></li>
+  </ul></li>
+  <li><a href="#the-carnot-cycle-and-maximum-efficiency" id="toc-the-carnot-cycle-and-maximum-efficiency" class="nav-link" data-scroll-target="#the-carnot-cycle-and-maximum-efficiency"><span class="header-section-number">7.5</span> The Carnot cycle and maximum efficiency</a></li>
+  <li><a href="#engineering-cycles-otto-diesel-brayton-rankine-and-vapour-compression" id="toc-engineering-cycles-otto-diesel-brayton-rankine-and-vapour-compression" class="nav-link" data-scroll-target="#engineering-cycles-otto-diesel-brayton-rankine-and-vapour-compression"><span class="header-section-number">7.6</span> Engineering cycles: Otto, Diesel, Brayton, Rankine and vapour compression</a>
+  <ul class="collapse">
+  <li><a href="#the-otto-cycle-spark-ignition-petrol-engines" id="toc-the-otto-cycle-spark-ignition-petrol-engines" class="nav-link" data-scroll-target="#the-otto-cycle-spark-ignition-petrol-engines"><span class="header-section-number">7.6.1</span> The Otto cycle — spark-ignition petrol engines</a></li>
+  <li><a href="#the-diesel-cycle-compression-ignition-engines" id="toc-the-diesel-cycle-compression-ignition-engines" class="nav-link" data-scroll-target="#the-diesel-cycle-compression-ignition-engines"><span class="header-section-number">7.6.2</span> The Diesel cycle — compression-ignition engines</a></li>
+  <li><a href="#the-brayton-cycle-gas-turbines-and-jet-engines" id="toc-the-brayton-cycle-gas-turbines-and-jet-engines" class="nav-link" data-scroll-target="#the-brayton-cycle-gas-turbines-and-jet-engines"><span class="header-section-number">7.6.3</span> The Brayton cycle — gas turbines and jet engines</a></li>
+  <li><a href="#the-rankine-cycle-steam-turbines-and-power-stations" id="toc-the-rankine-cycle-steam-turbines-and-power-stations" class="nav-link" data-scroll-target="#the-rankine-cycle-steam-turbines-and-power-stations"><span class="header-section-number">7.6.4</span> The Rankine cycle — steam turbines and power stations</a></li>
+  <li><a href="#the-vapour-compression-cycle-refrigerators-and-heat-pumps" id="toc-the-vapour-compression-cycle-refrigerators-and-heat-pumps" class="nav-link" data-scroll-target="#the-vapour-compression-cycle-refrigerators-and-heat-pumps"><span class="header-section-number">7.6.5</span> The vapour-compression cycle — refrigerators and heat pumps</a></li>
+  </ul></li>
+  <li><a href="#refrigerators-and-heat-pumps" id="toc-refrigerators-and-heat-pumps" class="nav-link" data-scroll-target="#refrigerators-and-heat-pumps"><span class="header-section-number">7.7</span> Refrigerators and heat pumps</a></li>
+  <li><a href="#two-statements-of-the-second-law" id="toc-two-statements-of-the-second-law" class="nav-link" data-scroll-target="#two-statements-of-the-second-law"><span class="header-section-number">7.8</span> Two statements of the second law</a></li>
+  <li><a href="#entropy-a-new-state-function" id="toc-entropy-a-new-state-function" class="nav-link" data-scroll-target="#entropy-a-new-state-function"><span class="header-section-number">7.9</span> Entropy: a new state function</a>
+  <ul class="collapse">
+  <li><a href="#the-clausius-construction" id="toc-the-clausius-construction" class="nav-link" data-scroll-target="#the-clausius-construction"><span class="header-section-number">7.9.1</span> The Clausius construction</a></li>
+  <li><a href="#what-does-entropy-measure-and-why-does-it-predict-direction" id="toc-what-does-entropy-measure-and-why-does-it-predict-direction" class="nav-link" data-scroll-target="#what-does-entropy-measure-and-why-does-it-predict-direction"><span class="header-section-number">7.9.2</span> What does entropy measure, and why does it predict direction?</a></li>
+  <li><a href="#entropy-of-an-ideal-gas" id="toc-entropy-of-an-ideal-gas" class="nav-link" data-scroll-target="#entropy-of-an-ideal-gas"><span class="header-section-number">7.9.3</span> Entropy of an ideal gas</a></li>
+  <li><a href="#worked-example-two-reversible-paths-different-heat-transfers-but-the-same-entropy-change" id="toc-worked-example-two-reversible-paths-different-heat-transfers-but-the-same-entropy-change" class="nav-link" data-scroll-target="#worked-example-two-reversible-paths-different-heat-transfers-but-the-same-entropy-change"><span class="header-section-number">7.9.4</span> Worked example: two reversible paths, different heat transfers but the same entropy change</a></li>
+  </ul></li>
+  <li><a href="#entropy-production-and-the-direction-of-heat-flow" id="toc-entropy-production-and-the-direction-of-heat-flow" class="nav-link" data-scroll-target="#entropy-production-and-the-direction-of-heat-flow"><span class="header-section-number">7.10</span> Entropy production and the direction of heat flow</a>
+  <ul class="collapse">
+  <li><a href="#extracting-work-from-two-finite-blocks" id="toc-extracting-work-from-two-finite-blocks" class="nav-link" data-scroll-target="#extracting-work-from-two-finite-blocks"><span class="header-section-number">7.10.1</span> Extracting work from two finite blocks</a></li>
+  </ul></li>
+  <li><a href="#microscopic-entropy-and-the-arrow-of-time" id="toc-microscopic-entropy-and-the-arrow-of-time" class="nav-link" data-scroll-target="#microscopic-entropy-and-the-arrow-of-time"><span class="header-section-number">7.11</span> Microscopic entropy and the arrow of time</a></li>
+  <li><a href="#from-steam-engines-to-the-fate-of-the-universe" id="toc-from-steam-engines-to-the-fate-of-the-universe" class="nav-link" data-scroll-target="#from-steam-engines-to-the-fate-of-the-universe"><span class="header-section-number">7.12</span> From steam engines to the fate of the universe</a>
+  <ul class="collapse">
+  <li><a href="#why-was-the-early-universe-low-in-entropy" id="toc-why-was-the-early-universe-low-in-entropy" class="nav-link" data-scroll-target="#why-was-the-early-universe-low-in-entropy"><span class="header-section-number">7.12.1</span> Why was the early universe low in entropy?</a></li>
+  <li><a href="#where-is-the-entropy-today" id="toc-where-is-the-entropy-today" class="nav-link" data-scroll-target="#where-is-the-entropy-today"><span class="header-section-number">7.12.2</span> Where is the entropy today?</a></li>
+  <li><a href="#black-holes-enormous-entropy-tiny-temperature" id="toc-black-holes-enormous-entropy-tiny-temperature" class="nav-link" data-scroll-target="#black-holes-enormous-entropy-tiny-temperature"><span class="header-section-number">7.12.3</span> Black holes: enormous entropy, tiny temperature</a></li>
+  <li><a href="#heat-death-the-eventual-loss-of-useful-gradients" id="toc-heat-death-the-eventual-loss-of-useful-gradients" class="nav-link" data-scroll-target="#heat-death-the-eventual-loss-of-useful-gradients"><span class="header-section-number">7.12.4</span> Heat death: the eventual loss of useful gradients</a></li>
+  </ul></li>
+  <li><a href="#summary-questions" id="toc-summary-questions" class="nav-link" data-scroll-target="#summary-questions"><span class="header-section-number">7.13</span> Summary questions</a></li>
+  <li><a href="#appendix-7a-enthalpy-beyond-the-examinable-material" id="toc-appendix-7a-enthalpy-beyond-the-examinable-material" class="nav-link" data-scroll-target="#appendix-7a-enthalpy-beyond-the-examinable-material">Appendix 7A — Enthalpy (beyond the examinable material)</a></li>
+  <li><a href="#appendix-7b-helmholtz-free-energy-beyond-the-examinable-material" id="toc-appendix-7b-helmholtz-free-energy-beyond-the-examinable-material" class="nav-link" data-scroll-target="#appendix-7b-helmholtz-free-energy-beyond-the-examinable-material">Appendix 7B — Helmholtz free energy (beyond the examinable material)</a></li>
+  <li><a href="#appendix-7c-gibbs-free-energy-beyond-the-examinable-material" id="toc-appendix-7c-gibbs-free-energy-beyond-the-examinable-material" class="nav-link" data-scroll-target="#appendix-7c-gibbs-free-energy-beyond-the-examinable-material">Appendix 7C — Gibbs free energy (beyond the examinable material)</a></li>
+  <li><a href="#appendix-7d-additional-mathematical-notes-beyond-the-examinable-material" id="toc-appendix-7d-additional-mathematical-notes-beyond-the-examinable-material" class="nav-link" data-scroll-target="#appendix-7d-additional-mathematical-notes-beyond-the-examinable-material">Appendix 7D — Additional mathematical notes (beyond the examinable material)</a>
+  <ul class="collapse">
+  <li><a href="#exact-differentials-and-integrating-factors" id="toc-exact-differentials-and-integrating-factors" class="nav-link" data-scroll-target="#exact-differentials-and-integrating-factors">Exact differentials and integrating factors</a></li>
+  <li><a href="#clausius-inequality-and-unavailable-work" id="toc-clausius-inequality-and-unavailable-work" class="nav-link" data-scroll-target="#clausius-inequality-and-unavailable-work">Clausius inequality and unavailable work</a></li>
+  <li><a href="#notes-on-scope-and-figures" id="toc-notes-on-scope-and-figures" class="nav-link" data-scroll-target="#notes-on-scope-and-figures">Notes on scope and figures</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="sec-second-law" class="quarto-section-identifier"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">The Second Law of Thermodynamics</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-important callout-titled" title="Assessment scope">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Assessment scope
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Core first-year material:</strong> Sections 7.1–7.10 cover reversible processes, heat engines, thermodynamic cycles, the second law and entropy, with the stated derivations and calculations. <strong>Further reading:</strong> Section 7.11 explores the arrow of time and cosmology, The final main section contains summary questions, and Appendices 7A–7D provide optional extensions. The official unit assessment guidance takes precedence.</p>
+</div>
+</div>
+<section id="learning-outcomes" class="level2" data-number="7.1">
+<h2 data-number="7.1" class="anchored" data-anchor-id="learning-outcomes"><span class="header-section-number">7.1</span> Learning outcomes</h2>
+<p>After studying the core sections of this chapter, you should be able to:</p>
+<ul>
+<li>distinguish <strong>reversible</strong> from <strong>irreversible</strong> processes, including the difference between quasistatic and reversible changes;</li>
+<li>calculate work, heat and temperature changes during reversible isothermal and adiabatic ideal-gas processes;</li>
+<li>explain why a continuously operating heat engine requires a cycle, and calculate its work output and efficiency;</li>
+<li>describe how the <strong>displacer, power piston and flywheel</strong> operate in the Stirling engine demonstration;</li>
+<li>describe the four stages of the <strong>Carnot cycle</strong> and derive its maximum efficiency;</li>
+<li>interpret ideal Stirling, Otto, Diesel and Brayton cycles on <span class="math inline">\(P\)</span>–<span class="math inline">\(V\)</span> and <span class="math inline">\(T\)</span>–<span class="math inline">\(S\)</span> diagrams, and describe Rankine and vapour-compression cycles;</li>
+<li>explain refrigeration and calculate the coefficient of performance;</li>
+<li>state and interpret the <strong>Kelvin–Planck</strong> and <strong>Clausius</strong> forms of the second law;</li>
+<li>define entropy as a state function and use <span class="math inline">\(dS=\delta Q_{\mathrm{rev}}/T\)</span> to calculate entropy changes;</li>
+<li>distinguish entropy changes in a system from <strong>entropy generation</strong> in irreversible processes; and</li>
+<li>calculate entropy changes for ideal gases, thermal reservoirs and finite bodies, with consistent signs and units.</li>
+</ul>
+<p>The second law grew out of attempts to improve steam engines, but its implications reach far beyond engineering. The first law tells us how energy is conserved; the second law tells us which processes are possible and why they have a preferred direction. We begin with pistons and heat engines, then develop entropy and its applications, before considering the arrow of time and the universe.</p>
+<p>We use the same sign convention as Chapter 6: <span class="math inline">\(Q&gt;0\)</span> means heat enters the system and <span class="math inline">\(W&gt;0\)</span> means work is done <strong>by</strong> the system,</p>
+<p><span class="math display">\[dU=\delta Q-\delta W,\qquad \delta W_{\mathrm{rev}}=P\,dV.\]</span></p>
+<p>Here <span class="math inline">\(U\)</span> is a state function, whereas heat and work depend on the path taken.</p>
+</section>
+<section id="reversibility-work-and-adiabatic-expansion" class="level2" data-number="7.2">
+<h2 data-number="7.2" class="anchored" data-anchor-id="reversibility-work-and-adiabatic-expansion"><span class="header-section-number">7.2</span> Reversibility, work and adiabatic expansion</h2>
+<section id="what-does-reversible-mean" class="level3" data-number="7.2.1">
+<h3 data-number="7.2.1" class="anchored" data-anchor-id="what-does-reversible-mean"><span class="header-section-number">7.2.1</span> What does reversible mean?</h3>
+<p>A thermodynamically reversible process can be reversed by an infinitesimal change of its driving conditions, restoring both the system <strong>and surroundings</strong> to their original states. It requires mechanical and thermal equilibrium in the limiting sense: negligible pressure differences, infinitesimal temperature differences, and no friction or other dissipative effects. A process can be very slow and still be irreversible (for example, slow motion against friction).</p>
+<p>Imagine a frictionless piston with a sequence of small weights on top. Removing one tiny weight allows a small expansion; replacing it reverses that change. If the cylinder exchanges heat with a reservoir at almost the same temperature, the process can approach a reversible isothermal expansion.</p>
+<p>For an ideal gas at constant temperature, <span class="math inline">\(P=nRT/V\)</span>, and hence</p>
+<p><span class="math display">\[W_{\mathrm{rev}}=\int_{V_1}^{V_2}P\,dV=nRT\ln\!\left(\frac{V_2}{V_1}\right).\]</span></p>
+<p>Because ideal-gas internal energy depends only on temperature, <span class="math inline">\(\Delta U=0\)</span> and <span class="math inline">\(Q=W\)</span> for an isothermal transformation. By contrast, an expansion against constant external pressure has <span class="math inline">\(W=P_{\mathrm{ext}}(V_2-V_1)\)</span>, which can be smaller even for the same initial and final equilibrium states.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Worked example 7.1 — Isothermal expansion">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Worked example 7.1 — Isothermal expansion
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Question.</strong> One mole of ideal gas at 300 K expands reversibly to twice its original volume. Find the work and heat absorbed.</p>
+<div class="callout callout-style-default callout-tip callout-titled" title="Click to reveal solution">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Click to reveal solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\(W=nRT\ln2=(1)(8.314)(300)(0.6931)=1.729\ \mathrm{kJ}\)</span>. Since <span class="math inline">\(\Delta U=0\)</span>, <span class="math inline">\(Q=+1.729\ \mathrm{kJ}\)</span>.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled" title="Worked example 7.2 — Reversible or not?">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Worked example 7.2 — Reversible or not?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Question.</strong> A piston moves very slowly against dry friction. Is its motion reversible?</p>
+<div class="callout callout-style-default callout-tip callout-titled" title="Click to reveal solution">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Click to reveal solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>No.&nbsp;Friction dissipates mechanical energy; reversing the piston does not restore the surroundings without an additional effect. Slow (quasistatic) does not automatically mean reversible.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="the-same-endpoints-but-different-work" class="level3" data-number="7.2.2">
+<h3 data-number="7.2.2" class="anchored" data-anchor-id="the-same-endpoints-but-different-work"><span class="header-section-number">7.2.2</span> The same endpoints, but different work</h3>
+<p>Consider one mole of ideal gas at 300 K expanding from <span class="math inline">\(V_0\)</span> to <span class="math inline">\(2V_0\)</span>. For a <strong>reversible isothermal</strong> expansion, <span class="math inline">\(W_{\mathrm{rev}}=nRT\ln2\simeq1729\)</span> J. If instead the gas expands isothermally against a <strong>constant external pressure</strong> chosen equal to its final equilibrium pressure, <span class="math inline">\(P_{\mathrm{ext}}=nRT/(2V_0)\)</span>, the work is</p>
+<p><span class="math display">\[W_{\mathrm{irrev}}=P_{\mathrm{ext}}(2V_0-V_0)=\frac12nRT\simeq1247\,\mathrm J.\]</span></p>
+<p>Both paths end at the same <span class="math inline">\(T\)</span> and <span class="math inline">\(V\)</span>, so both have <span class="math inline">\(\Delta U=0\)</span> and the same <span class="math inline">\(\Delta S\)</span> of the gas. Yet their work and heat transfers differ. The reversible path gives the <strong>maximum expansion work</strong> between these endpoints under the stated isothermal conditions. The difference reflects entropy generated in the surroundings and the loss of useful work.</p>
+</section>
+<section id="reversible-adiabatic-expansion" class="level3" data-number="7.2.3">
+<h3 data-number="7.2.3" class="anchored" data-anchor-id="reversible-adiabatic-expansion"><span class="header-section-number">7.2.3</span> Reversible adiabatic expansion</h3>
+<p><em>Adiabatic</em> means no heat crosses the boundary: <span class="math inline">\(\delta Q=0\)</span>. For a reversible adiabatic expansion of an ideal gas,</p>
+<p><span class="math display">\[nC_V\,dT=-P\,dV=-\frac{nRT}{V}\,dV.\]</span></p>
+<p>Using <span class="math inline">\(C_P-C_V=R\)</span> and <span class="math inline">\(\gamma=C_P/C_V\)</span>,</p>
+<p><span class="math display">\[\frac{dT}{T}=-(\gamma-1)\frac{dV}{V},\]</span></p>
+<p>and integration gives</p>
+<p><span class="math display">\[\boxed{TV^{\gamma-1}=\text{constant}},\qquad \boxed{PV^\gamma=\text{constant}}.\]</span></p>
+<p>The gas cools as it expands because it performs work at the expense of internal energy. A reversible adiabatic process is also <strong>isentropic</strong>; an irreversible adiabatic process need not be.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Worked example 7.3 — Nitrogen expansion">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Worked example 7.3 — Nitrogen expansion
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Question.</strong> One mole of nitrogen at 293 K expands reversibly and adiabatically to twice its volume. Take <span class="math inline">\(\gamma=1.4\)</span> and <span class="math inline">\(C_V=5R/2\)</span>. Find the final temperature and work.</p>
+<div class="callout callout-style-default callout-tip callout-titled" title="Click to reveal solution">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Click to reveal solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\(T_2=293(1/2)^{0.4}=222\ \mathrm K\)</span> (approximately). <span class="math inline">\(Q=0\)</span> and <span class="math inline">\(W=-\Delta U=nC_V(T_1-T_2)\simeq1.48\ \mathrm{kJ}\)</span>.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="heat-engines-why-a-cycle-matters" class="level2" data-number="7.3">
+<h2 data-number="7.3" class="anchored" data-anchor-id="heat-engines-why-a-cycle-matters"><span class="header-section-number">7.3</span> Heat engines: why a cycle matters</h2>
+<p>A continuously operating engine must return its working substance to its initial state. Thus <span class="math inline">\(\Delta U_{\mathrm{cycle}}=0\)</span> and</p>
+<p><span class="math display">\[W_{\mathrm{net}}=Q_H-Q_C,\qquad \eta=\frac{W_{\mathrm{net}}}{Q_H}=1-\frac{Q_C}{Q_H},\]</span></p>
+<p>where <span class="math inline">\(Q_H\)</span> and <span class="math inline">\(Q_C\)</span> are positive <strong>magnitudes</strong> of heat absorbed and rejected.</p>
+<div id="fig-ch7-engine" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch7-engine-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/chapter7/Heat_engine.svg" class="img-fluid figure-img" style="width:75.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch7-engine-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;7.1: Heat-engine energy flows.
+</figcaption>
+</figure>
+</div>
+<p>An engine requires a temperature difference. A single body cooling down can do work temporarily, but a cyclic engine cannot continuously convert heat drawn from one reservoir entirely into work without another effect.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Worked example 7.4 — Engine efficiency">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Worked example 7.4 — Engine efficiency
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Question.</strong> An engine absorbs 1.20 kJ and rejects 0.75 kJ each cycle. Calculate its work output and efficiency.</p>
+<div class="callout callout-style-default callout-tip callout-titled" title="Click to reveal solution">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Click to reveal solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-8" class="callout-8-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\(W=1.20-0.75=0.45\ \mathrm{kJ}\)</span>; <span class="math inline">\(\eta=0.45/1.20=0.375=37.5\%\)</span>.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="the-stirling-engine-demonstration" class="level2" data-number="7.4">
+<h2 data-number="7.4" class="anchored" data-anchor-id="the-stirling-engine-demonstration"><span class="header-section-number">7.4</span> The Stirling engine demonstration</h2>
+<p>The small demonstration engine uses <strong>two distinct moving parts</strong>. The <em>displacer</em> moves the working gas between the hot and cold regions of a sealed chamber. It is a loose-fitting component: gas can flow around or through its passage, so its main function is <strong>redistribution</strong>, not compression. The <em>power piston</em> is a better seal and converts pressure changes into motion of the crankshaft and flywheel.</p>
+<div id="fig-ch7-stirling-mechanism" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch7-stirling-mechanism-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/chapter7/stirling_engine_operation.svg" class="img-fluid figure-img" style="width:95.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch7-stirling-mechanism-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;7.2: Simplified displacer-type Stirling engine; the exact arrangement varies between demonstration models.
+</figcaption>
+</figure>
+</div>
+<ol type="1">
+<li>The displacer moves gas towards the hot end; its temperature and pressure rise, tending to push the power piston outward.</li>
+<li>The expanding gas performs work on the power piston and turns the flywheel.</li>
+<li>The displacer moves gas towards the cold end; cooling reduces pressure.</li>
+<li>The flywheel carries the piston through compression while the gas is cooler; less work is needed for compression than was obtained during hot expansion.</li>
+</ol>
+<p>The crank linkage sets the motions approximately a quarter of a revolution out of phase, though exact timing and geometry vary. <strong>The displacer does not mechanically push the power piston</strong>: gas-pressure changes couple their actions. The flywheel stores kinetic energy to carry the mechanism through parts of the cycle that do not produce positive work.</p>
+<section id="the-ideal-stirling-cycle" class="level3" data-number="7.4.1">
+<h3 data-number="7.4.1" class="anchored" data-anchor-id="the-ideal-stirling-cycle"><span class="header-section-number">7.4.1</span> The ideal Stirling cycle</h3>
+<p>The idealised Stirling cycle consists of (1) isothermal expansion at <span class="math inline">\(T_H\)</span>, (2) constant-volume cooling, (3) isothermal compression at <span class="math inline">\(T_C\)</span>, and (4) constant-volume heating. A perfect <strong>regenerator</strong> stores the heat removed during constant-volume cooling and returns it during heating. The real demonstration has overlapping rather than sharply separated stages and suffers friction and heat-transfer losses.</p>
+<div id="fig-ch7-stirling-cycle" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch7-stirling-cycle-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/chapter7/Stirling_cycle.svg" class="img-fluid figure-img" style="width:80.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch7-stirling-cycle-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;7.3: Ideal Stirling cycle.
+</figcaption>
+</figure>
+</div>
+<p>For ideal-gas isothermal stages between <span class="math inline">\(V_{\min}\)</span> and <span class="math inline">\(V_{\max}\)</span>,</p>
+<p><span class="math display">\[W_{\mathrm{net}}=nR(T_H-T_C)\ln\!\left(\frac{V_{\max}}{V_{\min}}\right).\]</span></p>
+<p>With perfect regeneration, its ideal efficiency equals the Carnot limit. Without effective regeneration, external heat input during constant-volume heating lowers efficiency.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Worked example 7.5 — What does the displacer do?">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Worked example 7.5 — What does the displacer do?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Question.</strong> Why are both a displacer and a power piston required?</p>
+<div class="callout callout-style-default callout-tip callout-titled" title="Click to reveal solution">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Click to reveal solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-10" class="callout-10-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>The displacer alternately exposes gas to the hot and cold ends, producing pressure changes. The power piston converts those pressure changes into boundary work. Their phased motions allow the process to repeat.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="the-carnot-cycle-and-maximum-efficiency" class="level2" data-number="7.5">
+<h2 data-number="7.5" class="anchored" data-anchor-id="the-carnot-cycle-and-maximum-efficiency"><span class="header-section-number">7.5</span> The Carnot cycle and maximum efficiency</h2>
+<p>Carnot imagined a perfectly reversible engine operating between two reservoirs at fixed temperatures <span class="math inline">\(T_H\)</span> and <span class="math inline">\(T_C\)</span>. Its four stages are:</p>
+<ol type="1">
+<li><strong>Isothermal expansion</strong> at <span class="math inline">\(T_H\)</span>: heat <span class="math inline">\(Q_H\)</span> enters and the gas does work.</li>
+<li><strong>Reversible adiabatic expansion</strong>: no heat enters; temperature falls from <span class="math inline">\(T_H\)</span> to <span class="math inline">\(T_C\)</span>.</li>
+<li><strong>Isothermal compression</strong> at <span class="math inline">\(T_C\)</span>: heat <span class="math inline">\(Q_C\)</span> is rejected.</li>
+<li><strong>Reversible adiabatic compression</strong>: no heat enters; temperature rises to <span class="math inline">\(T_H\)</span>.</li>
+</ol>
+<div id="fig-ch7-carnot-pv" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch7-carnot-pv-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/chapter7/Carnot_cycle.svg" class="img-fluid figure-img" style="width:85.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch7-carnot-pv-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;7.4: Carnot cycle on a pressure–volume diagram.
+</figcaption>
+</figure>
+</div>
+<p>For the isotherms,</p>
+<p><span class="math display">\[Q_H=nRT_H\ln(V_2/V_1),\qquad Q_C=nRT_C\ln(V_3/V_4),\]</span></p>
+<p>with the volume ratios equal by applying <span class="math inline">\(TV^{\gamma-1}=\mathrm{constant}\)</span> along the two adiabats. Therefore <span class="math inline">\(Q_C/Q_H=T_C/T_H\)</span>, giving</p>
+<p><span class="math display">\[\boxed{\eta_{\mathrm{Carnot}}=1-\frac{T_C}{T_H}}.\]</span></p>
+<p>Temperatures <strong>must be in kelvin</strong>. No engine between these two reservoirs can exceed this efficiency; a real engine achieves less because of irreversibility.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Worked example 7.6 — Carnot engine">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Worked example 7.6 — Carnot engine
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Question.</strong> A reversible engine operates between 600 K and 300 K and absorbs 1000 J per cycle. Find its efficiency, work and rejected heat.</p>
+<div class="callout callout-style-default callout-tip callout-titled" title="Click to reveal solution">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Click to reveal solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-12" class="callout-12-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\(\eta=1-300/600=0.50\)</span>. Thus <span class="math inline">\(W=500\ \mathrm J\)</span> and <span class="math inline">\(Q_C=500\ \mathrm J\)</span>.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="engineering-cycles-otto-diesel-brayton-rankine-and-vapour-compression" class="level2" data-number="7.6">
+<h2 data-number="7.6" class="anchored" data-anchor-id="engineering-cycles-otto-diesel-brayton-rankine-and-vapour-compression"><span class="header-section-number">7.6</span> Engineering cycles: Otto, Diesel, Brayton, Rankine and vapour compression</h2>
+<p>The Carnot cycle sets a <strong>theoretical upper bound</strong> for a heat engine operating between two thermal reservoirs. Practical engineering cycles use different combinations of compression, heating, expansion and cooling, chosen to suit the working fluid and the machine. The diagrams below are <strong>idealised</strong>: real machines experience friction, pressure drops, non-equilibrium heat transfer and other losses. In each <span class="math inline">\(T\)</span>–<span class="math inline">\(S\)</span> diagram, a vertical segment represents an <strong>isentropic</strong> process (for the ideal reversible adiabatic stages), while the area under a reversible curve represents <span class="math inline">\(\int T\,dS\)</span>, the reversible heat transfer.</p>
+<section id="the-otto-cycle-spark-ignition-petrol-engines" class="level3" data-number="7.6.1">
+<h3 data-number="7.6.1" class="anchored" data-anchor-id="the-otto-cycle-spark-ignition-petrol-engines"><span class="header-section-number">7.6.1</span> The Otto cycle — spark-ignition petrol engines</h3>
+<p>The <strong>Otto cycle</strong> models a spark-ignition petrol engine using an ideal gas (the <em>air-standard</em> approximation). The idealised four stages are (1→2) reversible adiabatic <strong>compression</strong>, (2→3) <strong>constant-volume heat addition</strong>, (3→4) reversible adiabatic <strong>expansion</strong> (the power stroke), and (4→1) <strong>constant-volume heat rejection</strong>. The intake and exhaust strokes of a real four-stroke engine are not explicitly included in this closed ideal cycle. Real combustion is neither instantaneous nor perfectly isochoric.</p>
+<div id="fig-ch7-otto-pv-ts" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch7-otto-pv-ts-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/chapter7/Otto_PV_TS.svg" class="img-fluid figure-img" style="width:95.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch7-otto-pv-ts-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;7.5: Ideal Otto cycle, shown in pressure–volume and temperature–entropy coordinates.
+</figcaption>
+</figure>
+</div>
+<p>The two constant-volume stages have <span class="math inline">\(W=\int P\,dV=0\)</span> and <span class="math inline">\(Q=nC_V\Delta T\)</span>. For the isentropic stages, <span class="math inline">\(TV^{\gamma-1}=\mathrm{constant}\)</span>. Defining the compression ratio <span class="math inline">\(r=V_{\max}/V_{\min}\)</span> gives</p>
+<p><span class="math display">\[\boxed{\eta_{\mathrm{Otto}}=1-\frac{1}{r^{\gamma-1}}}. \]</span></p>
+<p>Increasing <span class="math inline">\(r\)</span> raises the ideal efficiency, but practical petrol engines are limited by knocking, materials and emissions constraints.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Worked example 7.7 — Otto efficiency">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Worked example 7.7 — Otto efficiency
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Question.</strong> Estimate the ideal Otto-cycle efficiency for <span class="math inline">\(r=10\)</span> and <span class="math inline">\(\gamma=1.3\)</span>.</p>
+<div class="callout callout-style-default callout-tip callout-titled" title="Click to reveal solution">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Click to reveal solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-14" class="callout-14-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>The ideal Otto efficiency is <span class="math inline">\(\eta=1-10^{-0.3}\simeq0.499\)</span>, or approximately <strong>50%</strong>. This is a theoretical air-standard value, not the measured efficiency of a petrol engine.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="the-diesel-cycle-compression-ignition-engines" class="level3" data-number="7.6.2">
+<h3 data-number="7.6.2" class="anchored" data-anchor-id="the-diesel-cycle-compression-ignition-engines"><span class="header-section-number">7.6.2</span> The Diesel cycle — compression-ignition engines</h3>
+<p>The <strong>Diesel cycle</strong> idealises a compression-ignition engine. Its stages are (1→2) isentropic compression of air, (2→3) <strong>constant-pressure heat addition</strong>, (3→4) isentropic expansion, and (4→1) constant-volume heat rejection. In a real diesel engine, fuel is injected into hot compressed air and burns over a finite crank-angle interval; the ideal constant-pressure model is an approximation.</p>
+<div id="fig-ch7-diesel-pv-ts" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch7-diesel-pv-ts-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/chapter7/Diesel_PV_TS.svg" class="img-fluid figure-img" style="width:95.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch7-diesel-pv-ts-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;7.6: Ideal Diesel cycle on pressure–volume and temperature–entropy diagrams.
+</figcaption>
+</figure>
+</div>
+<p>Unlike the Otto cycle, heat addition at constant pressure involves boundary work as well as a rise in internal energy: <span class="math inline">\(Q_H=nC_P(T_3-T_2)\)</span>. Heat rejection at constant volume has magnitude <span class="math inline">\(Q_C=nC_V(T_4-T_1)\)</span>. Hence</p>
+<p><span class="math display">\[\eta_{\mathrm{Diesel}}=1-\frac{C_V(T_4-T_1)}{C_P(T_3-T_2)}.\]</span></p>
+<p>This may be expressed using the compression ratio <span class="math inline">\(r=V_1/V_2\)</span> and cutoff ratio <span class="math inline">\(\rho=V_3/V_2\)</span>:</p>
+<p><span class="math display">\[\eta_{\mathrm{Diesel}}=1-\frac{1}{r^{\gamma-1}}\frac{\rho^{\gamma}-1}{\gamma(\rho-1)}.\]</span></p>
+<p>At the <strong>same compression ratio</strong>, the ideal Otto cycle is more efficient than the ideal Diesel cycle; practical diesel engines can nevertheless be more efficient because they typically operate at higher compression ratios and with different combustion and operating conditions.</p>
+</section>
+<section id="the-brayton-cycle-gas-turbines-and-jet-engines" class="level3" data-number="7.6.3">
+<h3 data-number="7.6.3" class="anchored" data-anchor-id="the-brayton-cycle-gas-turbines-and-jet-engines"><span class="header-section-number">7.6.3</span> The Brayton cycle — gas turbines and jet engines</h3>
+<p>The <strong>Brayton cycle</strong> is the idealised gas-turbine cycle used to understand jet engines and stationary gas turbines for electricity generation. In the closed idealisation, (1→2) isentropic compression occurs in the <strong>compressor</strong>, (2→3) constant-pressure heat addition occurs in the <strong>combustor/heater</strong>, (3→4) isentropic expansion occurs in the <strong>turbine</strong>, and (4→1) constant-pressure heat rejection closes the cycle. A real open-cycle gas turbine instead draws in air, burns fuel and discharges exhaust.</p>
+<div id="fig-ch7-brayton-pv-ts" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch7-brayton-pv-ts-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/chapter7/Brayton_PV_TS.svg" class="img-fluid figure-img" style="width:95.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch7-brayton-pv-ts-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;7.7: Ideal Brayton cycle on pressure–volume and temperature–entropy diagrams.
+</figcaption>
+</figure>
+</div>
+<p>Because both heating and cooling are at constant pressure, <span class="math inline">\(Q_H=nC_P(T_3-T_2)\)</span> and <span class="math inline">\(Q_C=nC_P(T_4-T_1)\)</span>. For constant <span class="math inline">\(\gamma\)</span> and pressure ratio <span class="math inline">\(r_p=P_2/P_1\)</span>,</p>
+<p><span class="math display">\[\boxed{\eta_{\mathrm{Brayton}}=1-\frac{1}{r_p^{(\gamma-1)/\gamma}}}. \]</span></p>
+<p>The turbine must produce enough work to drive the compressor <strong>and</strong> provide a useful net output; this is why the compressor is an essential part of the cycle rather than a minor accessory.</p>
+</section>
+<section id="the-rankine-cycle-steam-turbines-and-power-stations" class="level3" data-number="7.6.4">
+<h3 data-number="7.6.4" class="anchored" data-anchor-id="the-rankine-cycle-steam-turbines-and-power-stations"><span class="header-section-number">7.6.4</span> The Rankine cycle — steam turbines and power stations</h3>
+<p>The <strong>Rankine cycle</strong> describes steam-power systems in conventional thermal power stations, including many nuclear and fossil-fuel plants, and some solar-thermal plants. Unlike the gas cycles above, the working fluid (usually water) <strong>changes phase</strong>. Four devices operate in sequence: (1→2) a <strong>pump</strong> raises the pressure of liquid water, (2→3) a <strong>boiler/steam generator</strong> adds heat at high pressure and produces steam, (3→4) a <strong>turbine</strong> expands the steam to produce shaft work, and (4→1) a <strong>condenser</strong> rejects heat and returns the working fluid to liquid.</p>
+<div id="fig-ch7-rankine" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch7-rankine-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/chapter7/Rankine_cycle.svg" class="img-fluid figure-img" style="width:78.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch7-rankine-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;7.8: Rankine cycle schematic from the lecture figures.
+</figcaption>
+</figure>
+</div>
+<p>In the ideal cycle, the pump and turbine are isentropic, while boiler and condenser heat transfer occurs approximately at constant pressure. Since the components are <strong>steady-flow devices</strong>, enthalpy is more useful than the piston expression <span class="math inline">\(\int P\,dV\)</span>. Per unit mass, neglecting kinetic and potential energy changes,</p>
+<p><span class="math display">\[w_{\mathrm{turbine}}=h_3-h_4,\quad w_{\mathrm{pump}}=h_2-h_1,\quad q_{\mathrm{in}}=h_3-h_2,\]</span></p>
+<p><span class="math display">\[\eta_{\mathrm{Rankine}}=\frac{(h_3-h_4)-(h_2-h_1)}{h_3-h_2}. \]</span></p>
+<p>These relations explain why the steam must be condensed before pumping: raising the pressure of a <strong>liquid</strong> generally requires much less work than compressing an equivalent mass of vapour. The Rankine cycle is included for comparison; detailed steam tables and two-phase flow calculations are beyond the main first-year treatment.</p>
+</section>
+<section id="the-vapour-compression-cycle-refrigerators-and-heat-pumps" class="level3" data-number="7.6.5">
+<h3 data-number="7.6.5" class="anchored" data-anchor-id="the-vapour-compression-cycle-refrigerators-and-heat-pumps"><span class="header-section-number">7.6.5</span> The vapour-compression cycle — refrigerators and heat pumps</h3>
+<p>A <strong>vapour-compression cycle</strong> is used in domestic refrigerators, freezers, air conditioners and many heat pumps. It uses four components: (1→2) a <strong>compressor</strong> raises the pressure of refrigerant vapour; (2→3) a <strong>condenser</strong> rejects heat, producing high-pressure liquid; (3→4) an <strong>expansion valve/capillary</strong> lowers pressure through an irreversible <strong>throttling</strong> process; and (4→1) an <strong>evaporator</strong> absorbs heat as the refrigerant boils.</p>
+<div id="fig-ch7-vapour-compression" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch7-vapour-compression-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/chapter7/Vapour_compression_cycle.svg" class="img-fluid figure-img" style="width:95.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch7-vapour-compression-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;7.9: Schematic vapour-compression cycle, showing the four devices and a qualitative pressure–enthalpy diagram.
+</figcaption>
+</figure>
+</div>
+<p>The pressure–enthalpy (<span class="math inline">\(P\)</span>–<span class="math inline">\(h\)</span>) diagram is commonly used because the throttling stage is approximately <strong>isenthalpic</strong>, <span class="math inline">\(h_3\simeq h_4\)</span>, not isentropic. In a steady-flow model, <span class="math inline">\(q_C=h_1-h_4\)</span> is heat absorbed in the evaporator and <span class="math inline">\(w_{\mathrm{in}}=h_2-h_1\)</span> is compressor work per unit mass. Thus</p>
+<p><span class="math display">\[\mathrm{COP}_{\mathrm{refrigerator}}=\frac{h_1-h_4}{h_2-h_1}. \]</span></p>
+<p>The expansion valve does <strong>not</strong> deliver useful work; its pressure drop is irreversible and creates entropy. A real vapour-compression system is therefore <strong>not</strong> a reversed Carnot cycle. The next section develops its energy balance and coefficient of performance.</p>
+</section>
+</section>
+<section id="refrigerators-and-heat-pumps" class="level2" data-number="7.7">
+<h2 data-number="7.7" class="anchored" data-anchor-id="refrigerators-and-heat-pumps"><span class="header-section-number">7.7</span> Refrigerators and heat pumps</h2>
+<p>A refrigerator uses work to move heat from a cold region to a warmer one. Conservation of energy gives <span class="math inline">\(Q_H=Q_C+W_{\mathrm{in}}\)</span>, with positive magnitudes. Unlike an engine, the desired output is heat transfer, so we define the coefficient of performance (COP):</p>
+<p><span class="math display">\[\mathrm{COP}_{\mathrm{fridge}}=\frac{Q_C}{W_{\mathrm{in}}},\qquad \mathrm{COP}_{\mathrm{heat\ pump}}=\frac{Q_H}{W_{\mathrm{in}}}.\]</span></p>
+<p>For a reversible device, <span class="math inline">\(\mathrm{COP}_{\mathrm{fridge,Carnot}}=T_C/(T_H-T_C)\)</span> and <span class="math inline">\(\mathrm{COP}_{\mathrm{heat\ pump,Carnot}}=T_H/(T_H-T_C)\)</span>.</p>
+<div id="fig-ch7-fridge" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch7-fridge-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/chapter7/Refrigerator_reverse_heat_engine.svg" class="img-fluid figure-img" style="width:76.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch7-fridge-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;7.10: A reversed heat engine transfers energy from cold to hot when work is supplied.
+</figcaption>
+</figure>
+</div>
+<p>The vapour-compression cycle described in the preceding section is a practical refrigerator, not simply a reversed Carnot cycle. The compressor requires work, the condenser rejects heat to the room, the expansion valve produces an irreversible pressure drop, and the evaporator absorbs heat from the refrigerated space. The throttling approximation <span class="math inline">\(h_{\mathrm{out}}\simeq h_{\mathrm{in}}\)</span> is explained further in Appendix 7A.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Worked example 7.8 — Refrigerator COP">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Worked example 7.8 — Refrigerator COP
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Question.</strong> A refrigerator extracts 600 J from its interior using 200 J of electrical work. Find the COP and heat rejected.</p>
+<div class="callout callout-style-default callout-tip callout-titled" title="Click to reveal solution">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Click to reveal solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-16" class="callout-16-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\(\mathrm{COP}=600/200=3\)</span> and <span class="math inline">\(Q_H=600+200=800\ \mathrm J\)</span>.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="two-statements-of-the-second-law" class="level2" data-number="7.8">
+<h2 data-number="7.8" class="anchored" data-anchor-id="two-statements-of-the-second-law"><span class="header-section-number">7.8</span> Two statements of the second law</h2>
+<p><strong>Kelvin–Planck statement:</strong> No cyclic device can take heat from a single reservoir and convert it completely into work <strong>with no other net effect</strong>.</p>
+<p><strong>Clausius statement:</strong> No cyclic device can transfer heat from a colder body to a hotter body <strong>without work input or some other net effect</strong>.</p>
+<div id="fig-ch7-statements" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch7-statements-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/chapter7/Kelvin_Clausius_2nd_law.svg" class="img-fluid figure-img" style="width:90.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch7-statements-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;7.11: Kelvin–Planck and Clausius formulations of the second law.
+</figcaption>
+</figure>
+</div>
+<p>They are equivalent. If a refrigerator could transfer heat from cold to hot without work, it could be coupled to an ordinary engine to create a forbidden single-reservoir engine. Conversely, if a single-reservoir engine converted all its heat into work, that work could drive a refrigerator and create a forbidden cold-to-hot heat transfer without other net effects.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Worked example 7.9 — Is a refrigerator forbidden?">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Worked example 7.9 — Is a refrigerator forbidden?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Question.</strong> A refrigerator transfers heat from cold food to a warm kitchen. Does it violate the Clausius statement?</p>
+<div class="callout callout-style-default callout-tip callout-titled" title="Click to reveal solution">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-18-contents" aria-controls="callout-18" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Click to reveal solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-18" class="callout-18-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>No.&nbsp;Its compressor requires work input; the prohibition concerns cold-to-hot transfer as the <em>sole</em> net effect.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="entropy-a-new-state-function" class="level2" data-number="7.9">
+<h2 data-number="7.9" class="anchored" data-anchor-id="entropy-a-new-state-function"><span class="header-section-number">7.9</span> Entropy: a new state function</h2>
+<p>The first law cannot distinguish a spontaneous hot-to-cold heat transfer from its hypothetical reverse: both conserve energy. The second law introduces <strong>entropy</strong> <span class="math inline">\(S\)</span> as a state function that determines the permitted direction of spontaneous change in an isolated system.</p>
+<p>For a reversible heat transfer,</p>
+<p><span class="math display">\[\boxed{dS=\frac{\delta Q_{\mathrm{rev}}}{T}}.\]</span></p>
+<p>For an isolated system, <span class="math inline">\(\Delta S\geq0\)</span>: equality holds for a reversible change, and a positive change for an irreversible spontaneous change. Entropy is not merely ‘disorder’; it measures, in statistical mechanics, how many microscopic configurations are compatible with a macroscopic description.</p>
+<section id="the-clausius-construction" class="level3" data-number="7.9.1">
+<h3 data-number="7.9.1" class="anchored" data-anchor-id="the-clausius-construction"><span class="header-section-number">7.9.1</span> The Clausius construction</h3>
+<p>For a Carnot cycle, <span class="math inline">\(Q_H/T_H-Q_C/T_C=0\)</span>. An arbitrary reversible cycle can be approximated by many small reversible Carnot cycles; heat exchanges along internal boundaries cancel, giving</p>
+<p><span class="math display">\[\oint\frac{\delta Q_{\mathrm{rev}}}{T}=0.\]</span></p>
+<p>Take two reversible paths from state <span class="math inline">\(A\)</span> to <span class="math inline">\(B\)</span>. Following the first forward and the second backward makes a reversible closed cycle, so</p>
+<p><span class="math display">\[\int_A^B\!\left(\frac{\delta Q_{\mathrm{rev}}}{T}\right)_1+\int_B^A\!\left(\frac{\delta Q_{\mathrm{rev}}}{T}\right)_2=0.\]</span></p>
+<p>Reversing the limits of the second integral shows both paths give the same result. Therefore <span class="math inline">\(\delta Q_{\mathrm{rev}}/T\)</span> is an <strong>exact differential</strong>, <span class="math inline">\(dS\)</span>, even though <span class="math inline">\(\delta Q\)</span> itself is not. The factor <span class="math inline">\(1/T\)</span> is called an <em>integrating factor</em>.</p>
+<p>For a real process, entropy can be calculated along any convenient <strong>hypothetical reversible path</strong> between the same equilibrium states; do not insert an irreversible process’s actual <span class="math inline">\(\delta Q\)</span> directly into <span class="math inline">\(dS=\delta Q_{\mathrm{rev}}/T\)</span>.</p>
+</section>
+<section id="what-does-entropy-measure-and-why-does-it-predict-direction" class="level3" data-number="7.9.2">
+<h3 data-number="7.9.2" class="anchored" data-anchor-id="what-does-entropy-measure-and-why-does-it-predict-direction"><span class="header-section-number">7.9.2</span> What does entropy measure, and why does it predict direction?</h3>
+<p>Entropy is a <strong>property of the state</strong>, not a substance carried around in a container. Heat transfer carries entropy across a boundary, but irreversible processes also <strong>generate</strong> entropy. For a fixed amount of material at fixed volume, the fundamental thermodynamic definition is</p>
+<p><span class="math display">\[\left(\frac{\partial S}{\partial U}\right)_{V,N}=\frac1T.\]</span></p>
+<p>A colder body therefore gains <strong>more entropy per joule received</strong> than a hotter body loses per joule surrendered. This is why heat flows spontaneously from hot to cold, even though both directions would satisfy the first law. For example, transferring 100 J from a 400 K reservoir to a 300 K reservoir changes the reservoirs’ entropy by <span class="math inline">\(-0.250\)</span> and <span class="math inline">\(+0.333\,\mathrm{J\,K^{-1}}\)</span>, respectively. The net increase, <span class="math inline">\(+0.0833\,\mathrm{J\,K^{-1}}\)</span>, indicates the allowed direction. The reverse transfer as the <strong>only</strong> change would give <span class="math inline">\(-0.0833\,\mathrm{J\,K^{-1}}\)</span> and violate the second law.</p>
+<p>This also explains why entropy is not simply ‘disorder’ and why the phrase <strong>spontaneous</strong> means <em>thermodynamically favoured</em>, not necessarily <em>fast</em>. A transformation can be spontaneous yet kinetically extremely slow.</p>
+</section>
+<section id="entropy-of-an-ideal-gas" class="level3" data-number="7.9.3">
+<h3 data-number="7.9.3" class="anchored" data-anchor-id="entropy-of-an-ideal-gas"><span class="header-section-number">7.9.3</span> Entropy of an ideal gas</h3>
+<p>For a reversible ideal-gas change,</p>
+<p><span class="math display">\[\delta Q_{\mathrm{rev}}=nC_V\,dT+\frac{nRT}{V}\,dV.\]</span></p>
+<p>Divide by <span class="math inline">\(T\)</span> and integrate (constant heat capacity):</p>
+<p><span class="math display">\[\boxed{\Delta S=nC_V\ln\!\frac{T_2}{T_1}+nR\ln\!\frac{V_2}{V_1}}.\]</span></p>
+<p>At constant volume, <span class="math inline">\(\Delta S=nC_V\ln(T_2/T_1)\)</span>; at constant pressure, <span class="math inline">\(\Delta S=nC_P\ln(T_2/T_1)\)</span>.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Worked example 7.10 — Constant-volume heating">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Worked example 7.10 — Constant-volume heating
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Question.</strong> One mole of monatomic ideal gas is heated from 300 K to 400 K at constant volume. Find its entropy change.</p>
+<div class="callout callout-style-default callout-tip callout-titled" title="Click to reveal solution">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-20-contents" aria-controls="callout-20" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Click to reveal solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-20" class="callout-20-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\(\Delta S=(3R/2)\ln(400/300)=3.59\ \mathrm{J\,K^{-1}}\)</span>.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="worked-example-two-reversible-paths-different-heat-transfers-but-the-same-entropy-change" class="level3" data-number="7.9.4">
+<h3 data-number="7.9.4" class="anchored" data-anchor-id="worked-example-two-reversible-paths-different-heat-transfers-but-the-same-entropy-change"><span class="header-section-number">7.9.4</span> Worked example: two reversible paths, different heat transfers but the same entropy change</h3>
+<p>Consider <strong>one mole of monatomic ideal gas</strong> initially in equilibrium at <span class="math inline">\(A=(T_A=300\,\mathrm K,V_A=V_0)\)</span> and finally at <span class="math inline">\(B=(T_B=300\,\mathrm K,V_B=2V_0)\)</span>. We can join these states by two different <strong>reversible</strong> paths:</p>
+<ul>
+<li><strong>Path 1 (direct):</strong> reversible isothermal expansion <span class="math inline">\(A\rightarrow B\)</span> at 300 K.</li>
+<li><strong>Path 2 (indirect):</strong> reversible isobaric expansion <span class="math inline">\(A\rightarrow C\)</span>, with <span class="math inline">\(V_C=2V_0\)</span> and <span class="math inline">\(T_C=600\)</span> K, followed by reversible isochoric cooling <span class="math inline">\(C\rightarrow B\)</span> at <span class="math inline">\(V=2V_0\)</span>.</li>
+</ul>
+<div id="fig-ch7-two-paths" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch7-two-paths-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/chapter7/two_paths_PV.svg" class="img-fluid figure-img" style="width:85.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch7-two-paths-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;7.12: Two reversible paths between the same states A and B: a direct isotherm and an isobaric–isochoric route.
+</figcaption>
+</figure>
+</div>
+<p><strong>Path 1: isothermal expansion.</strong> Since <span class="math inline">\(\Delta U_1=0\)</span>,</p>
+<p><span class="math display">\[Q_1=W_1=nRT\ln\!\left(\frac{V_B}{V_A}\right)=(8.314)(300)\ln2=\boxed{1729\,\mathrm J}. \]</span></p>
+<p>The entropy change is</p>
+<p><span class="math display">\[\Delta S_1=\int_A^B\frac{\delta Q_{\mathrm{rev}}}{T}=\frac{Q_1}{300\,\mathrm K}=R\ln2=\boxed{5.76\,\mathrm{J\,K^{-1}}}. \]</span></p>
+<p><strong>Path 2: isobaric expansion followed by isochoric cooling.</strong> For a monatomic ideal gas, <span class="math inline">\(C_{P,m}=5R/2\)</span> and <span class="math inline">\(C_{V,m}=3R/2\)</span>. The first stage heats the gas from 300 K to 600 K at constant pressure:</p>
+<p><span class="math display">\[Q_{AC}=nC_{P,m}(600-300)=\frac52R(300)=\boxed{6236\,\mathrm J}. \]</span></p>
+<p>During <span class="math inline">\(C\rightarrow B\)</span>, the gas cools at constant volume:</p>
+<p><span class="math display">\[Q_{CB}=nC_{V,m}(300-600)=\frac32R(-300)=\boxed{-3741\,\mathrm J}. \]</span></p>
+<p>Consequently,</p>
+<p><span class="math display">\[\boxed{Q_2=Q_{AC}+Q_{CB}=2494\,\mathrm J\ne Q_1}. \]</span></p>
+<p>The corresponding entropy contributions must be integrated using the <strong>varying temperature</strong> of each stage, rather than dividing each stage’s heat by a single chosen temperature:</p>
+<p><span class="math display">\[\Delta S_{AC}=\int_{300}^{600}\frac{nC_{P,m}\,dT}{T}=\frac52R\ln2=14.41\,\mathrm{J\,K^{-1}},\]</span></p>
+<p><span class="math display">\[\Delta S_{CB}=\int_{600}^{300}\frac{nC_{V,m}\,dT}{T}=-\frac32R\ln2=-8.64\,\mathrm{J\,K^{-1}}.\]</span></p>
+<p>Adding the two gives</p>
+<p><span class="math display">\[\boxed{\Delta S_2=\left(C_{P,m}-C_{V,m}\right)\ln2=R\ln2=5.76\,\mathrm{J\,K^{-1}}=\Delta S_1}. \]</span></p>
+<p><strong>Why is this important?</strong> Both paths connect <strong>exactly the same equilibrium states</strong>. Their heat transfers differ by about 765 J, but their entropy changes are identical. In fact, because <span class="math inline">\(\Delta U=0\)</span> between <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span>, the work also differs by the same amount. If we follow path 1 from <span class="math inline">\(A\)</span> to <span class="math inline">\(B\)</span> and reverse path 2 from <span class="math inline">\(B\)</span> to <span class="math inline">\(A\)</span>, we form a reversible closed cycle for which</p>
+<p><span class="math display">\[\oint\delta Q=Q_1-Q_2\simeq-765\,\mathrm J\ne0,\qquad\boxed{\oint\frac{\delta Q_{\mathrm{rev}}}{T}=0}. \]</span></p>
+<p>Thus <strong>heat is not a state function</strong>, whereas <span class="math inline">\(\delta Q_{\mathrm{rev}}/T=dS\)</span> is an exact differential. The factor <span class="math inline">\(1/T\)</span> makes the integral independent of the reversible path. Note that the sign of <span class="math inline">\(\oint\delta Q\)</span> depends on the direction chosen for the cycle.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Worked example 7.11 — What is path-independent?">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Worked example 7.11 — What is path-independent?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Question.</strong> For the two paths above, which of <span class="math inline">\(Q\)</span>, <span class="math inline">\(W\)</span>, <span class="math inline">\(\Delta U\)</span> and <span class="math inline">\(\Delta S\)</span> must be equal?</p>
+<div class="callout callout-style-default callout-tip callout-titled" title="Click to reveal solution">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-22-contents" aria-controls="callout-22" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Click to reveal solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-22" class="callout-22-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\(\Delta U\)</span> and <span class="math inline">\(\Delta S\)</span> are equal because they are changes of state functions. <span class="math inline">\(Q\)</span> and <span class="math inline">\(W\)</span> are path-dependent and differ between paths.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="entropy-production-and-the-direction-of-heat-flow" class="level2" data-number="7.10">
+<h2 data-number="7.10" class="anchored" data-anchor-id="entropy-production-and-the-direction-of-heat-flow"><span class="header-section-number">7.10</span> Entropy production and the direction of heat flow</h2>
+<p>For an infinitesimal heat transfer <span class="math inline">\(\delta Q\)</span> from a hot reservoir <span class="math inline">\(T_H\)</span> to a cold reservoir <span class="math inline">\(T_C\)</span>, with <span class="math inline">\(T_H&gt;T_C\)</span>,</p>
+<p><span class="math display">\[dS_{\mathrm{total}}=-\frac{\delta Q}{T_H}+\frac{\delta Q}{T_C}=\delta Q\left(\frac1{T_C}-\frac1{T_H}\right)&gt;0.\]</span></p>
+<div id="fig-ch7-blocks" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch7-blocks-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/chapter7/Hot_and_cold_blocks.svg" class="img-fluid figure-img" style="width:82.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch7-blocks-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;7.13: Heat flow between hot and cold blocks.
+</figcaption>
+</figure>
+</div>
+<p>If <span class="math inline">\(100\ \mathrm J\)</span> moves between reservoirs at 400 K and 300 K, the total entropy increases by <span class="math inline">\(0.0833\ \mathrm{J\,K^{-1}}\)</span>. The hypothetical reverse transfer would reduce total entropy by the same amount and cannot occur as the sole change in an isolated system.</p>
+<p>For a finite body with heat capacity <span class="math inline">\(mc\)</span> assumed constant, a temperature change gives <span class="math inline">\(\Delta S=mc\ln(T_f/T_i)\)</span>, <strong>not</strong> <span class="math inline">\(mc(T_f-T_i)/T_i\)</span> except as a small-change approximation.</p>
+<p>More generally, for a closed system exchanging heat across a boundary at temperature <span class="math inline">\(T_b\)</span>,</p>
+<p><span class="math display">\[\Delta S=\int\frac{\delta Q}{T_b}+S_{\mathrm{gen}},\qquad S_{\mathrm{gen}}\ge0.\]</span></p>
+<p>Here <span class="math inline">\(S_{\mathrm{gen}}\)</span> is entropy generated by irreversibility. A reversible adiabatic change has <span class="math inline">\(S_{\mathrm{gen}}=0\)</span>; an irreversible adiabatic change can have <span class="math inline">\(S_{\mathrm{gen}}&gt;0\)</span>.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Worked example 7.12 — Two identical blocks">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Worked example 7.12 — Two identical blocks
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Question.</strong> Two identical blocks with constant heat capacity <span class="math inline">\(C\)</span> begin at 400 K and 300 K and are put into insulated thermal contact. Find the final temperature and total entropy change.</p>
+<div class="callout callout-style-default callout-tip callout-titled" title="Click to reveal solution">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-24-contents" aria-controls="callout-24" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Click to reveal solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-24" class="callout-24-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Conservation of energy gives <span class="math inline">\(T_f=(400+300)/2=350\ \mathrm K\)</span>. The entropy change is <span class="math inline">\(C\ln(350/400)+C\ln(350/300)=C\ln(350^2/120000)&gt;0\)</span> (about <span class="math inline">\(0.02062C\)</span> when <span class="math inline">\(C\)</span> is in J/K).</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<section id="extracting-work-from-two-finite-blocks" class="level3" data-number="7.10.1">
+<h3 data-number="7.10.1" class="anchored" data-anchor-id="extracting-work-from-two-finite-blocks"><span class="header-section-number">7.10.1</span> Extracting work from two finite blocks</h3>
+<p>Your problem class considers two identical 10 kg blocks, each with <span class="math inline">\(c=800\ \mathrm{J\,kg^{-1}\,K^{-1}}\)</span>, initially at <span class="math inline">\(400^\circ\mathrm C\)</span> and <span class="math inline">\(20^\circ\mathrm C\)</span>. Direct thermal contact gives a final temperature of <span class="math inline">\(210^\circ\mathrm C\)</span> and <strong>zero net work</strong>. If instead an ideal reversible engine operates between them, total entropy remains constant and their final <strong>absolute</strong> temperature is the geometric mean:</p>
+<p><span class="math display">\[T_f=\sqrt{T_{H,i}T_{C,i}}=\sqrt{673.15\times293.15}\ \mathrm K\simeq444.2\ \mathrm K\ (171.1^\circ\mathrm C).\]</span></p>
+<p>The work obtained is the initial total internal energy minus the final total internal energy:</p>
+<p><span class="math display">\[W=C\left(T_{H,i}+T_{C,i}-2T_f\right)\simeq0.63\ \mathrm{MJ},\quad C=8000\ \mathrm{J/K}.\]</span></p>
+<p>This shows why the same initial thermal energy can yield different amounts of useful work depending on how reversibly it is transferred.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Worked example 7.13 — Why a geometric mean?">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Worked example 7.13 — Why a geometric mean?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Question.</strong> Explain why a reversible engine between two identical finite blocks ends at the geometric rather than arithmetic mean temperature.</p>
+<div class="callout callout-style-default callout-tip callout-titled" title="Click to reveal solution">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-26-contents" aria-controls="callout-26" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Click to reveal solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-26" class="callout-26-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>A reversible combined system has <span class="math inline">\(\Delta S_{\mathrm{total}}=C\ln(T_f/T_{H,i})+C\ln(T_f/T_{C,i})=0\)</span>. Hence <span class="math inline">\(T_f^2=T_{H,i}T_{C,i}\)</span>. Direct contact instead conserves the sum of the blocks’ energies, giving the arithmetic mean.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="microscopic-entropy-and-the-arrow-of-time" class="level2" data-number="7.11">
+<h2 data-number="7.11" class="anchored" data-anchor-id="microscopic-entropy-and-the-arrow-of-time"><span class="header-section-number">7.11</span> Microscopic entropy and the arrow of time</h2>
+<p>Boltzmann’s statistical relation is</p>
+<p><span class="math display">\[\boxed{S=k_B\ln\Omega},\]</span></p>
+<p>where <span class="math inline">\(\Omega\)</span> is the number of accessible microstates consistent with the specified macrostate (in an appropriate statistical description). Macrostates with enormously more compatible microstates are overwhelmingly more probable, explaining why macroscopic processes exhibit a preferred direction even when the underlying microscopic dynamics are largely time-reversal symmetric.</p>
+<p>A hot object can have greater entropy than an otherwise identical cold object, yet <strong>each extra joule increases entropy less at high temperature</strong>:</p>
+<p><span class="math display">\[\left(\frac{\partial S}{\partial U}\right)_{V,N}=\frac1T.\]</span></p>
+<p>At constant volume, adding 100 J to one mole of monatomic ideal gas increases its temperature by approximately 8.02 K regardless of starting temperature, but its entropy increase is about 0.329 J/K starting at 300 K and about 0.166 J/K starting at 600 K. The distinction is between the <em>total</em> entropy and the <em>marginal increase</em> in entropy per joule.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Worked example 7.14 — The arrow of time">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Worked example 7.14 — The arrow of time
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Question.</strong> Why does a film of hot and cold blocks reaching a common temperature look natural forwards but implausible backwards?</p>
+<div class="callout callout-style-default callout-tip callout-titled" title="Click to reveal solution">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-28-contents" aria-controls="callout-28" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Click to reveal solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-28" class="callout-28-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Forward evolution produces entropy and moves towards macrostates compatible with vastly more microscopic configurations. The reverse sequence would require an extraordinarily special fluctuation, reducing the entropy of an effectively isolated system.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="from-steam-engines-to-the-fate-of-the-universe" class="level2" data-number="7.12">
+<h2 data-number="7.12" class="anchored" data-anchor-id="from-steam-engines-to-the-fate-of-the-universe"><span class="header-section-number">7.12</span> From steam engines to the fate of the universe</h2>
+<section id="why-was-the-early-universe-low-in-entropy" class="level3" data-number="7.12.1">
+<h3 data-number="7.12.1" class="anchored" data-anchor-id="why-was-the-early-universe-low-in-entropy"><span class="header-section-number">7.12.1</span> Why was the early universe low in entropy?</h3>
+<p>The early universe was extremely hot and its matter and radiation were close to local thermal equilibrium. That does <strong>not</strong> mean its <em>total</em> entropy, including gravity, was maximised. The observed near-uniform distribution of matter represented an unusually low-<strong>gravitational-entropy</strong> condition: gravity allows clumping, collapse and ultimately black-hole formation. This helps explain how an initially hot universe could nevertheless possess the low-entropy boundary condition required for a cosmological arrow of time. The origin of that boundary condition remains a profound open question.</p>
+<p>It is important to distinguish the entropy of the observable region at a specified epoch, the entropy of the entire universe (which may be spatially infinite), and entropy attributed to horizons. There is <strong>no single precisely measured number for ‘the entropy at the Big Bang’</strong>.</p>
+</section>
+<section id="where-is-the-entropy-today" class="level3" data-number="7.12.2">
+<h3 data-number="7.12.2" class="anchored" data-anchor-id="where-is-the-entropy-today"><span class="header-section-number">7.12.2</span> Where is the entropy today?</h3>
+<p>Radiation in the cosmic microwave background carries substantial entropy, but <strong>astrophysical black holes, especially supermassive black holes, dominate many estimates of entropy within the present observable universe</strong>. The numbers depend on the adopted black-hole population and on which cosmic horizons are included. As an indicative scale, the CMB entropy within today’s observable universe is of order <span class="math inline">\(10^{88}k_B\)</span>, while estimates for the entropy in supermassive black holes are of order <span class="math inline">\(10^{103}\)</span>–<span class="math inline">\(10^{104}k_B\)</span>. These are approximate, model-dependent inventories, not direct measurements of a universal total.</p>
+</section>
+<section id="black-holes-enormous-entropy-tiny-temperature" class="level3" data-number="7.12.3">
+<h3 data-number="7.12.3" class="anchored" data-anchor-id="black-holes-enormous-entropy-tiny-temperature"><span class="header-section-number">7.12.3</span> Black holes: enormous entropy, tiny temperature</h3>
+<p>For an uncharged, non-rotating (Schwarzschild) black hole, the Bekenstein–Hawking entropy and Hawking temperature are</p>
+<p><span class="math display">\[S_{\mathrm{BH}}=\frac{k_Bc^3A}{4G\hbar}=\frac{4\pi k_BG M^2}{\hbar c},\qquad T_H=\frac{\hbar c^3}{8\pi GMk_B}.\]</span></p>
+<p>Consequently <span class="math inline">\(S_{\mathrm{BH}}\propto M^2\)</span> but <span class="math inline">\(T_H\propto M^{-1}\)</span>. A <span class="math inline">\(10M_\odot\)</span> black hole has <span class="math inline">\(T_H\simeq6.2\times10^{-9}\ \mathrm K\)</span>, while a <span class="math inline">\(10^9M_\odot\)</span> black hole has <span class="math inline">\(T_H\simeq6.2\times10^{-17}\ \mathrm K\)</span>.</p>
+<div id="fig-ch7-blackhole" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch7-blackhole-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/chapter7/black_hole_scaling.svg" class="img-fluid figure-img" style="width:90.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch7-blackhole-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;7.14: Mass, entropy and Hawking temperature scaling for idealised black holes.
+</figcaption>
+</figure>
+</div>
+<p><strong>Astronomical image note.</strong> An Event Horizon Telescope image of M87* and a NASA/ESA scientific visualisation of an accretion disc would complement this section. They are <strong>not embedded in this offline draft</strong> because the exact downloadable images and reuse attributions have not yet been verified. The original schematic above is included and ready to use.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Worked example 7.15 — Black-hole scaling">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Worked example 7.15 — Black-hole scaling
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Question.</strong> If the mass of a Schwarzschild black hole doubles, how do its entropy and Hawking temperature change?</p>
+<div class="callout callout-style-default callout-tip callout-titled" title="Click to reveal solution">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-30-contents" aria-controls="callout-30" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Click to reveal solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-30" class="callout-30-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Since <span class="math inline">\(S\propto M^2\)</span>, entropy becomes four times larger. Since <span class="math inline">\(T_H\propto1/M\)</span>, Hawking temperature is halved.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="heat-death-the-eventual-loss-of-useful-gradients" class="level3" data-number="7.12.4">
+<h3 data-number="7.12.4" class="anchored" data-anchor-id="heat-death-the-eventual-loss-of-useful-gradients"><span class="header-section-number">7.12.4</span> Heat death: the eventual loss of useful gradients</h3>
+<p>In the standard picture of continued accelerated cosmic expansion, star formation eventually dwindles, stellar remnants dominate, and black holes may evaporate over extraordinarily long times. The phrase <strong>heat death</strong> does not mean everything reaches one ordinary temperature in a finite box. It means that accessible energy differences and the ability to extract organised work become vanishingly small. The detailed far future depends on cosmology and on physics over immense timescales; it is a conditional projection, not an experimentally observed endpoint.</p>
+<p>The extraordinary historical connection is worth remembering: efforts to improve the efficiency of steam engines led to a law that helps explain the direction of time and may constrain the universe’s ultimate future.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Worked example 7.16 — What does heat death mean?">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Worked example 7.16 — What does heat death mean?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Question.</strong> Does heat death violate energy conservation?</p>
+<div class="callout callout-style-default callout-tip callout-titled" title="Click to reveal solution">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-32-contents" aria-controls="callout-32" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Click to reveal solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-32" class="callout-32-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>No.&nbsp;The second law concerns the degradation of <em>available work</em>, not the disappearance of energy. Global energy conservation in an expanding universe also requires care because a general globally conserved energy need not be definable in cosmological spacetime.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="summary-questions" class="level2" data-number="7.13">
+<h2 data-number="7.13" class="anchored" data-anchor-id="summary-questions"><span class="header-section-number">7.13</span> Summary questions</h2>
+<p>The following questions consolidate the assessed material and include optional extensions. Fully worked solutions are provided in <a href="chapter7-solutions.qmd">Chapter 7 — Summary solutions</a>.</p>
+<ol type="1">
+<li>Explain why the first law alone does not determine the direction of heat transfer between two bodies.</li>
+<li>Define a reversible process and explain why a slowly moving piston with friction is not reversible.</li>
+<li>One mole of ideal gas expands reversibly and isothermally at 350 K from 2.0 L to 5.0 L. Calculate work, heat and internal-energy change.</li>
+<li>Derive <span class="math inline">\(TV^{\gamma-1}=\mathrm{constant}\)</span> for a reversible adiabatic ideal-gas process.</li>
+<li>One mole of diatomic ideal gas at 300 K expands reversibly and adiabatically to twice its volume. Take <span class="math inline">\(\gamma=1.4\)</span>. Calculate the final temperature and work.</li>
+<li>A heat engine absorbs 2.0 kJ and rejects 1.3 kJ per cycle. Determine its work and efficiency.</li>
+<li>Describe the four stages of a Carnot engine and sketch its <span class="math inline">\(P\)</span>–<span class="math inline">\(V\)</span> diagram.</li>
+<li>A Carnot engine operates between 800 K and 320 K and receives 5.0 kJ per cycle. Find maximum work and rejected heat.</li>
+<li>Explain the distinct roles of the displacer, power piston and flywheel in a demonstration Stirling engine.</li>
+<li>State the Kelvin–Planck and Clausius formulations of the second law, explaining why they are equivalent.</li>
+<li>A refrigerator extracts 900 J while consuming 300 J of work. Find its COP and rejected heat.</li>
+<li>Calculate the entropy increase when 2.0 mol of monatomic ideal gas is heated at constant volume from 300 K to 450 K.</li>
+<li>Calculate the total entropy change when 200 J transfers from a 500 K reservoir to a 250 K reservoir. Explain the sign.</li>
+<li>Two identical insulated blocks with constant heat capacity <span class="math inline">\(C=1000\ \mathrm{J/K}\)</span> begin at 400 K and 300 K. Find the final temperature after direct contact and the total entropy generated.</li>
+<li>For the blocks in Question 14, replace direct contact by an ideal reversible engine. Find the final common temperature and maximum work.</li>
+<li>Show that the entropy change of an ideal gas between fixed equilibrium states is independent of the reversible path.</li>
+<li>Derive the ideal Otto-cycle efficiency and evaluate it for <span class="math inline">\(r=8\)</span> and <span class="math inline">\(\gamma=1.4\)</span>.</li>
+<li>Explain why the early universe can be described as low in gravitational entropy despite being hot and nearly uniform.</li>
+<li>Estimate the ratio of Hawking temperatures and entropies for black holes of masses <span class="math inline">\(10M_\odot\)</span> and <span class="math inline">\(10^9M_\odot\)</span>.</li>
+<li><strong>Extension:</strong> Explain the distinction between entropy production and the loss of useful work, and relate it to the possible heat death of the universe.</li>
+</ol>
+</section>
+<section id="appendix-7a-enthalpy-beyond-the-examinable-material" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="appendix-7a-enthalpy-beyond-the-examinable-material">Appendix 7A — Enthalpy (beyond the examinable material)</h2>
+<p>Enthalpy is the state function</p>
+<p><span class="math display">\[\boxed{H=U+PV}.\]</span></p>
+<p>For a closed system doing only reversible <span class="math inline">\(P\,dV\)</span> work, <span class="math inline">\(dU=\delta Q-P\,dV\)</span>. Hence</p>
+<p><span class="math display">\[dH=dU+P\,dV+V\,dP=\delta Q+V\,dP.\]</span></p>
+<p>At constant pressure, <span class="math inline">\(\boxed{\Delta H=Q_P}\)</span>, provided the only work is pressure–volume work and the relevant boundary conditions hold. For an ideal gas, <span class="math inline">\(\Delta H=nC_P\Delta T\)</span>. Enthalpy is also useful for <strong>flowing fluids</strong>, because <span class="math inline">\(h=u+Pv\)</span> includes the pressure/flow-work contribution; in a steady, adiabatic throttle with negligible kinetic and potential energy changes, <span class="math inline">\(h_1\simeq h_2\)</span>.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Worked example 7A.1 — Constant-pressure heating">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Worked example 7A.1 — Constant-pressure heating
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Question.</strong> Five moles of diatomic ideal gas are heated by 80 K at constant pressure. Take <span class="math inline">\(C_P=7R/2\)</span>. Find <span class="math inline">\(\Delta H\)</span>.</p>
+<div class="callout callout-style-default callout-tip callout-titled" title="Click to reveal solution">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-34-contents" aria-controls="callout-34" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Click to reveal solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-34" class="callout-34-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\(\Delta H=nC_P\Delta T=5(7R/2)(80)\simeq11.64\ \mathrm{kJ}\)</span>.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="appendix-7b-helmholtz-free-energy-beyond-the-examinable-material" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="appendix-7b-helmholtz-free-energy-beyond-the-examinable-material">Appendix 7B — Helmholtz free energy (beyond the examinable material)</h2>
+<p>The Helmholtz free energy is</p>
+<p><span class="math display">\[\boxed{F=U-TS}.\]</span></p>
+<p>Differentiating and using the fundamental relation for a simple compressible closed system of fixed composition, <span class="math inline">\(dU=T\,dS-P\,dV\)</span>, gives</p>
+<p><span class="math display">\[dF=-S\,dT-P\,dV.\]</span></p>
+<p>At fixed temperature and volume, the second law implies <span class="math inline">\(\Delta F\le0\)</span> for a spontaneous process in contact with a thermal reservoir; equilibrium minimises <span class="math inline">\(F\)</span> under those constraints. For an isothermal process, the decrease in <span class="math inline">\(F\)</span> sets the maximum total work obtainable under appropriate reservoir conditions; if volume is fixed, this is non-expansion work.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Worked example 7B.1 — Spontaneity">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Worked example 7B.1 — Spontaneity
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Question.</strong> A closed system at fixed <span class="math inline">\(T,V\)</span> changes from <span class="math inline">\(F_A=150\ \mathrm J\)</span> to <span class="math inline">\(F_B=120\ \mathrm J\)</span>. Is this direction thermodynamically permitted?</p>
+<div class="callout callout-style-default callout-tip callout-titled" title="Click to reveal solution">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-36-contents" aria-controls="callout-36" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Click to reveal solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-36" class="callout-36-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Yes: <span class="math inline">\(\Delta F=-30\ \mathrm J&lt;0\)</span>, consistent with a spontaneous change at fixed <span class="math inline">\(T,V\)</span>.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="appendix-7c-gibbs-free-energy-beyond-the-examinable-material" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="appendix-7c-gibbs-free-energy-beyond-the-examinable-material">Appendix 7C — Gibbs free energy (beyond the examinable material)</h2>
+<p>The Gibbs free energy is</p>
+<p><span class="math display">\[\boxed{G=H-TS=U+PV-TS}.\]</span></p>
+<p>For a simple compressible closed system of fixed composition,</p>
+<p><span class="math display">\[dG=-S\,dT+V\,dP.\]</span></p>
+<p>At constant temperature and pressure, a spontaneous process has <span class="math inline">\(\Delta G\le0\)</span> and equilibrium minimises <span class="math inline">\(G\)</span>. In chemical reactions, composition changes must also be included: <span class="math inline">\(dG=-S\,dT+V\,dP+\sum_i\mu_i\,dn_i\)</span>. Under suitable conditions, <span class="math inline">\(-\Delta G\)</span> is the maximum <strong>non-expansion</strong> work available. This explains the importance of Gibbs energy in phase equilibria, chemistry and biology.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Worked example 7C.1 — Free-energy balance">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Worked example 7C.1 — Free-energy balance
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Question.</strong> At constant temperature and pressure a process has <span class="math inline">\(\Delta H=-40\ \mathrm{kJ}\)</span> and <span class="math inline">\(T\Delta S=-15\ \mathrm{kJ}\)</span>. Find <span class="math inline">\(\Delta G\)</span> and interpret its sign.</p>
+<div class="callout callout-style-default callout-tip callout-titled" title="Click to reveal solution">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-38-contents" aria-controls="callout-38" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Click to reveal solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-38" class="callout-38-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\(\Delta G=\Delta H-T\Delta S=-40-(-15)=-25\ \mathrm{kJ}\)</span>. A negative value favours the forward change thermodynamically at the specified <span class="math inline">\(T,P\)</span>; it says nothing about the rate.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="appendix-7d-additional-mathematical-notes-beyond-the-examinable-material" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="appendix-7d-additional-mathematical-notes-beyond-the-examinable-material">Appendix 7D — Additional mathematical notes (beyond the examinable material)</h2>
+<section id="exact-differentials-and-integrating-factors" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="exact-differentials-and-integrating-factors">Exact differentials and integrating factors</h3>
+<p>For a monatomic or diatomic ideal gas with constant <span class="math inline">\(C_V\)</span>, <span class="math inline">\(\delta Q_{\mathrm{rev}}=nC_V\,dT+(nRT/V)\,dV\)</span>. Its coefficients have unequal cross derivatives: <span class="math inline">\(\partial(nC_V)/\partial V=0\)</span> whereas <span class="math inline">\(\partial(nRT/V)/\partial T=nR/V\)</span>. Thus heat is path-dependent. Dividing by <span class="math inline">\(T\)</span> gives <span class="math inline">\(nC_V/T\)</span> and <span class="math inline">\(nR/V\)</span>, whose cross derivatives are both zero; the resulting differential is exact and defines <span class="math inline">\(dS\)</span>.</p>
+</section>
+<section id="clausius-inequality-and-unavailable-work" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="clausius-inequality-and-unavailable-work">Clausius inequality and unavailable work</h3>
+<p>For a cyclic device, the Clausius inequality is <span class="math inline">\(\oint\delta Q/T_b\le0\)</span> with the heat boundary temperature <span class="math inline">\(T_b\)</span>. For a process interacting with a reference environment at <span class="math inline">\(T_0\)</span>, entropy generation destroys useful-work potential. Under the usual exergy-analysis assumptions, the <strong>Gouy–Stodola relation</strong> is <span class="math inline">\(W_{\mathrm{lost}}=T_0S_{\mathrm{gen}}\)</span>. Energy remains conserved while its ability to perform useful work declines.</p>
+</section>
+<section id="notes-on-scope-and-figures" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="notes-on-scope-and-figures">Notes on scope and figures</h3>
+<p>The lecture figures in this chapter come from the supplied Chapter 7 figure archive. The Stirling mechanism and black-hole scaling diagrams are original schematics prepared for this chapter. Astronomical photographs are deliberately left as a clearly identified follow-up rather than inserting unverified image URLs or unconfirmed licences. The core chapter is based on the supplied lecture slides, transcripts and problem-class materials; cosmology and black-hole formulas are supplementary explanatory material. Numerical examples assume ideal gases and constant heat capacities unless stated otherwise.</p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./chapter-06-first-law.html" class="pagination-link" aria-label="The First Law of Thermodynamics">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">The First Law of Thermodynamics</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./chapter-08-liquids.html" class="pagination-link" aria-label="Liquids">
+        <span class="nav-page-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Liquids</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

@@ -36,6 +36,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./chapter-07-second-law.html" rel="next">
 <link href="./chapter-05-real-gases.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -183,6 +184,18 @@ window.Quarto = {
  <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">The First Law of Thermodynamics</span></span></a>
   </div>
 </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-07-second-law.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">The Second Law of Thermodynamics</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-08-liquids.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Liquids</span></span></a>
+  </div>
+</li>
     </ul>
     </div>
 </nav>
@@ -194,18 +207,18 @@ window.Quarto = {
    
   <ul>
   <li><a href="#learning-outcomes" id="toc-learning-outcomes" class="nav-link active" data-scroll-target="#learning-outcomes"><span class="header-section-number">6.1</span> Learning outcomes</a></li>
-  <li><a href="#systems-equilibrium-and-state-variables" id="toc-systems-equilibrium-and-state-variables" class="nav-link" data-scroll-target="#systems-equilibrium-and-state-variables"><span class="header-section-number">6.2</span> 6.1 Systems, equilibrium and state variables</a></li>
-  <li><a href="#internal-energy-and-state-functions" id="toc-internal-energy-and-state-functions" class="nav-link" data-scroll-target="#internal-energy-and-state-functions"><span class="header-section-number">6.3</span> 6.2 Internal energy and state functions</a></li>
-  <li><a href="#heat-work-and-the-first-law" id="toc-heat-work-and-the-first-law" class="nav-link" data-scroll-target="#heat-work-and-the-first-law"><span class="header-section-number">6.4</span> 6.3 Heat, work and the first law</a></li>
-  <li><a href="#pressurevolume-work" id="toc-pressurevolume-work" class="nav-link" data-scroll-target="#pressurevolume-work"><span class="header-section-number">6.5</span> 6.4 Pressure–volume work</a></li>
-  <li><a href="#heat-capacities-and-mayers-relation" id="toc-heat-capacities-and-mayers-relation" class="nav-link" data-scroll-target="#heat-capacities-and-mayers-relation"><span class="header-section-number">6.6</span> 6.5 Heat capacities and Mayer’s relation</a></li>
-  <li><a href="#integrating-heat-capacity-over-temperature" id="toc-integrating-heat-capacity-over-temperature" class="nav-link" data-scroll-target="#integrating-heat-capacity-over-temperature"><span class="header-section-number">6.7</span> 6.6 Integrating heat capacity over temperature</a></li>
-  <li><a href="#enthalpy-and-heating-at-constant-pressure" id="toc-enthalpy-and-heating-at-constant-pressure" class="nav-link" data-scroll-target="#enthalpy-and-heating-at-constant-pressure"><span class="header-section-number">6.8</span> 6.7 Enthalpy and heating at constant pressure</a></li>
-  <li><a href="#reversible-isothermal-processes" id="toc-reversible-isothermal-processes" class="nav-link" data-scroll-target="#reversible-isothermal-processes"><span class="header-section-number">6.9</span> 6.8 Reversible isothermal processes</a></li>
-  <li><a href="#reversible-adiabatic-processes" id="toc-reversible-adiabatic-processes" class="nav-link" data-scroll-target="#reversible-adiabatic-processes"><span class="header-section-number">6.10</span> 6.9 Reversible adiabatic processes</a></li>
-  <li><a href="#joules-experiments-and-free-expansion" id="toc-joules-experiments-and-free-expansion" class="nav-link" data-scroll-target="#joules-experiments-and-free-expansion"><span class="header-section-number">6.11</span> 6.10 Joule’s experiments and free expansion</a></li>
-  <li><a href="#comparing-processes-and-combining-stages" id="toc-comparing-processes-and-combining-stages" class="nav-link" data-scroll-target="#comparing-processes-and-combining-stages"><span class="header-section-number">6.12</span> 6.11 Comparing processes and combining stages</a></li>
-  <li><a href="#summary-and-practice-questions" id="toc-summary-and-practice-questions" class="nav-link" data-scroll-target="#summary-and-practice-questions"><span class="header-section-number">6.13</span> 6.12 Summary and practice questions</a></li>
+  <li><a href="#systems-equilibrium-and-state-variables" id="toc-systems-equilibrium-and-state-variables" class="nav-link" data-scroll-target="#systems-equilibrium-and-state-variables"><span class="header-section-number">6.2</span> Systems, equilibrium and state variables</a></li>
+  <li><a href="#internal-energy-and-state-functions" id="toc-internal-energy-and-state-functions" class="nav-link" data-scroll-target="#internal-energy-and-state-functions"><span class="header-section-number">6.3</span> Internal energy and state functions</a></li>
+  <li><a href="#heat-work-and-the-first-law" id="toc-heat-work-and-the-first-law" class="nav-link" data-scroll-target="#heat-work-and-the-first-law"><span class="header-section-number">6.4</span> Heat, work and the first law</a></li>
+  <li><a href="#pressurevolume-work" id="toc-pressurevolume-work" class="nav-link" data-scroll-target="#pressurevolume-work"><span class="header-section-number">6.5</span> Pressure–volume work</a></li>
+  <li><a href="#heat-capacities-and-mayers-relation" id="toc-heat-capacities-and-mayers-relation" class="nav-link" data-scroll-target="#heat-capacities-and-mayers-relation"><span class="header-section-number">6.6</span> Heat capacities and Mayer’s relation</a></li>
+  <li><a href="#integrating-heat-capacity-over-temperature" id="toc-integrating-heat-capacity-over-temperature" class="nav-link" data-scroll-target="#integrating-heat-capacity-over-temperature"><span class="header-section-number">6.7</span> Integrating heat capacity over temperature</a></li>
+  <li><a href="#enthalpy-and-heating-at-constant-pressure" id="toc-enthalpy-and-heating-at-constant-pressure" class="nav-link" data-scroll-target="#enthalpy-and-heating-at-constant-pressure"><span class="header-section-number">6.8</span> Enthalpy and heating at constant pressure</a></li>
+  <li><a href="#reversible-isothermal-processes" id="toc-reversible-isothermal-processes" class="nav-link" data-scroll-target="#reversible-isothermal-processes"><span class="header-section-number">6.9</span> Reversible isothermal processes</a></li>
+  <li><a href="#reversible-adiabatic-processes" id="toc-reversible-adiabatic-processes" class="nav-link" data-scroll-target="#reversible-adiabatic-processes"><span class="header-section-number">6.10</span> Reversible adiabatic processes</a></li>
+  <li><a href="#joules-experiments-and-free-expansion" id="toc-joules-experiments-and-free-expansion" class="nav-link" data-scroll-target="#joules-experiments-and-free-expansion"><span class="header-section-number">6.11</span> Joule’s experiments and free expansion</a></li>
+  <li><a href="#comparing-processes-and-combining-stages" id="toc-comparing-processes-and-combining-stages" class="nav-link" data-scroll-target="#comparing-processes-and-combining-stages"><span class="header-section-number">6.12</span> Comparing processes and combining stages</a></li>
+  <li><a href="#summary-and-practice-questions" id="toc-summary-and-practice-questions" class="nav-link" data-scroll-target="#summary-and-practice-questions"><span class="header-section-number">6.13</span> Summary and practice questions</a></li>
   <li><a href="#appendix-6a-real-gas-internal-energy-beyond-the-examinable-material" id="toc-appendix-6a-real-gas-internal-energy-beyond-the-examinable-material" class="nav-link" data-scroll-target="#appendix-6a-real-gas-internal-energy-beyond-the-examinable-material">Appendix 6A — Real-gas internal energy (beyond the examinable material)</a></li>
   <li><a href="#appendix-6b-adiabatic-sound-speed-beyond-the-examinable-material" id="toc-appendix-6b-adiabatic-sound-speed-beyond-the-examinable-material" class="nav-link" data-scroll-target="#appendix-6b-adiabatic-sound-speed-beyond-the-examinable-material">Appendix 6B — Adiabatic sound speed (beyond the examinable material)</a></li>
   </ul>
@@ -263,7 +276,7 @@ window.Quarto = {
 <p>The first law is an expression of <strong>energy conservation</strong>. We will use the ideal-gas equation of state from Chapter 3 and the distinction between real and ideal gases developed in Chapter 5. The lecture sequence motivating this chapter starts with equilibrium and state functions, revisits Joule’s experiments, and then develops reversible adiabatic expansion. We add more worked calculations to make those ideas easier to apply.</p>
 </section>
 <section id="systems-equilibrium-and-state-variables" class="level2" data-number="6.2">
-<h2 data-number="6.2" class="anchored" data-anchor-id="systems-equilibrium-and-state-variables"><span class="header-section-number">6.2</span> 6.1 Systems, equilibrium and state variables</h2>
+<h2 data-number="6.2" class="anchored" data-anchor-id="systems-equilibrium-and-state-variables"><span class="header-section-number">6.2</span> Systems, equilibrium and state variables</h2>
 <p>A <strong>system</strong> is the part of the world we choose to study; everything else is the <strong>surroundings</strong>. A <strong>closed system</strong> exchanges energy but not matter. An <strong>isolated system</strong> exchanges neither matter nor energy. An <strong>open system</strong> can exchange both.</p>
 <p>In thermodynamic equilibrium, the macroscopic properties of the system do not change spontaneously. Thermal equilibrium means no net heat flow; mechanical equilibrium means no unbalanced macroscopic forces; and chemical equilibrium means no net change driven by chemical reactions or matter transfer.</p>
 <p>Pressure <span class="math inline">\(P\)</span>, volume <span class="math inline">\(V\)</span> and temperature <span class="math inline">\(T\)</span> are <strong>state variables</strong>: their values describe the current equilibrium state, irrespective of how that state was reached. A thermodynamic process is a change between states.</p>
@@ -297,7 +310,7 @@ Figure&nbsp;6.1: A piston illustrates a gas system in mechanical equilibrium wit
 </div>
 </section>
 <section id="internal-energy-and-state-functions" class="level2" data-number="6.3">
-<h2 data-number="6.3" class="anchored" data-anchor-id="internal-energy-and-state-functions"><span class="header-section-number">6.3</span> 6.2 Internal energy and state functions</h2>
+<h2 data-number="6.3" class="anchored" data-anchor-id="internal-energy-and-state-functions"><span class="header-section-number">6.3</span> Internal energy and state functions</h2>
 <p>The internal energy <span class="math inline">\(U\)</span> is the sum of microscopic kinetic and potential energies associated with the particles of a system. It does <strong>not</strong> include the kinetic energy of the entire system moving through the laboratory, or its gravitational potential energy as a whole.</p>
 <p>Internal energy is a <strong>state function</strong>. Thus</p>
 <p><span class="math display">\[
@@ -342,7 +355,7 @@ Figure&nbsp;6.1: A piston illustrates a gas system in mechanical equilibrium wit
 </div>
 </section>
 <section id="heat-work-and-the-first-law" class="level2" data-number="6.4">
-<h2 data-number="6.4" class="anchored" data-anchor-id="heat-work-and-the-first-law"><span class="header-section-number">6.4</span> 6.3 Heat, work and the first law</h2>
+<h2 data-number="6.4" class="anchored" data-anchor-id="heat-work-and-the-first-law"><span class="header-section-number">6.4</span> Heat, work and the first law</h2>
 <p>We use the convention</p>
 <p><span class="math display">\[\boxed{\Delta U=Q-W,} \tag{6.3}\]</span></p>
 <p>where <span class="math inline">\(Q\)</span> is heat transferred <strong>into</strong> the system and <span class="math inline">\(W\)</span> is work done <strong>by</strong> the system. Equivalently, <span class="math inline">\(dU=\delta Q-\delta W\)</span>. Some textbooks define <span class="math inline">\(W\)</span> as work done <em>on</em> the system, giving <span class="math inline">\(\Delta U=Q+W_{\mathrm{on}}\)</span>. Both conventions are valid; do not mix them.</p>
@@ -452,7 +465,7 @@ Figure&nbsp;6.2: Heat and work can each change the energy of a gas.
 </div>
 </section>
 <section id="pressurevolume-work" class="level2" data-number="6.5">
-<h2 data-number="6.5" class="anchored" data-anchor-id="pressurevolume-work"><span class="header-section-number">6.5</span> 6.4 Pressure–volume work</h2>
+<h2 data-number="6.5" class="anchored" data-anchor-id="pressurevolume-work"><span class="header-section-number">6.5</span> Pressure–volume work</h2>
 <p>For a piston of area <span class="math inline">\(A\)</span> moving a small distance <span class="math inline">\(dx\)</span> against external pressure <span class="math inline">\(P_{\mathrm{ext}}\)</span>, the force exerted by the gas against the surroundings is <span class="math inline">\(P_{\mathrm{ext}}A\)</span> in a mechanically balanced, frictionless displacement. As <span class="math inline">\(dV=A\,dx\)</span>,</p>
 <p><span class="math display">\[\boxed{\delta W=P_{\mathrm{ext}}\,dV,\qquad W=\int_{V_1}^{V_2}P_{\mathrm{ext}}\,dV.} \tag{6.4}\]</span></p>
 <p>For a <strong>quasistatic reversible</strong> process, <span class="math inline">\(P_{\mathrm{ext}}\)</span> differs infinitesimally from the gas pressure <span class="math inline">\(P\)</span>, so <span class="math inline">\(W_{\mathrm{rev}}=\int P\,dV\)</span>. In a rapid irreversible expansion, we must not simply integrate the gas’s equilibrium equation of state to obtain actual work.</p>
@@ -518,7 +531,7 @@ Figure&nbsp;6.2: Heat and work can each change the energy of a gas.
 </div>
 </section>
 <section id="heat-capacities-and-mayers-relation" class="level2" data-number="6.6">
-<h2 data-number="6.6" class="anchored" data-anchor-id="heat-capacities-and-mayers-relation"><span class="header-section-number">6.6</span> 6.5 Heat capacities and Mayer’s relation</h2>
+<h2 data-number="6.6" class="anchored" data-anchor-id="heat-capacities-and-mayers-relation"><span class="header-section-number">6.6</span> Heat capacities and Mayer’s relation</h2>
 <p>The molar heat capacities of a gas are defined by the heat required per mole per unit temperature change under specified conditions:</p>
 <p><span class="math display">\[C_{V,m}=\frac1n\left(\frac{\delta Q}{dT}\right)_V,\qquad C_{P,m}=\frac1n\left(\frac{\delta Q}{dT}\right)_P.\]</span></p>
 <p>At constant volume, pressure–volume work vanishes, so <span class="math inline">\(\delta Q_V=dU=nC_{V,m}\,dT\)</span>. At constant pressure, the gas can expand and do work as it warms. For an ideal gas, differentiating <span class="math inline">\(PV=nRT\)</span> at constant <span class="math inline">\(P\)</span> gives <span class="math inline">\(P\,dV=nR\,dT\)</span>. Hence</p>
@@ -617,7 +630,7 @@ Figure&nbsp;6.2: Heat and work can each change the energy of a gas.
 </div>
 </section>
 <section id="integrating-heat-capacity-over-temperature" class="level2" data-number="6.7">
-<h2 data-number="6.7" class="anchored" data-anchor-id="integrating-heat-capacity-over-temperature"><span class="header-section-number">6.7</span> 6.6 Integrating heat capacity over temperature</h2>
+<h2 data-number="6.7" class="anchored" data-anchor-id="integrating-heat-capacity-over-temperature"><span class="header-section-number">6.7</span> Integrating heat capacity over temperature</h2>
 <p>For an ideal gas, <span class="math inline">\(U\)</span> is a state function and <span class="math inline">\(dU=nC_{V,m}(T)dT\)</span>. Therefore, the integral gives exactly the same result as <span class="math inline">\(U_2-U_1\)</span>; the advantage is that it allows the change to be <strong>calculated from measurable heat capacity</strong>.</p>
 <div class="callout callout-style-default callout-note callout-titled" title="Worked example 6.9 — Temperature-dependent heat capacity">
 <div class="callout-header d-flex align-content-center">
@@ -651,7 +664,7 @@ Figure&nbsp;6.2: Heat and work can each change the energy of a gas.
 </div>
 </section>
 <section id="enthalpy-and-heating-at-constant-pressure" class="level2" data-number="6.8">
-<h2 data-number="6.8" class="anchored" data-anchor-id="enthalpy-and-heating-at-constant-pressure"><span class="header-section-number">6.8</span> 6.7 Enthalpy and heating at constant pressure</h2>
+<h2 data-number="6.8" class="anchored" data-anchor-id="enthalpy-and-heating-at-constant-pressure"><span class="header-section-number">6.8</span> Enthalpy and heating at constant pressure</h2>
 <p>The <strong>enthalpy</strong> of a system is defined as</p>
 <p><span class="math display">\[\boxed{H=U+PV.} \tag{6.7}\]</span></p>
 <p>For a closed system doing only pressure–volume work at constant external pressure, with initial and final mechanical equilibrium and no other work modes, <span class="math inline">\(Q_P=\Delta H\)</span>. For an ideal gas, <span class="math inline">\(H=H(T)\)</span> and</p>
@@ -717,7 +730,7 @@ Figure&nbsp;6.2: Heat and work can each change the energy of a gas.
 </div>
 </section>
 <section id="reversible-isothermal-processes" class="level2" data-number="6.9">
-<h2 data-number="6.9" class="anchored" data-anchor-id="reversible-isothermal-processes"><span class="header-section-number">6.9</span> 6.8 Reversible isothermal processes</h2>
+<h2 data-number="6.9" class="anchored" data-anchor-id="reversible-isothermal-processes"><span class="header-section-number">6.9</span> Reversible isothermal processes</h2>
 <p>For an ideal gas held at constant temperature, <span class="math inline">\(\Delta U=0\)</span>, so the first law gives <span class="math inline">\(Q=W\)</span>. In a <strong>reversible</strong> isothermal expansion, <span class="math inline">\(P=nRT/V\)</span> throughout, giving</p>
 <p><span class="math display">\[\boxed{W_{\mathrm{rev}}=\int_{V_1}^{V_2}\frac{nRT}{V}\,dV=nRT\ln\left(\frac{V_2}{V_1}\right).} \tag{6.9}\]</span></p>
 <p>This is <strong>not</strong> the work formula for an arbitrary irreversible expansion. In particular, expansion into a vacuum does no external pressure–volume work.</p>
@@ -762,7 +775,7 @@ Figure&nbsp;6.3: Isothermal expansion and compression, illustrating the role of 
 </div>
 </section>
 <section id="reversible-adiabatic-processes" class="level2" data-number="6.10">
-<h2 data-number="6.10" class="anchored" data-anchor-id="reversible-adiabatic-processes"><span class="header-section-number">6.10</span> 6.9 Reversible adiabatic processes</h2>
+<h2 data-number="6.10" class="anchored" data-anchor-id="reversible-adiabatic-processes"><span class="header-section-number">6.10</span> Reversible adiabatic processes</h2>
 <p>An <strong>adiabatic</strong> process exchanges no heat with its surroundings: <span class="math inline">\(\delta Q=0\)</span>. Adiabatic does <strong>not</strong> automatically mean reversible. For a reversible adiabatic change of an ideal gas,</p>
 <p><span class="math display">\[dU=-P\,dV=nC_{V,m}\,dT.\]</span></p>
 <p>Differentiating <span class="math inline">\(PV=nRT\)</span> (with fixed <span class="math inline">\(n\)</span>) gives <span class="math inline">\(nR\,dT=V\,dP+P\,dV\)</span>. Substituting for <span class="math inline">\(dT\)</span> and using <span class="math inline">\(C_{P,m}-C_{V,m}=R\)</span> yields</p>
@@ -846,7 +859,7 @@ Figure&nbsp;6.4: A reversible adiabat is steeper than an isotherm through the sa
 </div>
 </section>
 <section id="joules-experiments-and-free-expansion" class="level2" data-number="6.11">
-<h2 data-number="6.11" class="anchored" data-anchor-id="joules-experiments-and-free-expansion"><span class="header-section-number">6.11</span> 6.10 Joule’s experiments and free expansion</h2>
+<h2 data-number="6.11" class="anchored" data-anchor-id="joules-experiments-and-free-expansion"><span class="header-section-number">6.11</span> Joule’s experiments and free expansion</h2>
 <p>Joule’s paddle-wheel experiments demonstrated that mechanical work can increase a fluid’s temperature, helping establish the quantitative equivalence of heat and work. The historical waterfall demonstration also illustrates conversion of gravitational potential energy into internal energy, though real measurements must consider losses.</p>
 <div id="fig-ch6-joule" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -900,7 +913,7 @@ Figure&nbsp;6.6: An insulated gas expands freely into an evacuated compartment.
 </div>
 </section>
 <section id="comparing-processes-and-combining-stages" class="level2" data-number="6.12">
-<h2 data-number="6.12" class="anchored" data-anchor-id="comparing-processes-and-combining-stages"><span class="header-section-number">6.12</span> 6.11 Comparing processes and combining stages</h2>
+<h2 data-number="6.12" class="anchored" data-anchor-id="comparing-processes-and-combining-stages"><span class="header-section-number">6.12</span> Comparing processes and combining stages</h2>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 25%">
@@ -983,7 +996,7 @@ Figure&nbsp;6.6: An insulated gas expands freely into an evacuated compartment.
 </div>
 </section>
 <section id="summary-and-practice-questions" class="level2" data-number="6.13">
-<h2 data-number="6.13" class="anchored" data-anchor-id="summary-and-practice-questions"><span class="header-section-number">6.13</span> 6.12 Summary and practice questions</h2>
+<h2 data-number="6.13" class="anchored" data-anchor-id="summary-and-practice-questions"><span class="header-section-number">6.13</span> Summary and practice questions</h2>
 <p><strong>Key ideas.</strong> Internal energy is a state function; heat and work depend on the path. Pressure–volume work is positive for expansion with our sign convention. Ideal-gas internal energy depends only on temperature. Constant-pressure heating is naturally described by enthalpy. A reversible adiabat is not the same as an irreversible insulated free expansion.</p>
 <p><strong>Practice questions</strong> (numerical answers are provided in the accompanying solutions file):</p>
 <ol type="1">
@@ -1427,6 +1440,9 @@ Figure&nbsp;6.6: An insulated gas expands freely into an evacuated compartment.
       </a>          
   </div>
   <div class="nav-page nav-page-next">
+      <a href="./chapter-07-second-law.html" class="pagination-link" aria-label="The Second Law of Thermodynamics">
+        <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">The Second Law of Thermodynamics</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
   </div>
 </nav>
 </div> <!-- /content -->
