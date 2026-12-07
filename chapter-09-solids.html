@@ -673,13 +673,13 @@ Figure&nbsp;9.14: Sketch of interatomic potential and associated forces.
 <h3 data-number="9.8.1" class="anchored" data-anchor-id="the-lennardjones-potential"><span class="header-section-number">9.8.1</span> The Lennard–Jones potential</h3>
 <p>A useful illustrative model is the 12–6 Lennard–Jones potential,</p>
 <p><span class="math display">\[V(r)=4\varepsilon\left[\left(\frac{a}{r}\right)^{12}-\left(\frac{a}{r}\right)^6\right],\]</span></p>
-<p>where <span class="math inline">\(r\)</span> is interatomic separation, <span class="math inline">\(\varepsilon\)</span> is the well depth, and <span class="math inline">\(a\)</span> (sometimes given as <span class="math inline">\(\sigma\)</span>, see formula sheet for exam) is the separation at which <span class="math inline">\(V=0\)</span>. The equilibrium separation is <span class="math inline">\(r_0=2^{1/6}a\)</span>. Equivalently,</p>
+<p>where <span class="math inline">\(r\)</span> is interatomic separation, <span class="math inline">\(\varepsilon\)</span> is the well depth, and <span class="math inline">\(a\)</span> (sometimes given as <span class="math inline">\(\sigma\)</span>, see formula sheet for exam) is the separation at which <span class="math inline">\(V=0\)</span>. The equilibrium separation is <span class="math inline">\(a_0=2^{1/6}a\)</span>. Equivalently,</p>
 <p><span class="math display">\[\boxed{V(r)=\varepsilon\left[\left(\frac{a_0}{r}\right)^{12}-2\left(\frac{a_0}{r}\right)^6\right]}.\]</span></p>
 <p>The <span class="math inline">\(r^{-12}\)</span> term represents steep short-range repulsion; the <span class="math inline">\(-r^{-6}\)</span> term describes attractive dispersion interactions. The LJ potential is a <strong>model</strong>, not a universal or quantitatively accurate potential for all solids, especially metallic or covalently bonded materials.</p>
 </section>
 <section id="first-derivative-force" class="level3" data-number="9.8.2">
 <h3 data-number="9.8.2" class="anchored" data-anchor-id="first-derivative-force"><span class="header-section-number">9.8.2</span> First derivative: force</h3>
-<p>Writing <span class="math inline">\(V=\varepsilon(r_0^{12}r^{-12}-2r_0^6r^{-6})\)</span> gives</p>
+<p>Writing <span class="math inline">\(V=\varepsilon(a_0^{12}r^{-12}-2a_0^6r^{-6})\)</span> gives</p>
 <p><span class="math display">\[\frac{dV}{dr}=\frac{12\varepsilon}{r}\left[\left(\frac{a_0}{r}\right)^6-\left(\frac{a_0}{r}\right)^{12}\right].\]</span></p>
 <p>The <strong>interatomic radial force</strong> is</p>
 <p><span class="math display">\[F_{\mathrm{atom}}=-\frac{dV}{dr},\]</span></p>
@@ -717,16 +717,16 @@ Figure&nbsp;9.15: External force needed to maintain a separation.
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>For a single LJ pair, the positive external holding force rises from zero just beyond <span class="math inline">\(r_0\)</span>, reaches a maximum, then falls as the atoms separate. The maximum is associated with the loss of stable equilibrium under force-controlled separation. It is an idealised bond-scale picture; real solids can yield or fracture at much lower stresses because of defects, dislocations and cracks.</p>
+<p>For a single LJ pair, the positive external holding force rises from zero just beyond <span class="math inline">\(a_0\)</span>, reaches a maximum, then falls as the atoms separate. The maximum is associated with the loss of stable equilibrium under force-controlled separation. It is an idealised bond-scale picture; real solids can yield or fracture at much lower stresses because of defects, dislocations and cracks.</p>
 </div>
 </div>
-<p><strong>Worked example 9.6 — Lennard–Jones bond stiffness.</strong> For an idealised pair interaction, take <span class="math inline">\(\varepsilon=0.010\ \mathrm{eV}\)</span> and <span class="math inline">\(r_0=0.35\ \mathrm{nm}\)</span>. Estimate the curvature of the potential at equilibrium, expressed as an effective spring constant. Use <span class="math inline">\(1\ \mathrm{eV}=1.602\times10^{-19}\ \mathrm J\)</span>.</p>
+<p><strong>Worked example 9.6 — Lennard–Jones bond stiffness.</strong> For an idealised pair interaction, take <span class="math inline">\(\varepsilon=0.010\ \mathrm{eV}\)</span> and <span class="math inline">\(a_0=0.35\ \mathrm{nm}\)</span>. Estimate the curvature of the potential at equilibrium, expressed as an effective spring constant. Use <span class="math inline">\(1\ \mathrm{eV}=1.602\times10^{-19}\ \mathrm J\)</span>.</p>
 <details>
 <summary>
 Show worked solution
 </summary>
 <p>From the second derivative of the LJ potential,</p>
-<p><span class="math display">\[k_{\mathrm{bond}}=\frac{72\varepsilon}{r_0^2}=\frac{72(0.010)(1.602\times10^{-19})}{(0.35\times10^{-9})^2}=\boxed{0.94\ \mathrm{N\,m^{-1}}}.\]</span></p>
+<p><span class="math display">\[k_{\mathrm{bond}}=\frac{72\varepsilon}{a_0^2}=\frac{72(0.010)(1.602\times10^{-19})}{(0.35\times10^{-9})^2}=\boxed{0.94\ \mathrm{N\,m^{-1}}}.\]</span></p>
 <p>This is the stiffness of the <em>pair interaction near equilibrium</em>, not a macroscopic Young’s modulus.</p>
 </details>
 </section>
@@ -744,8 +744,8 @@ Show worked solution
 <li><strong>Wire extension.</strong> A solid cylindrical wire has <span class="math inline">\(L=1.5\ \mathrm m\)</span>, <span class="math inline">\(r=0.75\ \mathrm{mm}\)</span> and <span class="math inline">\(E=70\ \mathrm{GPa}\)</span>. Find its extension under <span class="math inline">\(200\ \mathrm N\)</span> and its elastic strain energy.</li>
 <li><strong>Incremental work.</strong> A linear elastic cable has stiffness <span class="math inline">\(k=4.0\times10^6\ \mathrm{N\,m^{-1}}\)</span>. Find the work required to extend it from zero to <span class="math inline">\(1.0\ \mathrm{mm}\)</span> and then from <span class="math inline">\(1.0\)</span> to <span class="math inline">\(2.0\ \mathrm{mm}\)</span>. Explain the factor of three.</li>
 <li><strong>Stress–strain interpretation.</strong> Explain why Young’s modulus, yield strength and fracture strength are different quantities. Can a material have a high modulus and still be brittle?</li>
-<li><strong>Interatomic force.</strong> Starting from <span class="math inline">\(V(r)=\varepsilon[(r_0/r)^{12}-2(r_0/r)^6]\)</span>, differentiate to find the radial interatomic force. State its sign on either side of equilibrium and explain the sign of the external holding force.</li>
-<li><strong>Bond curvature.</strong> Differentiate the LJ potential a second time and show that <span class="math inline">\(V''(r_0)=72\varepsilon/r_0^2\)</span>. Explain why this is related to small-displacement Hookean behaviour.</li>
+<li><strong>Interatomic force.</strong> Starting from <span class="math inline">\(V(r)=\varepsilon[(a_0/r)^{12}-2(a_0/r)^6]\)</span>, differentiate to find the radial interatomic force. State its sign on either side of equilibrium and explain the sign of the external holding force.</li>
+<li><strong>Bond curvature.</strong> Differentiate the LJ potential a second time and show that <span class="math inline">\(V''(a_0)=72\varepsilon/a_0^2\)</span>. Explain why this is related to small-displacement Hookean behaviour.</li>
 <li><strong>Stretching and fracture.</strong> Why does the external tensile force for an LJ pair reach a maximum and then fall with increasing separation? Why is this not, by itself, a reliable prediction of the measured strength of a real steel wire?</li>
 </ol>
 <p>Full worked answers are in <a href="solids-solutions.qmd">Chapter 9 summary solutions</a>.</p>
