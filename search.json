@@ -384,7 +384,7 @@
     "href": "chapter-03-ideal-gases.html#problems",
     "title": "3  Ideal Gases",
     "section": "3.9 Problems",
-    "text": "3.9 Problems\n\nEquation of state. Calculate the pressure of \\(0.75\\,\\mathrm{mol}\\) of ideal argon in \\(5.0\\times10^{-4}\\,\\mathrm{m^3}\\) at \\(600\\,\\mathrm K\\).\nCombined gas law. A fixed amount of gas doubles its absolute temperature while its pressure triples. Find \\(V_2/V_1\\) and the ratio \\(\\rho_2/\\rho_1\\).\nGas thermometer. Explain why extrapolating pressure to zero at fixed volume provides an estimate of absolute zero, and identify two limitations of the procedure.\nZeroth law. Describe how a thermometer can measure the temperature of two separate objects without placing the objects in contact with each other.\nEquipartition. Calculate the average translational kinetic energy of one molecule at \\(300\\,\\mathrm K\\), and explain why this is not the kinetic energy of every molecule.\nInternal energy. Estimate the internal energy of one mole of nitrogen gas at \\(20\\,{}^\\circ\\mathrm C\\) using the room-temperature diatomic model.\nHeat capacities. Derive \\(C_{P,m}-C_{V,m}=R\\) for an ideal gas and calculate \\(\\gamma\\) for a monatomic gas.\nDegrees of freedom. Explain why a diatomic gas may have a larger heat capacity at high temperature than at room temperature.\n\nWorked solutions are available separately.",
+    "text": "3.9 Problems\n\nEquation of state. Calculate the pressure of \\(0.75\\,\\mathrm{mol}\\) of ideal argon in \\(5.0\\times10^{-4}\\,\\mathrm{m^3}\\) at \\(600\\,\\mathrm K\\).\nCombined gas law. A fixed amount of gas doubles its absolute temperature while its pressure triples. Find \\(V_2/V_1\\) and the ratio \\(\\rho_2/\\rho_1\\).\nGas thermometer. Explain why extrapolating pressure to zero at fixed volume provides an estimate of absolute zero, and identify two limitations of the procedure.\nZeroth law. Describe how a thermometer can measure the temperature of two separate objects without placing the objects in contact with each other.\nEquipartition. Calculate the average translational kinetic energy of one molecule at \\(300\\,\\mathrm K\\), and explain why this is not the kinetic energy of every molecule.\nInternal energy. Estimate the internal energy of one mole of nitrogen gas at \\(20\\,{}^\\circ\\mathrm C\\) using the room-temperature diatomic model.\nHeat capacities. Derive \\(C_{P,m}-C_{V,m}=R\\) for an ideal gas and calculate \\(\\gamma\\) for a monatomic gas.\nDegrees of freedom. Explain why a diatomic gas may have a larger heat capacity at high temperature than at room temperature.\n\nFully worked solutions are provided in Chapter 3 summary solutions.",
     "crumbs": [
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Ideal Gases</span>"
     ]
@@ -524,7 +524,7 @@
     "href": "chapter-04-kinetic-theory.html#problems",
     "title": "4  Kinetic Theory of Gases",
     "section": "4.12 Problems",
-    "text": "4.12 Problems\n\nPressure from collisions. A dilute monatomic gas contains \\(N\\) molecules of mass \\(m\\) in volume \\(V\\). Derive \\(PV=Nm\\langle c^2\\rangle/3\\) by considering momentum transfer to a wall. State explicitly where isotropy enters.\nGaussian normalisation. Starting with \\(f_x(v_x)=Ae^{-mv_x^2/(2k_{\\mathrm B}T)}\\), determine \\(A\\) and show that \\(\\langle v_x^2\\rangle=k_{\\mathrm B}T/m\\).\nSpeed versus velocity. Explain why the 1D velocity-component distribution has its maximum at \\(v_x=0\\), whereas the 3D speed distribution has its maximum at a nonzero \\(c\\).\nVelocity-space geometry. Explain why the area of a thin annulus is \\(2\\pi c\\,dc\\) and the volume of a thin spherical shell is \\(4\\pi c^2\\,dc\\). Use these results to explain the different powers of \\(c\\) in the 2D and 3D distributions.\nMost probable speed. Differentiate the 3D speed density to obtain \\(c_{\\mathrm{mp}}\\). Compare it with \\(c_{\\mathrm{rms}}\\).\nTemperature scaling. By what factor do \\(c_{\\mathrm{mp}}\\), \\(\\langle c\\rangle\\) and \\(c_{\\mathrm{rms}}\\) change when absolute temperature is quadrupled?\nSpeed interval. Write the integral that gives the probability of a nitrogen molecule at \\(300\\,\\mathrm K\\) having speed between \\(300\\) and \\(500\\,\\mathrm{m\\,s^{-1}}\\). Explain what the area under the distribution represents.\n\nWorked solutions are available separately.",
+    "text": "4.12 Problems\n\nPressure from collisions. A dilute monatomic gas contains \\(N\\) molecules of mass \\(m\\) in volume \\(V\\). Derive \\(PV=Nm\\langle c^2\\rangle/3\\) by considering momentum transfer to a wall. State explicitly where isotropy enters.\nGaussian normalisation. Starting with \\(f_x(v_x)=Ae^{-mv_x^2/(2k_{\\mathrm B}T)}\\), determine \\(A\\) and show that \\(\\langle v_x^2\\rangle=k_{\\mathrm B}T/m\\).\nSpeed versus velocity. Explain why the 1D velocity-component distribution has its maximum at \\(v_x=0\\), whereas the 3D speed distribution has its maximum at a nonzero \\(c\\).\nVelocity-space geometry. Explain why the area of a thin annulus is \\(2\\pi c\\,dc\\) and the volume of a thin spherical shell is \\(4\\pi c^2\\,dc\\). Use these results to explain the different powers of \\(c\\) in the 2D and 3D distributions.\nMost probable speed. Differentiate the 3D speed density to obtain \\(c_{\\mathrm{mp}}\\). Compare it with \\(c_{\\mathrm{rms}}\\).\nTemperature scaling. By what factor do \\(c_{\\mathrm{mp}}\\), \\(\\langle c\\rangle\\) and \\(c_{\\mathrm{rms}}\\) change when absolute temperature is quadrupled?\nSpeed interval. Write the integral that gives the probability of a nitrogen molecule at \\(300\\,\\mathrm K\\) having speed between \\(300\\) and \\(500\\,\\mathrm{m\\,s^{-1}}\\). Explain what the area under the distribution represents.\n\nFully worked solutions are provided in Chapter 4 summary solutions.",
     "crumbs": [
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Kinetic Theory of Gases</span>"
     ]
@@ -654,7 +654,7 @@
     "href": "chapter-05-real-gases.html#summary-and-practice-questions",
     "title": "5  Real Gases",
     "section": "5.10 Summary and practice questions",
-    "text": "5.10 Summary and practice questions\nThe key physical competition in a real gas is between molecular thermal motion, attractive interactions and short-range excluded-volume effects. The van der Waals equation captures both corrections, explains why \\(Z\\) can lie above or below unity, and provides a qualitative model for liquid–vapour behaviour and the critical point.\n\n5.10.1 Check your understanding\n\nState the two principal ideal-gas assumptions that fail for dense real gases. Which van der Waals parameter addresses each failure?\nA gas has \\(Z=0.92\\) at a specified temperature and pressure. What does this tell you about the measured pressure relative to the ideal-gas prediction at the same \\(n\\), \\(V\\) and \\(T\\)?\nExplain why the van der Waals attraction correction scales with \\((n/V)^2\\), rather than simply with \\(n/V\\).\nCalculate the pressure of \\(0.500\\ \\mathrm{mol}\\) of argon at \\(298\\ \\mathrm{K}\\) in a volume of \\(2.00\\ \\mathrm{L}\\) using (a) the ideal-gas equation and (b) the van der Waals equation. Use the constants from Section 5.4.\nExplain why real-gas and ideal-gas isotherms approach one another at large molar volume.\nWhat is physically special about the critical point? Why is it incorrect to say that increasing pressure will always condense a gas?\nExplain why dry ice sublimates at atmospheric pressure, using the CO\\(_2\\) phase diagram.\nA sealed container holds liquid water, water vapour and dry air at \\(20^\\circ\\mathrm{C}\\). Why can the total pressure exceed \\(2.34\\ \\mathrm{kPa}\\) even though the water vapour is saturated?\nExplain the difference between a metastable superheated liquid and a mechanically unstable state on a subcritical van der Waals isotherm.\nWhy can supercooled water remain liquid below its freezing point, and what can trigger sudden freezing? Explain why this is an analogy rather than the same phase transition as the van der Waals liquid–vapour curve.\n\n\n\n\n\n\n\nNoteFurther reading — beyond the examinable material\n\n\n\nThe following appendices develop the mathematical treatment of the Maxwell construction and phase equilibrium. The qualitative explanations of metastability and nucleation in the main chapter remain examinable. Neither appendix is examinable.",
+    "text": "5.10 Summary and practice questions\nThe key physical competition in a real gas is between molecular thermal motion, attractive interactions and short-range excluded-volume effects. The van der Waals equation captures both corrections, explains why \\(Z\\) can lie above or below unity, and provides a qualitative model for liquid–vapour behaviour and the critical point.\n\n5.10.1 Check your understanding\n\nState the two principal ideal-gas assumptions that fail for dense real gases. Which van der Waals parameter addresses each failure?\nA gas has \\(Z=0.92\\) at a specified temperature and pressure. What does this tell you about the measured pressure relative to the ideal-gas prediction at the same \\(n\\), \\(V\\) and \\(T\\)?\nExplain why the van der Waals attraction correction scales with \\((n/V)^2\\), rather than simply with \\(n/V\\).\nCalculate the pressure of \\(0.500\\ \\mathrm{mol}\\) of argon at \\(298\\ \\mathrm{K}\\) in a volume of \\(2.00\\ \\mathrm{L}\\) using (a) the ideal-gas equation and (b) the van der Waals equation. Use the constants from Section 5.4.\nExplain why real-gas and ideal-gas isotherms approach one another at large molar volume.\nWhat is physically special about the critical point? Why is it incorrect to say that increasing pressure will always condense a gas?\nExplain why dry ice sublimates at atmospheric pressure, using the CO\\(_2\\) phase diagram.\nA sealed container holds liquid water, water vapour and dry air at \\(20^\\circ\\mathrm{C}\\). Why can the total pressure exceed \\(2.34\\ \\mathrm{kPa}\\) even though the water vapour is saturated?\nExplain the difference between a metastable superheated liquid and a mechanically unstable state on a subcritical van der Waals isotherm.\nWhy can supercooled water remain liquid below its freezing point, and what can trigger sudden freezing? Explain why this is an analogy rather than the same phase transition as the van der Waals liquid–vapour curve.\n\nFully worked solutions are provided in Chapter 5 summary solutions.\n\n\n\n\n\n\nNoteFurther reading — beyond the examinable material\n\n\n\nThe following appendices develop the mathematical treatment of the Maxwell construction and phase equilibrium. The qualitative explanations of metastability and nucleation in the main chapter remain examinable. Neither appendix is examinable.",
     "crumbs": [
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Real Gases</span>"
     ]
@@ -824,7 +824,7 @@
     "href": "chapter-06-first-law.html#summary-and-practice-questions",
     "title": "6  The First Law of Thermodynamics",
     "section": "6.13 Summary and practice questions",
-    "text": "6.13 Summary and practice questions\nKey ideas. Internal energy is a state function; heat and work depend on the path. Pressure–volume work is positive for expansion with our sign convention. Ideal-gas internal energy depends only on temperature. Constant-pressure heating is naturally described by enthalpy. A reversible adiabat is not the same as an irreversible insulated free expansion.\nPractice questions (numerical answers are provided in the accompanying solutions file):\n\nA gas absorbs \\(750\\,\\mathrm J\\) of heat while \\(180\\,\\mathrm J\\) of work is done on it. Find \\(\\Delta U\\).\nA gas expands from \\(1.5\\) to \\(4.0\\,\\mathrm L\\) against \\(80\\,\\mathrm{kPa}\\). Calculate the work done by the gas.\nFind the heat required to warm \\(0.60\\,\\mathrm{mol}\\) of monatomic ideal gas by \\(75\\,\\mathrm K\\) at constant volume.\nRepeat Question 3 at constant pressure. Find \\(Q\\), \\(W\\) and \\(\\Delta U\\).\nDerive \\(C_{P,m}-C_{V,m}=R\\) for an ideal gas.\nA gas has \\(C_{V,m}=18.0+0.020T\\) in \\(\\mathrm{J\\,mol^{-1}K^{-1}}\\). Calculate \\(\\Delta U\\) for \\(1.0\\,\\mathrm{mol}\\) heated from \\(250\\) to \\(350\\,\\mathrm K\\).\nOne mole of ideal gas expands reversibly and isothermally at \\(300\\,\\mathrm K\\) from \\(3.0\\) to \\(9.0\\,\\mathrm L\\). Find \\(W\\), \\(Q\\) and \\(\\Delta U\\).\nAir with \\(\\gamma=1.40\\) is compressed reversibly and adiabatically to one third of its original volume, initially at \\(290\\,\\mathrm K\\). Find the final temperature.\nOne mole of monatomic ideal gas cools from \\(450\\) to \\(300\\,\\mathrm K\\) during reversible adiabatic expansion. Find the work done.\nExplain why an insulated free expansion into a vacuum cannot be analysed using \\(PV^\\gamma=\\mathrm{constant}\\).\nA gas undergoes a cycle. What must \\(\\oint dU\\) equal? Must the net heat and net work separately vanish?\nAt constant pressure, \\(0.20\\,\\mathrm{kg}\\) of water vaporises at its boiling point. Estimate the required heat using \\(L_v=2.26\\,\\mathrm{MJ\\,kg^{-1}}\\).",
+    "text": "6.13 Summary and practice questions\nKey ideas. Internal energy is a state function; heat and work depend on the path. Pressure–volume work is positive for expansion with our sign convention. Ideal-gas internal energy depends only on temperature. Constant-pressure heating is naturally described by enthalpy. A reversible adiabat is not the same as an irreversible insulated free expansion.\nPractice questions (numerical answers are provided in the accompanying solutions file):\n\nA gas absorbs \\(750\\,\\mathrm J\\) of heat while \\(180\\,\\mathrm J\\) of work is done on it. Find \\(\\Delta U\\).\nA gas expands from \\(1.5\\) to \\(4.0\\,\\mathrm L\\) against \\(80\\,\\mathrm{kPa}\\). Calculate the work done by the gas.\nFind the heat required to warm \\(0.60\\,\\mathrm{mol}\\) of monatomic ideal gas by \\(75\\,\\mathrm K\\) at constant volume.\nRepeat Question 3 at constant pressure. Find \\(Q\\), \\(W\\) and \\(\\Delta U\\).\nDerive \\(C_{P,m}-C_{V,m}=R\\) for an ideal gas.\nA gas has \\(C_{V,m}=18.0+0.020T\\) in \\(\\mathrm{J\\,mol^{-1}K^{-1}}\\). Calculate \\(\\Delta U\\) for \\(1.0\\,\\mathrm{mol}\\) heated from \\(250\\) to \\(350\\,\\mathrm K\\).\nOne mole of ideal gas expands reversibly and isothermally at \\(300\\,\\mathrm K\\) from \\(3.0\\) to \\(9.0\\,\\mathrm L\\). Find \\(W\\), \\(Q\\) and \\(\\Delta U\\).\nAir with \\(\\gamma=1.40\\) is compressed reversibly and adiabatically to one third of its original volume, initially at \\(290\\,\\mathrm K\\). Find the final temperature.\nOne mole of monatomic ideal gas cools from \\(450\\) to \\(300\\,\\mathrm K\\) during reversible adiabatic expansion. Find the work done.\nExplain why an insulated free expansion into a vacuum cannot be analysed using \\(PV^\\gamma=\\mathrm{constant}\\).\nA gas undergoes a cycle. What must \\(\\oint dU\\) equal? Must the net heat and net work separately vanish?\nAt constant pressure, \\(0.20\\,\\mathrm{kg}\\) of water vaporises at its boiling point. Estimate the required heat using \\(L_v=2.26\\,\\mathrm{MJ\\,kg^{-1}}\\).\n\nFully worked solutions are provided in Chapter 6 summary solutions.",
     "crumbs": [
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>The First Law of Thermodynamics</span>"
     ]
@@ -984,7 +984,7 @@
     "href": "chapter-07-second-law.html#summary-questions",
     "title": "7  The Second Law of Thermodynamics",
     "section": "7.13 Summary questions",
-    "text": "7.13 Summary questions\nThe following questions consolidate the assessed material and include optional extensions. Fully worked solutions are provided in Chapter 7 — Summary solutions.\n\nExplain why the first law alone does not determine the direction of heat transfer between two bodies.\nDefine a reversible process and explain why a slowly moving piston with friction is not reversible.\nOne mole of ideal gas expands reversibly and isothermally at 350 K from 2.0 L to 5.0 L. Calculate work, heat and internal-energy change.\nDerive \\(TV^{\\gamma-1}=\\mathrm{constant}\\) for a reversible adiabatic ideal-gas process.\nOne mole of diatomic ideal gas at 300 K expands reversibly and adiabatically to twice its volume. Take \\(\\gamma=1.4\\). Calculate the final temperature and work.\nA heat engine absorbs 2.0 kJ and rejects 1.3 kJ per cycle. Determine its work and efficiency.\nDescribe the four stages of a Carnot engine and sketch its \\(P\\)–\\(V\\) diagram.\nA Carnot engine operates between 800 K and 320 K and receives 5.0 kJ per cycle. Find maximum work and rejected heat.\nExplain the distinct roles of the displacer, power piston and flywheel in a demonstration Stirling engine.\nState the Kelvin–Planck and Clausius formulations of the second law, explaining why they are equivalent.\nA refrigerator extracts 900 J while consuming 300 J of work. Find its COP and rejected heat.\nCalculate the entropy increase when 2.0 mol of monatomic ideal gas is heated at constant volume from 300 K to 450 K.\nCalculate the total entropy change when 200 J transfers from a 500 K reservoir to a 250 K reservoir. Explain the sign.\nTwo identical insulated blocks with constant heat capacity \\(C=1000\\ \\mathrm{J/K}\\) begin at 400 K and 300 K. Find the final temperature after direct contact and the total entropy generated.\nFor the blocks in Question 14, replace direct contact by an ideal reversible engine. Find the final common temperature and maximum work.\nShow that the entropy change of an ideal gas between fixed equilibrium states is independent of the reversible path.\nDerive the ideal Otto-cycle efficiency and evaluate it for \\(r=8\\) and \\(\\gamma=1.4\\).\nExplain why the early universe can be described as low in gravitational entropy despite being hot and nearly uniform.\nEstimate the ratio of Hawking temperatures and entropies for black holes of masses \\(10M_\\odot\\) and \\(10^9M_\\odot\\).\nExtension: Explain the distinction between entropy production and the loss of useful work, and relate it to the possible heat death of the universe.",
+    "text": "7.13 Summary questions\nThe following questions consolidate the assessed material and include optional extensions. Fully worked solutions are provided in Chapter 7 summary solutions.\n\nExplain why the first law alone does not determine the direction of heat transfer between two bodies.\nDefine a reversible process and explain why a slowly moving piston with friction is not reversible.\nOne mole of ideal gas expands reversibly and isothermally at 350 K from 2.0 L to 5.0 L. Calculate work, heat and internal-energy change.\nDerive \\(TV^{\\gamma-1}=\\mathrm{constant}\\) for a reversible adiabatic ideal-gas process.\nOne mole of diatomic ideal gas at 300 K expands reversibly and adiabatically to twice its volume. Take \\(\\gamma=1.4\\). Calculate the final temperature and work.\nA heat engine absorbs 2.0 kJ and rejects 1.3 kJ per cycle. Determine its work and efficiency.\nDescribe the four stages of a Carnot engine and sketch its \\(P\\)–\\(V\\) diagram.\nA Carnot engine operates between 800 K and 320 K and receives 5.0 kJ per cycle. Find maximum work and rejected heat.\nExplain the distinct roles of the displacer, power piston and flywheel in a demonstration Stirling engine.\nState the Kelvin–Planck and Clausius formulations of the second law, explaining why they are equivalent.\nA refrigerator extracts 900 J while consuming 300 J of work. Find its COP and rejected heat.\nCalculate the entropy increase when 2.0 mol of monatomic ideal gas is heated at constant volume from 300 K to 450 K.\nCalculate the total entropy change when 200 J transfers from a 500 K reservoir to a 250 K reservoir. Explain the sign.\nTwo identical insulated blocks with constant heat capacity \\(C=1000\\ \\mathrm{J/K}\\) begin at 400 K and 300 K. Find the final temperature after direct contact and the total entropy generated.\nFor the blocks in Question 14, replace direct contact by an ideal reversible engine. Find the final common temperature and maximum work.\nShow that the entropy change of an ideal gas between fixed equilibrium states is independent of the reversible path.\nDerive the ideal Otto-cycle efficiency and evaluate it for \\(r=8\\) and \\(\\gamma=1.4\\).\nExplain why the early universe can be described as low in gravitational entropy despite being hot and nearly uniform.\nEstimate the ratio of Hawking temperatures and entropies for black holes of masses \\(10M_\\odot\\) and \\(10^9M_\\odot\\).\nExtension: Explain the distinction between entropy production and the loss of useful work, and relate it to the possible heat death of the universe.",
     "crumbs": [
       "<span class='chapter-number'>7</span>  <span class='chapter-title'>The Second Law of Thermodynamics</span>"
     ]
@@ -1254,9 +1254,790 @@
     "href": "chapter-09-solids.html#summary-problems",
     "title": "9  Solids",
     "section": "9.9 Summary problems",
-    "text": "9.9 Summary problems\nTry these before opening the separate solutions file. Unless otherwise stated, assume small strains and linear elastic behaviour.\n\nTypes of solids. Distinguish a single crystal, a polycrystal, an amorphous solid and a semicrystalline material. Explain why wood is a useful example of the last category.\nUnit cells. Calculate the number of lattice points in conventional SC, BCC and FCC unit cells and give the nearest-neighbour coordination number in each case.\nPacking fraction. Derive the atomic packing fraction for FCC using the face diagonal and compare it with BCC.\nCrystal structure. Copper and silicon both have an FCC Bravais lattice. Why are their crystal structures different?\nMiller indices. In a cubic lattice of parameter \\(a=0.360\\ \\mathrm{nm}\\), find the Miller indices of a plane with intercepts \\((a,\\infty,a/2)\\) and calculate its interplanar spacing.\nStress states. Explain the difference between uniaxial compression and hydrostatic compression. Identify the predominant stresses in torsion and in pure bending.\nWire extension. A solid cylindrical wire has \\(L=1.5\\ \\mathrm m\\), \\(r=0.75\\ \\mathrm{mm}\\) and \\(E=70\\ \\mathrm{GPa}\\). Find its extension under \\(200\\ \\mathrm N\\) and its elastic strain energy.\nIncremental work. A linear elastic cable has stiffness \\(k=4.0\\times10^6\\ \\mathrm{N\\,m^{-1}}\\). Find the work required to extend it from zero to \\(1.0\\ \\mathrm{mm}\\) and then from \\(1.0\\) to \\(2.0\\ \\mathrm{mm}\\). Explain the factor of three.\nStress–strain interpretation. Explain why Young’s modulus, yield strength and fracture strength are different quantities. Can a material have a high modulus and still be brittle?\nInteratomic force. Starting from \\(V(r)=\\varepsilon[(a_0/r)^{12}-2(a_0/r)^6]\\), differentiate to find the radial interatomic force. State its sign on either side of equilibrium and explain the sign of the external holding force.\nBond curvature. Differentiate the LJ potential a second time and show that \\(V''(a_0)=72\\varepsilon/a_0^2\\). Explain why this is related to small-displacement Hookean behaviour.\nStretching and fracture. Why does the external tensile force for an LJ pair reach a maximum and then fall with increasing separation? Why is this not, by itself, a reliable prediction of the measured strength of a real steel wire?\n\nFull worked answers are in Chapter 9 summary solutions.",
+    "text": "9.9 Summary problems\nTry these before opening the separate solutions file. Unless otherwise stated, assume small strains and linear elastic behaviour.\n\nTypes of solids. Distinguish a single crystal, a polycrystal, an amorphous solid and a semicrystalline material. Explain why wood is a useful example of the last category.\nUnit cells. Calculate the number of lattice points in conventional SC, BCC and FCC unit cells and give the nearest-neighbour coordination number in each case.\nPacking fraction. Derive the atomic packing fraction for FCC using the face diagonal and compare it with BCC.\nCrystal structure. Copper and silicon both have an FCC Bravais lattice. Why are their crystal structures different?\nStress states. Explain the difference between uniaxial compression and hydrostatic compression. Identify the predominant stresses in torsion and in pure bending.\nWire extension. A solid cylindrical wire has \\(L=1.5\\ \\mathrm m\\), \\(r=0.75\\ \\mathrm{mm}\\) and \\(E=70\\ \\mathrm{GPa}\\). Find its extension under \\(200\\ \\mathrm N\\) and its elastic strain energy.\nIncremental work. A linear elastic cable has stiffness \\(k=4.0\\times10^6\\ \\mathrm{N\\,m^{-1}}\\). Find the work required to extend it from zero to \\(1.0\\ \\mathrm{mm}\\) and then from \\(1.0\\) to \\(2.0\\ \\mathrm{mm}\\). Explain the factor of three.\nStress–strain interpretation. Explain why Young’s modulus, yield strength and fracture strength are different quantities. Can a material have a high modulus and still be brittle?\nInteratomic force. Starting from \\(V(r)=\\varepsilon[(a_0/r)^{12}-2(a_0/r)^6]\\), differentiate to find the radial interatomic force. State its sign on either side of equilibrium and explain the sign of the external holding force.\nBond curvature. Differentiate the LJ potential a second time and show that \\(V''(a_0)=72\\varepsilon/a_0^2\\). Explain why this is related to small-displacement Hookean behaviour.\nStretching and fracture. Why does the external tensile force for an LJ pair reach a maximum and then fall with increasing separation? Why is this not, by itself, a reliable prediction of the measured strength of a real steel wire?\n\nFull worked answers are in Chapter 9 summary solutions.",
     "crumbs": [
       "<span class='chapter-number'>9</span>  <span class='chapter-title'>Solids</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-03-ideal-gases-solutions.html",
+    "href": "chapter-03-ideal-gases-solutions.html",
+    "title": "Chapter 3: Worked solutions",
+    "section": "",
+    "text": "These solutions use the conventions and approximations of Chapter 3.\n\n\\(P=nRT/V=(0.75)(8.314)(600)/(5.0\\times10^{-4})=7.48\\times10^6\\,\\mathrm{Pa}=7.48\\,\\mathrm{MPa}\\).\n\\(P_1V_1/T_1=P_2V_2/T_2\\), so \\(V_2/V_1=(T_2/T_1)(P_1/P_2)=2/3\\). Since mass is unchanged, \\(\\rho_2/\\rho_1=V_1/V_2=3/2\\).\nWith fixed \\(n,V\\), \\(P=(nR/V)T\\); an extrapolated intercept \\(P=0\\) corresponds to \\(T=0\\,\\mathrm K\\). Real-gas deviations and condensation make the extrapolation idealised; low-temperature measurements are also experimentally challenging.\nPlace the thermometer in thermal contact with the first object, wait for equilibrium, and read it. Repeat with the second. If the readings agree, the zeroth law establishes that the objects have the same temperature.\n\\(\\langle E_{\\mathrm{tr}}\\rangle=(3/2)k_{\\mathrm B}T=(3/2)(1.380649\\times10^{-23})(300)=6.21\\times10^{-21}\\,\\mathrm J\\). Thermal motion has a distribution of energies, not a single energy.\n\\(n=1\\), \\(T=293.15\\,\\mathrm K\\), so \\(U=(5/2)nRT\\simeq6.09\\,\\mathrm{kJ}\\) (neglecting vibration and taking the energy reference at zero temperature in this model).\n\\(H=U+PV=U+nRT\\); for an ideal gas \\(dH/dT=dU/dT+nR\\). Dividing by \\(n\\) gives \\(C_{P,m}-C_{V,m}=R\\). Monatomic \\(C_{V,m}=3R/2\\), \\(C_{P,m}=5R/2\\), hence \\(\\gamma=5/3\\).\nAt room temperature a diatomic gas has typically five active quadratic contributions (three translational, two rotational), giving \\(C_{V,m}\\approx5R/2\\). At higher temperature the vibrational mode may become populated, adding up to \\(R\\) to \\(C_{V,m}\\) in the classical harmonic limit. The actual onset depends on quantum level spacings.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 3: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-04-kinetic-theory-solutions.html",
+    "href": "chapter-04-kinetic-theory-solutions.html",
+    "title": "Chapter 4: Worked Solutions",
+    "section": "",
+    "text": "1. Pressure.\nThese solutions accompany 4  Kinetic Theory of Gases. They are intended as a separate teaching resource rather than an automatically included book chapter.\nA molecule with component \\(v_x\\) transfers \\(2m|v_x|\\) momentum to a wall per collision and returns to that wall after \\(2L/|v_x|\\). Its average force contribution is \\(mv_x^2/L\\). Summing over \\(N\\) molecules and using \\(V=AL\\) gives \\(P=Nm\\langle v_x^2\\rangle/V\\). Isotropy implies \\(\\langle v_x^2\\rangle=\\langle c^2\\rangle/3\\), hence \\(PV=Nm\\langle c^2\\rangle/3\\).",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 4: Worked Solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-04-kinetic-theory-solutions.html#normalisation.",
+    "href": "chapter-04-kinetic-theory-solutions.html#normalisation.",
+    "title": "Chapter 4: Worked Solutions",
+    "section": "2. Normalisation.",
+    "text": "2. Normalisation.\nWrite \\(\\alpha=m/(2k_{\\mathrm B}T)\\). Then \\(1=A\\sqrt{\\pi/\\alpha}\\), so \\(A=\\sqrt{\\alpha/\\pi}\\). Using \\(\\int_{-\\infty}^{\\infty}x^2e^{-\\alpha x^2}dx=\\sqrt\\pi/(2\\alpha^{3/2})\\) gives \\(\\langle v_x^2\\rangle=1/(2\\alpha)=k_{\\mathrm B}T/m\\).",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 4: Worked Solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-04-kinetic-theory-solutions.html#velocity-and-speed.",
+    "href": "chapter-04-kinetic-theory-solutions.html#velocity-and-speed.",
+    "title": "Chapter 4: Worked Solutions",
+    "section": "3. Velocity and speed.",
+    "text": "3. Velocity and speed.\nThe signed Gaussian is largest at \\(v_x=0\\) because the Boltzmann factor decreases with \\(v_x^2\\). In 3D the density of velocities with speed near \\(c\\) includes a shell factor \\(4\\pi c^2\\), so \\(f_{3\\mathrm D}(0)=0\\) and the maximum occurs at \\(c&gt;0\\).",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 4: Worked Solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-04-kinetic-theory-solutions.html#distribution-of-speed-states.",
+    "href": "chapter-04-kinetic-theory-solutions.html#distribution-of-speed-states.",
+    "title": "Chapter 4: Worked Solutions",
+    "section": "4. Distribution of speed states.",
+    "text": "4. Distribution of speed states.\nIn 2D velocity space, speeds between \\(c\\) and \\(c+dc\\) occupy a thin annulus. Its area is\n\\[\ndA=\\pi(c+dc)^2-\\pi c^2 \\approx 2\\pi c\\,dc,\n\\]\nneglecting terms of order \\((dc)^2\\).\nIn 3D velocity space, the corresponding velocities occupy a thin spherical shell, with volume\n\\[\ndV=\\frac{4}{3}\\pi(c+dc)^3-\\frac{4}{3}\\pi c^3\n\\approx 4\\pi c^2\\,dc,\n\\]\nneglecting higher-order terms in \\(dc\\).\nThe Maxwell–Boltzmann speed distribution is obtained by multiplying the Boltzmann factor by the number of available velocity states. Consequently,\n\\[\nf_{2D}(c)\\propto c\\,e^{-mc^2/(2k_BT)},\n\\qquad\nf_{3D}(c)\\propto c^2\\,e^{-mc^2/(2k_BT)}.\n\\]\nThe different powers of \\(c\\) arise from the geometry of velocity space: the circumference of a circle scales as \\(c\\), whereas the surface area of a sphere scales as \\(c^2\\).",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 4: Worked Solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-04-kinetic-theory-solutions.html#most-probable-speed.",
+    "href": "chapter-04-kinetic-theory-solutions.html#most-probable-speed.",
+    "title": "Chapter 4: Worked Solutions",
+    "section": "5. Most probable speed.",
+    "text": "5. Most probable speed.\nSetting \\(d(c^2e^{-\\alpha c^2})/dc=0\\) gives \\(2c(1-\\alpha c^2)=0\\); the nonzero maximum is \\(c_{\\mathrm{mp}}=\\sqrt{1/\\alpha}=\\sqrt{2k_{\\mathrm B}T/m}\\). Meanwhile \\(c_{\\mathrm{rms}}=\\sqrt{3k_{\\mathrm B}T/m}\\), so \\(c_{\\mathrm{rms}}/c_{\\mathrm{mp}}=\\sqrt{3/2}\\).",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 4: Worked Solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-04-kinetic-theory-solutions.html#scaling.",
+    "href": "chapter-04-kinetic-theory-solutions.html#scaling.",
+    "title": "Chapter 4: Worked Solutions",
+    "section": "6. Scaling.",
+    "text": "6. Scaling.\nEach characteristic speed scales as \\(\\sqrt{T}\\) at fixed mass, so quadrupling \\(T\\) doubles all three.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 4: Worked Solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-04-kinetic-theory-solutions.html#probability.",
+    "href": "chapter-04-kinetic-theory-solutions.html#probability.",
+    "title": "Chapter 4: Worked Solutions",
+    "section": "7. Probability.",
+    "text": "7. Probability.\nThe required probability is \\(\\int_{300\\,\\mathrm{m/s}}^{500\\,\\mathrm{m/s}}4\\pi(m/(2\\pi k_{\\mathrm B}T))^{3/2}c^2e^{-mc^2/(2k_{\\mathrm B}T)}\\,dc\\), with \\(m\\) for nitrogen and \\(T=300\\,\\mathrm K\\). The probability is an area under the curve, whereas the curve’s ordinate has units \\(\\mathrm{s/m}\\).",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 4: Worked Solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-05-real-gases-solutions.html",
+    "href": "chapter-05-real-gases-solutions.html",
+    "title": "Chapter 5: Worked solutions",
+    "section": "",
+    "text": "Question 1 — Why ideal-gas assumptions fail\nThe ideal-gas model assumes that molecules occupy negligible volume compared with the container, and that intermolecular forces are negligible except during collisions.\nFor a real gas:\nThe van der Waals equation combines both:\n\\[\n\\boxed{P=\\frac{nRT}{V-nb}-\\frac{an^2}{V^2}.}\n\\]",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 5: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-05-real-gases-solutions.html#question-1-why-ideal-gas-assumptions-fail",
+    "href": "chapter-05-real-gases-solutions.html#question-1-why-ideal-gas-assumptions-fail",
+    "title": "Chapter 5: Worked solutions",
+    "section": "",
+    "text": "Finite molecular size reduces the space available to molecular centres. The van der Waals parameter \\(b\\) represents this excluded-volume effect, which tends to increase pressure at fixed \\(n,V,T\\).\nAttractive intermolecular forces reduce the pressure compared with a gas having no attractions at the same \\(n,V,T\\). The parameter \\(a\\) represents this effect.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 5: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-05-real-gases-solutions.html#question-2-interpreting-a-compressibility-factor",
+    "href": "chapter-05-real-gases-solutions.html#question-2-interpreting-a-compressibility-factor",
+    "title": "Chapter 5: Worked solutions",
+    "section": "Question 2 — Interpreting a compressibility factor",
+    "text": "Question 2 — Interpreting a compressibility factor\nThe compressibility factor is\n\\[\nZ=\\frac{PV}{nRT}=\\frac{P_{\\mathrm{measured}}}{P_{\\mathrm{ideal}}}\n\\]\nwhen \\(n,V,T\\) are held fixed. Therefore, if \\(Z=0.92\\),\n\\[\n\\boxed{P_{\\mathrm{measured}}=0.92P_{\\mathrm{ideal}}.}\n\\]\nThe pressure is 8% lower than the ideal-gas prediction. The net deviation is attraction-dominated, although finite-size repulsive effects may also be present.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 5: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-05-real-gases-solutions.html#question-3-why-the-attractive-correction-depends-on-density-squared",
+    "href": "chapter-05-real-gases-solutions.html#question-3-why-the-attractive-correction-depends-on-density-squared",
+    "title": "Chapter 5: Worked solutions",
+    "section": "Question 3 — Why the attractive correction depends on density squared",
+    "text": "Question 3 — Why the attractive correction depends on density squared\nThe attractive contribution is\n\\[\n\\Delta P_{\\mathrm{attr}}=-a\\left(\\frac nV\\right)^2.\n\\]\nAttractions arise from interactions between pairs of molecules, not from isolated molecules. If the density is doubled while temperature and composition remain the same, each molecule has roughly twice as many neighbours with which to interact, and there are also twice as many molecules per unit volume. Consequently, the number of interacting pairs per unit volume scales approximately as the square of density.\nThus, in the mean-field van der Waals approximation, the magnitude of the pressure correction scales as \\((n/V)^2\\). The negative sign indicates that attractions reduce pressure.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 5: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-05-real-gases-solutions.html#question-4-argon-ideal-and-van-der-waals-pressures",
+    "href": "chapter-05-real-gases-solutions.html#question-4-argon-ideal-and-van-der-waals-pressures",
+    "title": "Chapter 5: Worked solutions",
+    "section": "Question 4 — Argon: ideal and van der Waals pressures",
+    "text": "Question 4 — Argon: ideal and van der Waals pressures\nGiven\n\\[\n\\begin{aligned}\nn&=0.500\\ \\mathrm{mol}, &T&=298\\ \\mathrm{K},\\\\\nV&=2.00\\ \\mathrm{L}=2.00\\times10^{-3}\\ \\mathrm{m^3},\\\\\na&=0.1355\\ \\mathrm{Pa\\,m^6\\,mol^{-2}},\\\\\nb&=3.201\\times10^{-5}\\ \\mathrm{m^3\\,mol^{-1}}.\n\\end{aligned}\n\\]\nTake \\(R=8.314\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}\\).\n(a) Ideal gas\n\\[\n\\begin{aligned}\nP_{\\mathrm{ideal}}&=\\frac{nRT}{V}\\\\\n&=\\frac{(0.500)(8.314)(298)}{2.00\\times10^{-3}}\\\\\n&=619393\\ \\mathrm{Pa}.\n\\end{aligned}\n\\]\nHence\n\\[\n\\boxed{P_{\\mathrm{ideal}}\\approx6.19\\times10^5\\ \\mathrm{Pa}=619\\ \\mathrm{kPa}.}\n\\]\n(b) van der Waals gas\n\\[\nP_{\\mathrm{vdW}}=\\frac{nRT}{V-nb}-\\frac{an^2}{V^2}.\n\\]\nFirst calculate the excluded-volume correction:\n\\[\nnb=(0.500)(3.201\\times10^{-5})=1.6005\\times10^{-5}\\ \\mathrm{m^3}.\n\\]\nThe first pressure term is\n\\[\n\\frac{nRT}{V-nb}=\\frac{(0.500)(8.314)(298)}{0.00200-0.000016005}\n\\approx624390\\ \\mathrm{Pa}.\n\\]\nThe attraction correction is\n\\[\n\\frac{an^2}{V^2}=\\frac{(0.1355)(0.500)^2}{(0.00200)^2}\n=8468.75\\ \\mathrm{Pa}.\n\\]\nTherefore\n\\[\n\\begin{aligned}\nP_{\\mathrm{vdW}}&\\approx624390-8469\\\\\n&=615921\\ \\mathrm{Pa}.\n\\end{aligned}\n\\]\n\\[\n\\boxed{P_{\\mathrm{vdW}}\\approx6.16\\times10^5\\ \\mathrm{Pa}=616\\ \\mathrm{kPa}.}\n\\]\nInterpretation: The finite-size correction raises the first pressure term, but the attractive correction is larger, so the final pressure is slightly below the ideal-gas prediction. Note that this question uses 2.00 L, whereas the worked example in Section 5.4 uses 1.00 L; the answers are therefore different.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 5: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-05-real-gases-solutions.html#question-5-why-the-ideal-and-real-isotherms-converge-at-large-volume",
+    "href": "chapter-05-real-gases-solutions.html#question-5-why-the-ideal-and-real-isotherms-converge-at-large-volume",
+    "title": "Chapter 5: Worked solutions",
+    "section": "Question 5 — Why the ideal and real isotherms converge at large volume",
+    "text": "Question 5 — Why the ideal and real isotherms converge at large volume\nFrom the van der Waals equation,\n\\[\nP=\\frac{nRT}{V-nb}-\\frac{an^2}{V^2}.\n\\]\nAt sufficiently large \\(V\\) for fixed \\(n\\) and \\(T\\):\n\n\\(nb\\ll V\\), so \\(V-nb\\approx V\\);\nthe attractive correction \\(an^2/V^2\\) becomes very small.\n\nHence\n\\[\nP\\approx\\frac{nRT}{V},\n\\]\nwhich is the ideal-gas law. Physically, molecules are far apart and both finite-size and intermolecular-force effects become less important.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 5: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-05-real-gases-solutions.html#question-6-what-is-special-about-the-critical-point",
+    "href": "chapter-05-real-gases-solutions.html#question-6-what-is-special-about-the-critical-point",
+    "title": "Chapter 5: Worked solutions",
+    "section": "Question 6 — What is special about the critical point?",
+    "text": "Question 6 — What is special about the critical point?\nThe critical point is the endpoint of the liquid–vapour coexistence curve. At this point, the distinction between liquid and vapour disappears: their densities become equal, and there is no longer a liquid–vapour interface separating two distinct equilibrium phases.\nAbove the critical temperature \\(T_c\\), increasing pressure at constant temperature cannot produce an ordinary liquid–vapour phase transition. The material may become a dense fluid, but it does not cross a first-order liquid–vapour coexistence boundary. This is why the statement “sufficient pressure will always condense a gas into a liquid” is incorrect.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 5: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-05-real-gases-solutions.html#question-7-why-dry-ice-sublimes-at-atmospheric-pressure",
+    "href": "chapter-05-real-gases-solutions.html#question-7-why-dry-ice-sublimes-at-atmospheric-pressure",
+    "title": "Chapter 5: Worked solutions",
+    "section": "Question 7 — Why dry ice sublimes at atmospheric pressure",
+    "text": "Question 7 — Why dry ice sublimes at atmospheric pressure\nThe triple point of CO\\(_2\\) is at approximately \\(-56.6^\\circ\\mathrm{C}\\) and \\(5.18\\ \\mathrm{bar}\\). Atmospheric pressure, approximately \\(1.01\\ \\mathrm{bar}\\), lies below this triple-point pressure.\nOn the CO\\(_2\\) phase diagram, a constant-pressure path at atmospheric pressure does not enter the stable liquid region. Heating solid CO\\(_2\\) therefore crosses the solid–vapour boundary rather than the solid–liquid boundary.\nThus dry ice sublimes directly from solid to gas at atmospheric pressure (near \\(-78.5^\\circ\\mathrm{C}\\)).",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 5: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-05-real-gases-solutions.html#question-8-water-vapour-and-air-in-a-sealed-container",
+    "href": "chapter-05-real-gases-solutions.html#question-8-water-vapour-and-air-in-a-sealed-container",
+    "title": "Chapter 5: Worked solutions",
+    "section": "Question 8 — Water vapour and air in a sealed container",
+    "text": "Question 8 — Water vapour and air in a sealed container\nAt \\(20^\\circ\\mathrm{C}\\), the equilibrium (saturation) partial pressure of water vapour is approximately \\(2.34\\ \\mathrm{kPa}\\), provided both liquid water and vapour remain present.\nHowever, air contributes its own partial pressure. For an approximately ideal gas mixture, Dalton’s law gives\n\\[\n\\boxed{P_{\\mathrm{total}}=P_{\\mathrm{dry\\ air}}+P_{\\mathrm{H_2O}}.}\n\\]\nTherefore, the total pressure can be much greater than \\(2.34\\ \\mathrm{kPa}\\) while the water vapour remains saturated. The standard pure-water phase diagram does not mean that the total pressure of a water–air mixture must equal the pure-water saturation pressure.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 5: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-05-real-gases-solutions.html#question-9-metastable-superheated-liquid-versus-mechanical-instability",
+    "href": "chapter-05-real-gases-solutions.html#question-9-metastable-superheated-liquid-versus-mechanical-instability",
+    "title": "Chapter 5: Worked solutions",
+    "section": "Question 9 — Metastable superheated liquid versus mechanical instability",
+    "text": "Question 9 — Metastable superheated liquid versus mechanical instability\nOn a subcritical van der Waals isotherm, mechanical stability of a homogeneous phase requires\n\\[\n\\left(\\frac{\\partial P}{\\partial V}\\right)_T&lt;0.\n\\]\nA metastable superheated liquid lies on the liquid-like (small-volume) branch beyond the equilibrium liquid coexistence point, but before the liquid-side turning point. Its isotherm still has negative slope, so a small volume fluctuation is opposed by a restoring pressure response. Nevertheless, a two-phase state has lower thermodynamic potential; the liquid persists because nucleating a vapour bubble requires overcoming an energy barrier.\nBy contrast, the mechanically unstable central section has\n\\[\n\\left(\\frac{\\partial P}{\\partial V}\\right)_T&gt;0.\n\\]\nHere, pressure and volume increase together. A small density fluctuation is amplified rather than restored, so a homogeneous state cannot remain mechanically stable.\nThe Maxwell construction replaces the equilibrium-irrelevant S-shaped segment (including metastable and unstable branches) with a horizontal coexistence line. The detailed construction is treated in non-examinable Appendix 5A.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 5: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-05-real-gases-solutions.html#question-10-supercooling-nucleation-and-sudden-freezing",
+    "href": "chapter-05-real-gases-solutions.html#question-10-supercooling-nucleation-and-sudden-freezing",
+    "title": "Chapter 5: Worked solutions",
+    "section": "Question 10 — Supercooling, nucleation and sudden freezing",
+    "text": "Question 10 — Supercooling, nucleation and sudden freezing\nAt atmospheric pressure, liquid water can sometimes remain liquid below its equilibrium freezing temperature of \\(0^\\circ\\mathrm{C}\\). This is supercooling: the liquid is metastable, not the lowest-free-energy equilibrium state.\nForming a small ice crystal requires creating a new ice–water interface, which costs interfacial energy. A tiny crystal may therefore disappear rather than grow. Once a sufficiently large critical nucleus forms, growth becomes favourable and crystallisation can proceed rapidly.\nSudden freezing can be triggered by a disturbance, an impurity, contact with an existing ice crystal, or another effective nucleation site. The release of latent heat during freezing can also warm the remaining water toward its equilibrium freezing temperature.\nImportant distinction: This demonstration illustrates a liquid–solid phase transition. The metastable branches of the van der Waals isotherm in Chapter 5 describe a liquid–vapour transition. The shared concept is a nucleation barrier, not the same phase boundary.\n\n\n\n\n\n\nTipKey points to remember\n\n\n\nA metastable phase can persist until nucleation occurs; a mechanically unstable homogeneous state cannot resist small fluctuations. A phase diagram identifies equilibrium conditions, whereas nucleation helps explain why a real sample may temporarily remain out of equilibrium.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 5: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-06-first-law-solutions.html",
+    "href": "chapter-06-first-law-solutions.html",
+    "title": "Chapter 6: Worked solutions",
+    "section": "",
+    "text": "1.\n\\(Q=750\\,\\mathrm J\\), \\(W=-180\\,\\mathrm J\\); \\(\\Delta U=Q-W=\\boxed{930\\,\\mathrm J}\\).",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 6: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-06-first-law-solutions.html#section-1",
+    "href": "chapter-06-first-law-solutions.html#section-1",
+    "title": "Chapter 6: Worked solutions",
+    "section": "2.",
+    "text": "2.\n\\(W=P\\Delta V=(80\\times10^3)(2.5\\times10^{-3})=\\boxed{200\\,\\mathrm J}\\).",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 6: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-06-first-law-solutions.html#section-2",
+    "href": "chapter-06-first-law-solutions.html#section-2",
+    "title": "Chapter 6: Worked solutions",
+    "section": "3.",
+    "text": "3.\n\\(Q=\\Delta U=n(3R/2)\\Delta T=0.60(1.5)(8.314)(75)=\\boxed{561\\,\\mathrm J}\\).",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 6: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-06-first-law-solutions.html#section-3",
+    "href": "chapter-06-first-law-solutions.html#section-3",
+    "title": "Chapter 6: Worked solutions",
+    "section": "4.",
+    "text": "4.\n\\(\\Delta U=561\\,\\mathrm J\\); \\(W=nR\\Delta T=\\boxed{374\\,\\mathrm J}\\); \\(Q=\\Delta U+W=\\boxed{935\\,\\mathrm J}\\).",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 6: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-06-first-law-solutions.html#section-4",
+    "href": "chapter-06-first-law-solutions.html#section-4",
+    "title": "Chapter 6: Worked solutions",
+    "section": "5.",
+    "text": "5.\nAt constant pressure, \\(\\delta Q_P=dU+P\\,dV=nC_{V,m}\\,dT+nR\\,dT=nC_{P,m}\\,dT\\). Divide by \\(n\\,dT\\) to obtain \\(\\boxed{C_{P,m}-C_{V,m}=R}\\).",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 6: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-06-first-law-solutions.html#section-5",
+    "href": "chapter-06-first-law-solutions.html#section-5",
+    "title": "Chapter 6: Worked solutions",
+    "section": "6.",
+    "text": "6.\n\\(\\Delta U=\\int_{250}^{350}(18+0.020T)\\,dT=18(100)+0.010(350^2-250^2)=\\boxed{2400\\,\\mathrm J}\\).",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 6: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-06-first-law-solutions.html#section-6",
+    "href": "chapter-06-first-law-solutions.html#section-6",
+    "title": "Chapter 6: Worked solutions",
+    "section": "7.",
+    "text": "7.\n\\(W=nRT\\ln3=8.314(300)\\ln3=\\boxed{2.74\\,\\mathrm{kJ}}\\). \\(Q=W\\) and \\(\\Delta U=0\\).",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 6: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-06-first-law-solutions.html#section-7",
+    "href": "chapter-06-first-law-solutions.html#section-7",
+    "title": "Chapter 6: Worked solutions",
+    "section": "8.",
+    "text": "8.\n\\(T_2=290(3)^{0.4}=\\boxed{450\\,\\mathrm K}\\) (three significant figures).",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 6: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-06-first-law-solutions.html#section-8",
+    "href": "chapter-06-first-law-solutions.html#section-8",
+    "title": "Chapter 6: Worked solutions",
+    "section": "9.",
+    "text": "9.\n\\(W=-\\Delta U=(3R/2)(450-300)=\\boxed{1.87\\,\\mathrm{kJ}}\\).",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 6: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-06-first-law-solutions.html#section-9",
+    "href": "chapter-06-first-law-solutions.html#section-9",
+    "title": "Chapter 6: Worked solutions",
+    "section": "10.",
+    "text": "10.\nFree expansion is irreversible and the gas is not in a sequence of mechanical equilibrium states; \\(PV^\\gamma=\\mathrm{constant}\\) assumes a reversible adiabat. Here \\(Q=W=\\Delta U=0\\), and \\(T\\) remains constant for an ideal gas.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 6: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-06-first-law-solutions.html#section-10",
+    "href": "chapter-06-first-law-solutions.html#section-10",
+    "title": "Chapter 6: Worked solutions",
+    "section": "11.",
+    "text": "11.\n\\(\\boxed{\\oint dU=0}\\), but net \\(Q\\) and net \\(W\\) need not be zero: the first law requires \\(Q_{\\mathrm{cycle}}=W_{\\mathrm{cycle}}\\).",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 6: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-06-first-law-solutions.html#section-11",
+    "href": "chapter-06-first-law-solutions.html#section-11",
+    "title": "Chapter 6: Worked solutions",
+    "section": "12.",
+    "text": "12.\n\\(Q=mL_v=0.20(2.26\\times10^6)=\\boxed{452\\,\\mathrm{kJ}}\\).",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 6: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-07-second-law-solutions.html",
+    "href": "chapter-07-second-law-solutions.html",
+    "title": "Chapter 7: Worked solutions",
+    "section": "",
+    "text": "1. Why the first law is insufficient\nThe first law, \\(\\Delta U=Q-W\\), conserves energy but does not distinguish the direction of heat transfer. Transferring 100 J hot-to-cold or cold-to-hot between otherwise isolated reservoirs conserves energy in both cases. The second law selects the direction that increases total entropy.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 7: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-07-second-law-solutions.html#reversibility-and-friction",
+    "href": "chapter-07-second-law-solutions.html#reversibility-and-friction",
+    "title": "Chapter 7: Worked solutions",
+    "section": "2. Reversibility and friction",
+    "text": "2. Reversibility and friction\nA reversible process can be reversed by infinitesimal changes while restoring both system and surroundings. Friction dissipates work into internal energy and produces entropy, even if the piston moves very slowly.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 7: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-07-second-law-solutions.html#reversible-isothermal-expansion",
+    "href": "chapter-07-second-law-solutions.html#reversible-isothermal-expansion",
+    "title": "Chapter 7: Worked solutions",
+    "section": "3. Reversible isothermal expansion",
+    "text": "3. Reversible isothermal expansion\n\\[W=nRT\\ln(V_2/V_1)=8.314(350)\\ln(5/2)=2.67\\ \\mathrm{kJ}.\\]\nFor an ideal gas at constant temperature \\(\\Delta U=0\\); hence \\(Q=W=+2.67\\ \\mathrm{kJ}\\).",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 7: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-07-second-law-solutions.html#adiabatic-relation",
+    "href": "chapter-07-second-law-solutions.html#adiabatic-relation",
+    "title": "Chapter 7: Worked solutions",
+    "section": "4. Adiabatic relation",
+    "text": "4. Adiabatic relation\nFrom \\(dU=nC_VdT=-P\\,dV\\) and \\(P=nRT/V\\),\n\\[C_V\\frac{dT}{T}=-R\\frac{dV}{V},\\qquad \\frac{dT}{T}=-(\\gamma-1)\\frac{dV}{V}.\\]\nIntegrating yields \\(TV^{\\gamma-1}=\\mathrm{constant}\\). Combining with \\(PV=nRT\\) gives \\(PV^\\gamma=\\mathrm{constant}\\).",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 7: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-07-second-law-solutions.html#adiabatic-doubling-of-volume",
+    "href": "chapter-07-second-law-solutions.html#adiabatic-doubling-of-volume",
+    "title": "Chapter 7: Worked solutions",
+    "section": "5. Adiabatic doubling of volume",
+    "text": "5. Adiabatic doubling of volume\n\\[T_2=300(1/2)^{0.4}=227.36\\ \\mathrm K.\\]\nFor one mole of diatomic ideal gas with \\(C_V=5R/2\\), \\(W=nC_V(T_1-T_2)=(5R/2)(72.64)=1.51\\ \\mathrm{kJ}\\), with \\(Q=0\\) and \\(\\Delta U=-1.51\\ \\mathrm{kJ}\\).",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 7: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-07-second-law-solutions.html#heat-engine-energy-balance",
+    "href": "chapter-07-second-law-solutions.html#heat-engine-energy-balance",
+    "title": "Chapter 7: Worked solutions",
+    "section": "6. Heat-engine energy balance",
+    "text": "6. Heat-engine energy balance\n\\(W=2.0-1.3=0.70\\ \\mathrm{kJ}\\) and \\(\\eta=0.70/2.0=0.35=35\\%\\).",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 7: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-07-second-law-solutions.html#carnot-stages",
+    "href": "chapter-07-second-law-solutions.html#carnot-stages",
+    "title": "Chapter 7: Worked solutions",
+    "section": "7. Carnot stages",
+    "text": "7. Carnot stages\nThe four reversible stages are isothermal expansion at \\(T_H\\), adiabatic expansion to \\(T_C\\), isothermal compression at \\(T_C\\), and adiabatic compression back to \\(T_H\\). On a \\(P\\)–\\(V\\) diagram the two adiabats are steeper than the isotherms; the clockwise enclosed area is net positive work. See the labelled Carnot diagram in the chapter.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 7: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-07-second-law-solutions.html#carnot-numerical-example",
+    "href": "chapter-07-second-law-solutions.html#carnot-numerical-example",
+    "title": "Chapter 7: Worked solutions",
+    "section": "8. Carnot numerical example",
+    "text": "8. Carnot numerical example\n\\(\\eta_{\\max}=1-320/800=0.60\\). Thus \\(W=0.60(5.0)=3.0\\ \\mathrm{kJ}\\) and \\(Q_C=5.0-3.0=2.0\\ \\mathrm{kJ}\\).",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 7: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-07-second-law-solutions.html#stirling-engine-mechanism",
+    "href": "chapter-07-second-law-solutions.html#stirling-engine-mechanism",
+    "title": "Chapter 7: Worked solutions",
+    "section": "9. Stirling engine mechanism",
+    "text": "9. Stirling engine mechanism\nThe displacer shuttles gas between hot and cold spaces. The power piston responds to pressure changes and transfers mechanical work to the crankshaft. The flywheel provides inertia to carry the mechanism through compression and other unfavourable portions of the cycle; the two moving elements are phased by the linkage.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 7: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-07-second-law-solutions.html#equivalent-second-law-statements",
+    "href": "chapter-07-second-law-solutions.html#equivalent-second-law-statements",
+    "title": "Chapter 7: Worked solutions",
+    "section": "10. Equivalent second-law statements",
+    "text": "10. Equivalent second-law statements\nKelvin–Planck prohibits a cyclic device whose sole net effect is extracting heat from one reservoir and converting it completely into work. Clausius prohibits a cyclic device whose sole net effect is transferring heat cold-to-hot. A hypothetical violation of either can be coupled to an ordinary engine or refrigerator to violate the other.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 7: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-07-second-law-solutions.html#refrigerator",
+    "href": "chapter-07-second-law-solutions.html#refrigerator",
+    "title": "Chapter 7: Worked solutions",
+    "section": "11. Refrigerator",
+    "text": "11. Refrigerator\n\\(\\mathrm{COP}=Q_C/W=900/300=3\\). The heat rejected is \\(Q_H=Q_C+W=1200\\ \\mathrm J\\).",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 7: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-07-second-law-solutions.html#constant-volume-entropy",
+    "href": "chapter-07-second-law-solutions.html#constant-volume-entropy",
+    "title": "Chapter 7: Worked solutions",
+    "section": "12. Constant-volume entropy",
+    "text": "12. Constant-volume entropy\n\\[\\Delta S=nC_V\\ln(T_2/T_1)=2(3R/2)\\ln(450/300)=10.11\\ \\mathrm{J/K}.\\]",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 7: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-07-second-law-solutions.html#two-reservoirs",
+    "href": "chapter-07-second-law-solutions.html#two-reservoirs",
+    "title": "Chapter 7: Worked solutions",
+    "section": "13. Two reservoirs",
+    "text": "13. Two reservoirs\n\\[\\Delta S_{\\mathrm{total}}=200(1/250-1/500)=+0.400\\ \\mathrm{J/K}.\\]\nThe sign is positive because the colder reservoir gains more entropy per joule than the hotter reservoir loses.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 7: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-07-second-law-solutions.html#two-blocks-in-direct-contact",
+    "href": "chapter-07-second-law-solutions.html#two-blocks-in-direct-contact",
+    "title": "Chapter 7: Worked solutions",
+    "section": "14. Two blocks in direct contact",
+    "text": "14. Two blocks in direct contact\nEnergy conservation gives \\(T_f=(400+300)/2=350\\ \\mathrm K\\). Total entropy generated is\n\\[S_{\\mathrm{gen}}=1000\\ln(350/400)+1000\\ln(350/300)=20.62\\ \\mathrm{J/K}.\\]",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 7: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-07-second-law-solutions.html#two-blocks-with-a-reversible-engine",
+    "href": "chapter-07-second-law-solutions.html#two-blocks-with-a-reversible-engine",
+    "title": "Chapter 7: Worked solutions",
+    "section": "15. Two blocks with a reversible engine",
+    "text": "15. Two blocks with a reversible engine\nWith no entropy production, \\(\\ln(T_f/400)+\\ln(T_f/300)=0\\), so\n\\[T_f=\\sqrt{400\\times300}=346.41\\ \\mathrm K.\\]\nMaximum work is the fall in combined internal energy:\n\\[W_{\\max}=1000[400+300-2(346.41)]=7.18\\ \\mathrm{kJ}.\\]",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 7: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-07-second-law-solutions.html#path-independence-of-entropy",
+    "href": "chapter-07-second-law-solutions.html#path-independence-of-entropy",
+    "title": "Chapter 7: Worked solutions",
+    "section": "16. Path independence of entropy",
+    "text": "16. Path independence of entropy\nFor a reversible ideal-gas change,\n\\[dS=nC_V\\frac{dT}{T}+nR\\frac{dV}{V}.\\]\nTherefore \\(\\Delta S=nC_V\\ln(T_2/T_1)+nR\\ln(V_2/V_1)\\) depends only on endpoints. The same follows from \\(\\oint\\delta Q_{\\mathrm{rev}}/T=0\\) for a reversible cycle.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 7: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-07-second-law-solutions.html#otto-efficiency",
+    "href": "chapter-07-second-law-solutions.html#otto-efficiency",
+    "title": "Chapter 7: Worked solutions",
+    "section": "17. Otto efficiency",
+    "text": "17. Otto efficiency\nHeat enters and leaves on constant-volume stages: \\(Q_H=nC_V(T_3-T_2)\\) and \\(Q_C=nC_V(T_4-T_1)\\). Reversible adiabats give \\(T_2/T_1=T_3/T_4=r^{\\gamma-1}\\). Consequently \\(Q_C/Q_H=r^{-(\\gamma-1)}\\) and\n\\[\\eta=1-r^{-(\\gamma-1)}=1-8^{-0.4}=0.565\\ \\text{(about 56.5\\%)}.\\]",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 7: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-07-second-law-solutions.html#early-universe-entropy",
+    "href": "chapter-07-second-law-solutions.html#early-universe-entropy",
+    "title": "Chapter 7: Worked solutions",
+    "section": "18. Early-universe entropy",
+    "text": "18. Early-universe entropy\nHot matter and radiation may be near local thermal equilibrium, but a nearly homogeneous universe is highly special gravitationally. Gravitational collapse opens vastly more high-entropy configurations, notably black holes. Thus ‘hot’ does not imply ‘maximum total entropy’. The absolute initial cosmological entropy is not known uniquely.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 7: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-07-second-law-solutions.html#black-hole-scaling",
+    "href": "chapter-07-second-law-solutions.html#black-hole-scaling",
+    "title": "Chapter 7: Worked solutions",
+    "section": "19. Black-hole scaling",
+    "text": "19. Black-hole scaling\nFor Schwarzschild black holes, \\(T_H\\propto1/M\\) and \\(S_{\\mathrm{BH}}\\propto M^2\\). The mass ratio is \\(10^9/10=10^8\\). The supermassive black hole is \\(10^8\\) times colder and has \\(10^{16}\\) times the entropy of the stellar-mass black hole.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 7: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-07-second-law-solutions.html#entropy-production-and-available-work",
+    "href": "chapter-07-second-law-solutions.html#entropy-production-and-available-work",
+    "title": "Chapter 7: Worked solutions",
+    "section": "20. Entropy production and available work",
+    "text": "20. Entropy production and available work\nIrreversibility generates entropy, reducing the maximum useful work that can be obtained from a system and environment. With a reference environment at \\(T_0\\), the lost-work relation is \\(W_{\\mathrm{lost}}=T_0S_{\\mathrm{gen}}\\) under standard exergy assumptions. A possible far-future heat death refers to the progressive disappearance of exploitable gradients, not to energy simply vanishing.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 7: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-08-liquids-solutions.html",
+    "href": "chapter-08-liquids-solutions.html",
+    "title": "Chapter 8: Worked solutions",
+    "section": "",
+    "text": "1. Why can a liquid flow while retaining its density?\nThese solutions correspond to the 14 numbered summary questions in Chapter 8 — Liquids and Interfaces. They are intentionally kept in a separate file so that the questions can be attempted without seeing the answers.\nLiquid molecules remain close together because cohesive attractions and short-range repulsion establish a high equilibrium density. Unlike atoms in a crystal, they continually exchange neighbours through thermal and cooperative rearrangements. The liquid can therefore change shape and flow without appreciably changing its volume. Its small compressibility reflects the strong energetic cost of forcing molecules much closer together.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 8: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-08-liquids-solutions.html#meaning-of-the-radial-distribution-function",
+    "href": "chapter-08-liquids-solutions.html#meaning-of-the-radial-distribution-function",
+    "title": "Chapter 8: Worked solutions",
+    "section": "2. Meaning of the radial distribution function",
+    "text": "2. Meaning of the radial distribution function\nThe radial distribution function is \\(g(r)=n(r)/n_0\\), the local spherically averaged molecular number density relative to the mean bulk density. It is dimensionless. The radial number distribution is\n\\[\n\\frac{dN}{dr}=4\\pi r^2n_0g(r),\n\\]\nwhich has units of inverse length and includes the area of a spherical shell. In a homogeneous liquid, correlations with a chosen molecule decay at large separation, so \\(n(r)\\to n_0\\) and \\(g(r)\\to1\\).",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 8: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-08-liquids-solutions.html#water-number-density-and-molecular-spacing",
+    "href": "chapter-08-liquids-solutions.html#water-number-density-and-molecular-spacing",
+    "title": "Chapter 8: Worked solutions",
+    "section": "3. Water number density and molecular spacing",
+    "text": "3. Water number density and molecular spacing\nAt 20°C, take \\(\\rho=998\\ \\mathrm{kg\\,m^{-3}}\\), \\(M=0.0180\\ \\mathrm{kg\\,mol^{-1}}\\) and \\(N_A=6.022\\times10^{23}\\ \\mathrm{mol^{-1}}\\).\n\\[\nn_0=\\frac{\\rho N_A}{M}\\approx3.34\\times10^{28}\\ \\mathrm{m^{-3}},\\qquad a_0\\sim n_0^{-1/3}\\approx3.1\\times10^{-10}\\ \\mathrm m.\n\\]\nThus the characteristic separation is approximately \\(0.31\\ \\mathrm{nm}\\). This is an order-of-magnitude estimate rather than a precise first-neighbour distance.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 8: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-08-liquids-solutions.html#force-on-a-soap-film",
+    "href": "chapter-08-liquids-solutions.html#force-on-a-soap-film",
+    "title": "Chapter 8: Worked solutions",
+    "section": "4. Force on a soap film",
+    "text": "4. Force on a soap film\nTwo liquid–air interfaces contribute. With \\(L=8.0\\ \\mathrm{cm}=0.080\\ \\mathrm m\\),\n\\[\nF=2\\gamma L=2(0.025)(0.080)=\\boxed{4.0\\times10^{-3}\\ \\mathrm N}.\n\\]",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 8: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-08-liquids-solutions.html#excess-pressure-in-a-water-droplet",
+    "href": "chapter-08-liquids-solutions.html#excess-pressure-in-a-water-droplet",
+    "title": "Chapter 8: Worked solutions",
+    "section": "5. Excess pressure in a water droplet",
+    "text": "5. Excess pressure in a water droplet\nUse \\(\\gamma=0.073\\ \\mathrm{N\\,m^{-1}}\\) and \\(R=0.20\\ \\mathrm{mm}=2.0\\times10^{-4}\\ \\mathrm m\\). A liquid droplet has one interface:\n\\[\n\\Delta P=\\frac{2\\gamma}{R}=\\frac{2(0.073)}{2.0\\times10^{-4}}=\\boxed{730\\ \\mathrm{Pa}}.\n\\]",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 8: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-08-liquids-solutions.html#two-derivations-of-jurins-law",
+    "href": "chapter-08-liquids-solutions.html#two-derivations-of-jurins-law",
+    "title": "Chapter 8: Worked solutions",
+    "section": "6. Two derivations of Jurin’s law",
+    "text": "6. Two derivations of Jurin’s law\n(a) Pressure balance. The concave meniscus has \\(P_{\\mathrm{air}}-P_{\\mathrm{top}}=2\\gamma\\cos\\theta/r\\). Hydrostatic balance between the meniscus and the reservoir surface gives \\(P_{\\mathrm{atm}}=P_{\\mathrm{top}}+\\rho gh\\). Combining yields\n\\[\n\\boxed{h=\\frac{2\\gamma\\cos\\theta}{\\rho gr}}.\n\\]\n(b) Force balance. The upward component of surface tension around the circular contact line is \\(2\\pi r\\gamma\\cos\\theta\\). The weight of the elevated cylindrical liquid column is approximately \\(\\rho g\\pi r^2h\\). Equating them and cancelling \\(\\pi r\\) gives the same result. Meniscus-volume corrections are neglected. The two derivations are equivalent descriptions, not forces to add together.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 8: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-08-liquids-solutions.html#capillary-rise-for-a-0.40-mm-diameter-tube",
+    "href": "chapter-08-liquids-solutions.html#capillary-rise-for-a-0.40-mm-diameter-tube",
+    "title": "Chapter 8: Worked solutions",
+    "section": "7. Capillary rise for a 0.40 mm diameter tube",
+    "text": "7. Capillary rise for a 0.40 mm diameter tube\nThe radius is \\(r=0.20\\ \\mathrm{mm}=2.0\\times10^{-4}\\ \\mathrm m\\). For water at 20°C, take \\(\\gamma=0.073\\ \\mathrm{N\\,m^{-1}}\\), \\(\\rho=998\\ \\mathrm{kg\\,m^{-3}}\\) and \\(\\theta=0^\\circ\\):\n\\[\nh=\\frac{2(0.073)}{(998)(9.81)(2.0\\times10^{-4})}=0.0746\\ \\mathrm m\\approx\\boxed{7.5\\ \\mathrm{cm}}.\n\\]",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 8: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-08-liquids-solutions.html#tears-of-wine",
+    "href": "chapter-08-liquids-solutions.html#tears-of-wine",
+    "title": "Chapter 8: Worked solutions",
+    "section": "8. Tears of wine",
+    "text": "8. Tears of wine\nA thin film wets the glass above the bulk wine. Ethanol preferentially evaporates from the film, leaving it relatively water-rich and increasing its surface tension. The surface-tension gradient drives Marangoni flow upwards along the film. Liquid accumulates and develops thicker regions or droplets, which eventually flow down under gravity. It is the gradient in surface tension, not merely a high absolute surface tension, that drives the upward flow.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 8: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-08-liquids-solutions.html#capillary-tube-removed-from-a-reservoir",
+    "href": "chapter-08-liquids-solutions.html#capillary-tube-removed-from-a-reservoir",
+    "title": "Chapter 8: Worked solutions",
+    "section": "9. Capillary tube removed from a reservoir",
+    "text": "9. Capillary tube removed from a reservoir\nA tube removed from the reservoir can have menisci at both ends. Their respective curvature-dependent pressure jumps, together with gravity and any contact-angle hysteresis or pinning, determine the retained column length. If both interfaces are identical and oppositely oriented, their contributions can sometimes add, but the geometry and contact conditions must be specified. Therefore the retained column is not universally twice the reservoir-rise height.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 8: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-09-solids-solutions.html",
+    "href": "chapter-09-solids-solutions.html",
+    "title": "Chapter 9: Worked solutions",
+    "section": "",
+    "text": "1. Types of solids\nThese solutions accompany Chapter 9: Solids. Attempt each question before consulting the worked answer.\nA single crystal has one continuous crystallographic orientation; a polycrystal consists of crystalline grains separated by grain boundaries; an amorphous solid has no long-range translational periodicity; and a semicrystalline material has ordered and disordered regions. Wood is a natural composite: cellulose contains crystalline and less-ordered domains, whereas lignin and hemicellulose are largely amorphous. The oriented cellulose microfibrils also make wood anisotropic.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 9: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-09-solids-solutions.html#unit-cells",
+    "href": "chapter-09-solids-solutions.html#unit-cells",
+    "title": "Chapter 9: Worked solutions",
+    "section": "2. Unit cells",
+    "text": "2. Unit cells\nCount shared corner and face sites in each conventional cubic cell:\n\nSC: \\(8(1/8)=1\\) lattice point; coordination number 6.\nBCC: \\(8(1/8)+1=2\\) lattice points; coordination number 8.\nFCC: \\(8(1/8)+6(1/2)=4\\) lattice points; coordination number 12.\n\nThe counts are lattice points; the number of atoms differs if there is a multi-atom basis.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 9: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-09-solids-solutions.html#fcc-packing-fraction",
+    "href": "chapter-09-solids-solutions.html#fcc-packing-fraction",
+    "title": "Chapter 9: Worked solutions",
+    "section": "3. FCC packing fraction",
+    "text": "3. FCC packing fraction\nAn FCC conventional cell contains four atoms. Along a face diagonal, \\(4R=\\sqrt2a\\), so \\(R=a/(2\\sqrt2)\\). Thus\n\\[\\mathrm{APF}_{\\mathrm{FCC}}=\\frac{4(4\\pi R^3/3)}{a^3}=\\frac{\\pi}{3\\sqrt2}=\\boxed{0.740}.\\]\nFor BCC, \\(4R=\\sqrt3a\\) and there are two atoms per cell, giving \\(\\mathrm{APF}_{\\mathrm{BCC}}=\\sqrt3\\pi/8=0.680\\). FCC packs more densely in the hard-sphere model.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 9: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-09-solids-solutions.html#copper-and-silicon",
+    "href": "chapter-09-solids-solutions.html#copper-and-silicon",
+    "title": "Chapter 9: Worked solutions",
+    "section": "4. Copper and silicon",
+    "text": "4. Copper and silicon\nA Bravais lattice specifies equivalent translational points; a basis specifies the atoms associated with each point. Copper has a one-atom basis on an FCC lattice. Diamond-cubic silicon has a two-atom basis on an FCC lattice, giving different coordination and bonding geometry. Hence their full crystal structures differ despite the shared Bravais lattice.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 9: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-09-solids-solutions.html#stress-states",
+    "href": "chapter-09-solids-solutions.html#stress-states",
+    "title": "Chapter 9: Worked solutions",
+    "section": "5. Stress states",
+    "text": "5. Stress states\nUniaxial compression applies a normal compressive stress along one axis, with the transverse faces nominally stress-free. Hydrostatic compression applies equal compressive stresses in all three directions. Torsion predominantly produces shear stress. In pure bending of a slender beam, the longitudinal stress is tensile on one side, compressive on the other, and zero at the neutral axis; transverse shear may arise in more general bending.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 9: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-09-solids-solutions.html#wire-extension-and-energy",
+    "href": "chapter-09-solids-solutions.html#wire-extension-and-energy",
+    "title": "Chapter 9: Worked solutions",
+    "section": "6. Wire extension and energy",
+    "text": "6. Wire extension and energy\nThe area is \\(A=\\pi(0.75\\times10^{-3})^2=1.767\\times10^{-6}\\ \\mathrm{m^2}\\). Using \\(E=FL/(Ax)\\),\n\\[x=\\frac{FL}{EA}=\\frac{200(1.5)}{(70\\times10^9)(1.767\\times10^{-6})}=\\boxed{2.43\\times10^{-3}\\ \\mathrm m}.\\]\nThe stored elastic energy is\n\\[U=\\frac12Fx=\\frac12(200)(2.425\\times10^{-3})=\\boxed{0.243\\ \\mathrm J}.\\]\nThe stress is approximately \\(113\\ \\mathrm{MPa}\\); the calculation assumes that this remains in the linear elastic range.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 9: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-09-solids-solutions.html#incremental-work",
+    "href": "chapter-09-solids-solutions.html#incremental-work",
+    "title": "Chapter 9: Worked solutions",
+    "section": "7. Incremental work",
+    "text": "7. Incremental work\nFor \\(F=kx\\), the work between \\(x_1\\) and \\(x_2\\) is\n\\[W=\\int_{x_1}^{x_2}kx\\,dx=\\frac{k}{2}(x_2^2-x_1^2).\\]\nFrom \\(0\\) to \\(1.0\\ \\mathrm{mm}\\):\n\\[W_1=\\frac{4.0\\times10^6}{2}(10^{-3})^2=\\boxed{2.0\\ \\mathrm J}.\\]\nFrom \\(1.0\\) to \\(2.0\\ \\mathrm{mm}\\):\n\\[W_2=\\frac{4.0\\times10^6}{2}[(2\\times10^{-3})^2-(10^{-3})^2]=\\boxed{6.0\\ \\mathrm J}.\\]\nThe second increment requires three times as much work because the applied force is higher throughout that interval.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 9: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-09-solids-solutions.html#modulus-versus-strength",
+    "href": "chapter-09-solids-solutions.html#modulus-versus-strength",
+    "title": "Chapter 9: Worked solutions",
+    "section": "8. Modulus versus strength",
+    "text": "8. Modulus versus strength\nYoung’s modulus \\(E\\) is the initial linear-elastic slope \\(d\\sigma/d\\varepsilon\\). Yield strength indicates the onset of substantial permanent deformation; fracture strength is the stress at failure. A material may be stiff (high \\(E\\)) but brittle, because stiffness does not determine the amount of plastic deformation or energy absorbed before fracture.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 9: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-09-solids-solutions.html#interatomic-and-external-forces",
+    "href": "chapter-09-solids-solutions.html#interatomic-and-external-forces",
+    "title": "Chapter 9: Worked solutions",
+    "section": "9. Interatomic and external forces",
+    "text": "9. Interatomic and external forces\nWrite\n\\[V(r)=\\varepsilon[a_0^{12}r^{-12}-2r_0^6r^{-6}].\\]\nThen\n\\[\\frac{dV}{dr}=12\\varepsilon[-a_0^{12}r^{-13}+a_0^6r^{-7}],\\]\nso the interatomic radial force is\n\\[\\boxed{F_{\\mathrm{atom}}=-\\frac{dV}{dr}=\\frac{12\\varepsilon}{r}\\left[\\left(\\frac{a_0}{r}\\right)^{12}-\\left(\\frac{a_0}{r}\\right)^6\\right]}.\\]\nFor \\(r&lt;a_0\\), this force is positive (repulsive); for \\(r&gt;a_0\\), negative (attractive). The external force needed to hold the atoms quasistatically is \\(F_{\\mathrm{ext}}=+dV/dr\\), with the opposite sign.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 9: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-09-solids-solutions.html#curvature-and-hookes-law",
+    "href": "chapter-09-solids-solutions.html#curvature-and-hookes-law",
+    "title": "Chapter 9: Worked solutions",
+    "section": "10. Curvature and Hooke’s law",
+    "text": "10. Curvature and Hooke’s law\nDifferentiating again,\n\\[\\frac{d^2V}{dr^2}=12\\varepsilon[13a_0^{12}r^{-14}-7a_0^6r^{-8}].\\]\nAt \\(r=a_0\\),\n\\[\\boxed{V''(a_0)=\\frac{12\\varepsilon}{a_0^2}(13-7)=\\frac{72\\varepsilon}{a_0^2}}.\\]\nNear equilibrium, with \\(x=r-a_0\\), Taylor expansion gives \\(V\\simeq-\\varepsilon+\\tfrac12V''(a_0)x^2\\). Hence \\(F\\simeq-V''(a_0)x\\), the form of Hooke’s law. The pair spring constant has units N/m, not Pa, and is not itself Young’s modulus.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 9: Worked solutions"
+    ]
+  },
+  {
+    "objectID": "chapter-09-solids-solutions.html#tensile-force-maximum-and-real-fracture",
+    "href": "chapter-09-solids-solutions.html#tensile-force-maximum-and-real-fracture",
+    "title": "Chapter 9: Worked solutions",
+    "section": "11. Tensile force maximum and real fracture",
+    "text": "11. Tensile force maximum and real fracture\nThe external holding force is zero at \\(a_0\\), becomes positive for \\(r&gt;a_0\\), and eventually tends to zero because the attractive interaction weakens at large separation. It must therefore pass through a maximum. Beyond that point the single-pair equilibrium is unstable under force-controlled loading. Real steel contains many interacting atoms, grains, dislocations and possible cracks; collective plasticity and defect-controlled failure typically occur at much lower stresses than an ideal bond-separation picture suggests.",
+    "crumbs": [
+      "Worked Solutions",
+      "Chapter 9: Worked solutions"
     ]
   }
 ]
